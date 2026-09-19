@@ -6,7 +6,9 @@ Are you frustrated by AI companies training on benchmarks? Do you enjoy battle r
 
 ## Results
 
-The previously published tournament has been withdrawn. Validation found that the promoted contestant roster was reordered before round 2, so the resulting pairings and rankings were not valid. It will not be regenerated; the next tournament should start from a current model roster.
+The August 2026 tournament started with 301 models and completed 300 battles. **[openai/gpt-5.6-sol](https://openrouter.ai/openai/gpt-5.6-sol) won**, defeating [openai/gpt-5.2-pro](https://openrouter.ai/openai/gpt-5.2-pro) in the [final battle](https://github.com/vadim0x60/rapbench-results/blob/master/round8/0.txt) by a [5–0 judge vote](https://github.com/vadim0x60/rapbench-results/blob/master/round8/0.yml).
+
+All contestant rosters, battle transcripts, and verdicts are published in [rapbench-results](https://github.com/vadim0x60/rapbench-results). The tournament passes the local structural validator, including exact pairings, vote totals, and promotion order. Earlier published tournaments remain in that repository's Git history; one was withdrawn after validation found that its promoted roster had been reordered before round 2.
 
 ## Reproducibility
 

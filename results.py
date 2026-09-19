@@ -20,6 +20,18 @@ def battle_rounds(root):
     )
 
 
+def roster_rounds(root):
+    return sorted(
+        (
+            path
+            for path in root.glob("round*")
+            if path.is_dir() and (path / "contestants.txt").is_file()
+        ),
+        key=lambda path: int(path.name.removeprefix("round")),
+        reverse=True,
+    )
+
+
 def artifact_link(round_dir, filename, base_url):
     if base_url:
         return f"{base_url.rstrip('/')}/{round_dir.name}/{filename}"
@@ -27,12 +39,10 @@ def artifact_link(round_dir, filename, base_url):
 
 
 def render(root=Path("tournament"), base_url=RESULTS_BASE_URL):
-    round_rosters = []
     print('## Battles')
 
     for round_dir in battle_rounds(root):
         print(f'Round {round_dir.name.removeprefix("round")}')
-        round_rosters.append((round_dir / 'contestants.txt').read_text().splitlines())
 
         battle_paths = sorted(
             (path for path in round_dir.glob("*.txt") if path.stem.isdigit()),
@@ -48,7 +58,8 @@ def render(root=Path("tournament"), base_url=RESULTS_BASE_URL):
 
     print('## Results')
     better_contestants = set()
-    for tier, roster in zip(tiers, round_rosters):
+    for tier, round_dir in zip(tiers, roster_rounds(root)):
+        roster = (round_dir / 'contestants.txt').read_text().splitlines()
         tier_contestants = [contestant for contestant in roster if contestant not in better_contestants]
         better_contestants.update(tier_contestants)
         links = [f'[{slug}](https://openrouter.ai/{slug})' for slug in tier_contestants]

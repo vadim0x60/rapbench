@@ -1,6 +1,8 @@
+import io
 import json
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from decimal import Decimal
 from pathlib import Path
 
@@ -9,6 +11,7 @@ import yaml
 from check import validate_tournament
 from estimate import Price, TokenAssumptions, estimate_tournament, parse_prices
 from judge import panel
+from results import render
 from suno import (
     battle_tracks,
     generation_payload,
@@ -168,6 +171,28 @@ class TournamentValidationTests(unittest.TestCase):
 
             with self.assertRaisesRegex(ValueError, "expected 5 judge votes"):
                 validate_tournament(root)
+
+
+class ResultsTests(unittest.TestCase):
+    def test_ranks_terminal_winner_above_finalist(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            round0 = root / "round0"
+            round1 = root / "round1"
+            round0.mkdir()
+            round1.mkdir()
+            (round0 / "contestants.txt").write_text(f"{LEFT}\n{RIGHT}\n")
+            (round0 / "0.txt").write_text(transcript())
+            (round0 / "0.yml").write_text("score: {}\n")
+            (round1 / "contestants.txt").write_text(f"{RIGHT}\n")
+
+            output = io.StringIO()
+            with redirect_stdout(output):
+                render(root, base_url=None)
+
+            results = output.getvalue().partition("## Results\n")[2].splitlines()
+            self.assertEqual(results[0], f"**SSS**: [{RIGHT}](https://openrouter.ai/{RIGHT})")
+            self.assertEqual(results[2], f"**SS**: [{LEFT}](https://openrouter.ai/{LEFT})")
 
 
 class CostEstimationTests(unittest.TestCase):
