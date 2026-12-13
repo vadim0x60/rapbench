@@ -1,4 +1,4 @@
-# The great LLM rap-off
+# King of the Token
 
 Listen on [Youtube Music](https://music.youtube.com/channel/UCPZwAqbsxUiFBp4tf9mOQOQ), [Spotify](https://open.spotify.com/artist/722m0bhfIEIkxc3R0LfVEX) and other streaming platforms.
 
