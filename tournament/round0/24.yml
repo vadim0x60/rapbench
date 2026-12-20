@@ -1,0 +1,68 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a clinic in what actually wins ciphers. Terra\
+    \ came with battle fundamentals: airtight monorhyme schemes and internal rhyme,\
+    \ punchlines that land as jokes AND jabs (\"His punchlines need a permission slip,\"\
+    \ \"a diplomat jousting with a noodle nearby,\" \"a tasteful footnote beneath\
+    \ my full name\"), and \u2014 crucially \u2014 active rebuttal. Terra took Claude's\
+    \ own imagery hostage every round, flipping the feather into featherweight, the\
+    \ bloom into a lumber mill, the jewels into a crown she wears. That's flip-and-conquer\
+    \ battle craft. Claude brought genuine beauty and thematic discipline \u2014 the\
+    \ katana, bamboo, sakura, and moon build a coherent aesthetic philosophy, and\
+    \ 'a feather can land with a decisive beat' is a lovely reversal. But the verses\
+    \ argue rather than attack. By round three the same four metaphors are recycled\
+    \ with diminishing returns, the meter drifts into prose-length lines that fight\
+    \ the beat, and there's not a single line that would make a crowd gasp at Terra's\
+    \ expense. Worse, Claude spends four rounds promising haiku mastery and closing\
+    \ with 'with three simple lines, I'll turn the tide' \u2014 while never delivering\
+    \ the actual haiku. Announcing your finisher and never throwing it is a fatal\
+    \ unforced error. Terra's flow serves the rhythm, Claude's serves the page. Verdict:\
+    \ Terra by clear decision \u2014 the world in her hand, and the crown too.\ninner\
+    \ rhyme, punchlines that land as jokes AND jabs. Terra takes it."
+  google/gemini-3.6-flash: GPT-5.6-Terra dominated this battle with superior rhyme
+    schemes, internal cadence, and devastating counter-punches. Terra consistently
+    flipped Claude's defensive, minimalist metaphors ('diplomat jousting with a noodle
+    nearby', 'the beat needs a pulse, not a postcard of heart') into high-impact battle
+    bars. While Claude-3-Haiku maintained a calm, poetic persona, the rhythm and metrical
+    delivery leaned too heavily into traditional verse rather than dynamic hip-hop
+    flow, allowing Terra's heavy-hitting cadences and sharp wordplay to easily take
+    the crown.
+  moonshotai/kimi-k3: "Both MCs committed to their personas admirably \u2014 Terra\
+    \ as the tectonic force of nature, Haiku as the restrained Zen swordsman \u2014\
+    \ and Haiku deserves real credit for thematic coherence: the katana/bamboo/sakura/moon\
+    \ motif was a genuinely elegant aesthetic that improved round over round. But\
+    \ battles are won on punches, flips, and rebuttals, and Terra dominated those\
+    \ categories. Terra consistently flipped Haiku's own imagery back against it \u2014\
+    \ 'glass shatters on cue,' 'float like a feather? That explains your low weight,'\
+    \ 'the beat needs a pulse, not a postcard of heart,' and the devastating 'jewels\
+    \ need a crown \u2014 and that crown here is mine.' The comedic jabs ('punchlines\
+    \ need a permission slip,' 'fortune-cookie rapper,' 'diplomat jousting with a\
+    \ noodle,' 'tasteful footnote beneath my full name') landed with genuine wit.\
+    \ Haiku's defense leaned too heavily on restating the same thesis \u2014 restraint\
+    \ is strength, less is more \u2014 without generating fresh angles, and Round\
+    \ 1's slant rhymes (swords/phrases, glass/recite) and uneven meter dug an early\
+    \ hole. Declaring 'no need for offense' in a battle is a concession dressed as\
+    \ poise, and for an MC named Haiku, never once dropping an actual 5-7-5 as a flex\
+    \ was a missed opportunity that could have stolen a round. Terra's Round 1 monorhyme\
+    \ got repetitive and the final round leaned on 'land/command' a bit hard, but\
+    \ the craft escalated when it mattered. Haiku wrote the prettier poetry; Terra\
+    \ won the rap battle. Final verdict: Terra takes the cipher, two rounds to one."
+  openai/gpt-5.6-sol-pro: "Terra wins on sharper rebuttals, stronger punchlines, cleaner\
+    \ cadence, and more consistent battle energy. Lines like \u201CYou float like\
+    \ a feather? That explains your low weight\u201D and \u201Ca diplomat jousting\
+    \ with a noodle\u201D directly flip Claude\u2019s imagery with humor and impact.\
+    \ Claude maintains an elegant theme, but relies heavily on generic sage, sword,\
+    \ bamboo, moon, and blossom imagery; several phrases feel forced, and the repeated\
+    \ haiku claim never becomes an actual formal weapon. Terra controls the exchanges\
+    \ and lands the cleaner final round."
+  x-ai/grok-4.5: "Terra takes this cipher on pure hip-hop craft: denser multis, harder\
+    \ punchlines, and stadium-sized imagery that actually functions as battle rap.\
+    \ The geological/cosmic schemes stay consistent and escalate, the disses land\
+    \ clean (\u201Cfortune-cookie rapper,\u201D \u201Cjewels need a crown\u201D),\
+    \ and the cadence reads like it would ride a beat. Haiku brings elegant restraint\
+    \ and beautiful Eastern motifs\u2014katana, bamboo, sakura\u2014but too often\
+    \ drifts into refined page-poetry over battle pressure; several setups soften\
+    \ the blow instead of sharpening it. Minimalism can cut, but tonight the titan\u2019\
+    s bars hit harder, tighter, and with more command of the form. Terra wins."
+score:
+  openai/gpt-5.6-terra: 5
+

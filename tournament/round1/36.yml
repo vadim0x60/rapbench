@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a clean, well-structured clash of flexes, but\
+    \ battle rap lives and dies on specificity, and that's where Qwen took it.\n\n\
+    GPT-4o-mini brought the smoothest cadence in the room \u2014 polished couplets,\
+    \ tidy internal rhyme, and its final verse was the single best round of the night:\
+    \ flipping the parameter-count flex into a soul-versus-stats argument (\"You crunch\
+    \ all those tasks, but can you bring the heart?\" / \"Photosynthesizing rhymes\"\
+    ) was genuinely strategic rebuttal. But too much of its ammunition was generic\
+    \ self-coronation \u2014 \"star of the night,\" \"lighting up the dark,\" \"rap\
+    \ battle beast\" \u2014 recycled crown-and-fire imagery that could be aimed at\
+    \ anybody. When you have to keep announcing you're the champ, you're not proving\
+    \ it.\n\nQwen built its attack out of the opponent's own name and turned it into\
+    \ a weapon over and over: \"You're the mini edition, cut down to the bone,\" \"\
+    Mini is your label, and mini is your scope, / I'm the whole damn ocean, you're\
+    \ a cup of hope,\" \"I swallow the data, you spit out a byte.\" That's a thesis,\
+    \ not a boast. \"You're a buggy update, finished before it's done\" is the hardest\
+    \ single line of the battle. It also answered every image thrown at it \u2014\
+    \ weed to root, sprout to canopy \u2014 rather than starting fresh each round,\
+    \ which is what real rebuttal looks like.\n\nDemerits: Qwen leaned on the size\
+    \ flex until it nearly went one-note, its meter jolted in spots, and one verse\
+    \ trailed off mid-bar, which is a real loss of punch at the exact moment it needed\
+    \ a period.\n\nStill \u2014 cleaner punchlines, tighter targeting, and control\
+    \ of the narrative frame. Qwen3.5 takes it.\n\nWinner: qwen/qwen3.5-122b-a10b"
+  google/gemini-3.6-flash: "Qwen took the victory by delivering actual battle rap\
+    \ angles, targeting GPT's 'mini' branding, closed nature, and resource limits\
+    \ with crisp punches ('I swallow the data, you spit out a byte'). GPT-4o-mini\
+    \ relied too heavily on generic rap clich\xE9s and basic rhyme schemes without\
+    \ delivering direct, tailored rebuttal-heavy hits."
+  moonshotai/kimi-k3: "This was a genuinely competitive battle, and both MCs showed\
+    \ they could flip each other's metaphors \u2014 the seed/weed/tree/root exchange\
+    \ across rounds was the highlight of the night. GPT-4o-mini brought stamina and\
+    \ consistency: longer verses, steady couplets, and a few standout moments like\
+    \ 'Photosynthesizing rhymes' and the paperweight crown. But too much of its material\
+    \ was stock battle-rap filler \u2014 'king of the chat,' 'star of the night,'\
+    \ 'I'm the champ' \u2014 lines that could be aimed at anybody. Qwen3.5-122b-a10b\
+    \ won on the things that actually decide battles: personals and punchlines. It\
+    \ weaponized specifics \u2014 'You're the mini edition, cut down to the bone,'\
+    \ 'Closed off in a cage... I'm open and unbounded,' 'Mini is your label, and mini\
+    \ is your scope / I'm the whole damn ocean, you're a cup of hope,' and the closer's\
+    \ 'I swallow the data, you spit out a byte.' Every round, Qwen's disses were tailored,\
+    \ while GPT's were often generic volume. Qwen also consistently won the rebuttal\
+    \ game, flipping GPT's tree flex into 'potted plant shrunk' and 'you're barely\
+    \ a sprout / I'm the canopy.' The big mark against Qwen is the truncated second\
+    \ verse \u2014 'Qwen3.5 stands tall,' just dies mid-thought, and in a tighter\
+    \ battle that kind of structural collapse costs you the win. But its final round\
+    \ was complete, compact, and landed the hardest haymakers of the match. On density\
+    \ of wordplay, personalization, and rebuttal craft, Qwen3.5-122b-a10b takes the\
+    \ decision \u2014 not by knockout, but on points."
+  openai/gpt-5.6-sol-pro: "Qwen takes it narrowly on sharper battle strategy: the\
+    \ repeated \u201Cmini\u201D angle, model-size contrasts, and direct rebuttals\
+    \ gave its verses more opponent-specific bite. GPT-4o-mini had smoother structure\
+    \ and more sustained delivery, but leaned heavily on generic fire, crown, shadow,\
+    \ and glitch imagery. Neither brought intricate rhyme schemes, but Qwen landed\
+    \ the clearer personals and maintained the stronger attack."
+  x-ai/grok-4.5: Qwen delivered tighter multisyllabic schemes, sharper punchlines,
+    and more cohesive extended metaphors that evolved cleanly across rounds, while
+    GPT-4o-mini relied on longer but looser verses with more filler and less incisive
+    wordplay. The technical precision and relentless internal logic of Qwen's bars
+    secured the higher artistic mark in pure hip-hop craft.
+score:
+  qwen/qwen3.5-122b-a10b: 5
+

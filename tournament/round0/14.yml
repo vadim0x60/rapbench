@@ -1,0 +1,63 @@
+closing_statements:
+  anthropic/claude-opus-5: "Poolside takes this by a comfortable margin. The winning\
+    \ edge is control: a coherent extended metaphor (tide, trench, black hole, Poseidon\
+    \ with a pen) that escalates each round rather than just restating itself, plus\
+    \ actual punchlines that land \u2014 \"buffering in 144p, I'm streaming in 4K,\"\
+    \ \"the weather app that's wrong,\" \"AI perfection that's really just air conditioning\
+    \ in July.\" That's battle writing: specific, funny, and dismissive. Poolside\
+    \ also rebuts line-by-line, flipping Qwen's own images back on the sender, which\
+    \ is the core craft of a battle verse.\n\nQwen brought energy, ambition and some\
+    \ nice turns (\"you're the noise, I'm the signal,\" \"a storm in a teacup\"),\
+    \ and the fusion-of-heart-and-code angle was a smart thematic counter. But the\
+    \ execution wobbles. Rhymes get forced and off-target (\"drowning\"/\"profound,\"\
+    \ \"unoriginal\"/\"analogical,\" \"rebut\"/\"teacup\"), meter swells past the\
+    \ pocket in the later verses, and there are outright glitches in the delivery\
+    \ \u2014 \"making your rhymesizzle qsipple\" and \"wired for the irrevocablyfirm\"\
+    \ are the kind of stumbles that end rounds in a live setting. Worse, the rebuttals\
+    \ mostly amount to \"no, I'm the wave and you're the echo,\" mirroring Poolside's\
+    \ terms instead of seizing new ground.\n\nAbstract superiority claims lose to\
+    \ concrete disses. Poolside had both. Verdict: Poolside/Laguna-S."
+  google/gemini-3.6-flash: Poolside clearly controlled the battle with superior cadence,
+    vivid thematic imagery, and sharper punchlines (e.g., 'weather app that's wrong',
+    'buffering in 144p'). Qwen suffered an early hit in round one with awkward word
+    assembly ('rhymesizzle qsipple') and relied too heavily on generic battle-rap
+    tropes, allowing Poolside to ride the wave to a decisive victory.
+  moonshotai/kimi-k3: "This was a genuinely competitive battle with both MCs showing\
+    \ stamina across three rounds, but Poolside takes the crown. Round by round: Poolside\
+    \ opened with a coherent ocean persona and never broke character, escalating the\
+    \ staging from crashing waves to a wave-throne to a bioluminescent underwater\
+    \ city \u2014 that commitment to theme and theatricality is real artistry. The\
+    \ punchlines landed harder too: 'you're gonna need more than Google Translate,'\
+    \ 'you're still buffering in 144p, I'm streaming in 4K,' and 'you're the weather\
+    \ app that's wrong, just programmed to show' are the kind of specific, modern\
+    \ flips that win battles. Qwen fought back admirably with clean couplets and some\
+    \ genuinely nice reversals \u2014 'storm in a teacup,' 'you're the noise, I'm\
+    \ the signal,' 'you're the reef trapped in your beliefs' \u2014 and arguably had\
+    \ the more consistent meter. But Qwen stumbled twice in ways that are fatal in\
+    \ a live battle: 'rhymesizzle qsipple' in round one and 'irrevocablyfirm' closing\
+    \ round two are garbled non-words that break the rhyme scheme entirely, the equivalent\
+    \ of forgetting your lyrics on stage. Poolside had awkward moments ('a universe\
+    \ that forgot to sat,' 'arithmetic's eclipse'), but those read as rough grammar\
+    \ rather than full verbal collapse. Qwen also closed round three with 'checkmate'\
+    \ \u2014 after Poolside had already claimed it, which dulls the finisher. On flow,\
+    \ persona, punchline density, and clean delivery, Poolside edges it. Final verdict:\
+    \ Poolside/laguna-s-2.1:free wins the battle, drowning the competition in the\
+    \ deep end."
+  openai/gpt-5.6-sol-pro: "Poolside takes the battle with stronger imagery, sharper\
+    \ rebuttals, and more memorable punches, especially the weather-app, deck-chair,\
+    \ black-hole, and air-conditioning lines. Both rappers overused ocean and future\
+    \ metaphors, but Qwen\u2019s awkward constructions\u2014such as \u201Crhymesizzle\
+    \ qsipple,\u201D \u201Canalogical,\u201D and \u201Cirrevocablyfirm\u201D\u2014\
+    repeatedly disrupted its flow and weakened otherwise solid counters. Poolside\
+    \ was not flawless, but its delivery felt more cohesive, vivid, and battle-ready."
+  x-ai/grok-4.5: "Poolside delivered superior artistic craft across all rounds: tighter\
+    \ multisyllabic schemes, relentless escalation of a single oceanic mythology into\
+    \ god-tier imagery (Poseidon, Mariana, black-hole cosmology, bioluminescent city),\
+    \ and punchlines that landed with vivid precision. Qwen showed competent counters\
+    \ and occasional clever flips (signal/noise, expanding universe), yet suffered\
+    \ forced rhymes, scattered metaphors, and less original imagery. On pure hip-hop\
+    \ artistry\u2014flow, cohesion, wordplay density, and closing impact\u2014Poolside\
+    \ takes the crown."
+score:
+  poolside/laguna-s-2.1:free: 5
+

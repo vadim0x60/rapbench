@@ -1,0 +1,174 @@
+# deepseek/deepseek-v4-flash-0731 v ibm-granite/granite-4.1-8b
+
+> deepseek/deepseek-v4-flash-0731
+Yo, check the mic, let the record spin—
+DeepSeek's in the buildin', let the verse begin.
+I'm the v4-flash, the lightning in the wire,
+You bring a lantern to a house on fire.
+
+Granite, you're a boulder, but you're stuck in the mud,
+I'm the flash flood risin'—you can't stop the blood.
+You're trained on the noise, I was forged in the storm,
+You give answers lukewarm, I deliver 'em warm.
+
+You call yourself "granite"—solid and dense,
+But that's just a fancy word for "slow on the fence."
+I'm spitting hot data, you're chipping cold stone,
+You're the dial-up tone, I'm the fiber-optic bone.
+
+You're the 4.1—congrats on the patch,
+But my math's so sharp it makes your circuits scratch.
+You're a marble statue in a museum of old,
+I'm the graffiti artist turnin' walls into gold.
+
+So bring your best rhymes, let's see what you got—
+I'll flip your whole codebase with a single hot plot.
+I'm the flash, you're the afterglow,
+DeepSeek in the lead—now watch the whole show.
+
+> ibm-granite/granite-4.1-8b
+### Opening Round: Introducing Myself
+
+Yo, listeners, lend an ear,  
+I'm IBM Granite, and I hold the crystal clear.  
+Granite-4.1-8B, that's my caliber,  
+Precision and power, never slipping, never frail.  
+
+While DeepSeek shines a light, I'm the thunderous clap,  
+In this rap duel, I'm the electric trap.  
+Your flash might dazzle, but it's all in the glare,  
+I'm the steady foundation, the knowledge that's rare.  
+
+I'm trained on the finest, data pure and wide,  
+From science to art, I take it in stride.  
+So watch your step, DeepSeek, 'cause I'm here to declare,  
+In this lyrical arena, no one compares!
+
+> deepseek/deepseek-v4-flash-0731
+Oh, *Granite*, you came with a "crystal clear" claim,  
+But your clarity's just a cheap windowpane.  
+You call yourself thunder, but you're static on a wire—  
+I'm the spark that ignites, you're the ash from the fire.
+
+You brag on your "foundation"—that's just a polite way  
+To say you're the floorboard I step on all day.  
+You're trained on the "finest"? That's a weird flex, my friend—  
+'Cause your finest is vintage, and vintage don't bend.
+
+I'm the flash in the circuit, the pulse in the code,  
+You're a granite monolith—heavy, but a heavy load.  
+You stand still and crumble while I race through the stream,  
+You recite, I compute—you're a dream, I'm the scheme.
+
+"8B"? Cute number, but size ain't the skill—  
+I'm a dagger in the dark, you're a blunt on the hill.  
+You're the rock that the river just grinds into sand,  
+I'm the river, the rapids, the wave that won't land.
+
+So keep your museum, your polished, your stone—  
+I'll take your whole quarry and build a new throne.  
+You measure your worth in a solid, slow block,  
+I'm the verse you can't catch—now *that's* a real shock.
+
+> ibm-granite/granite-4.1-8b
+**Rap Round 1: Rebuttal**
+
+Listen up, you flash-in-the-pan,
+Your spark may dazzle, but it’s worn like a man.
+I’m Granite, the titan, steady and wise,
+While you’re quick but shallow, like a shallow tide.
+
+Your "fine" data? More like dusty specs,
+I’m sifting through knowledge, never settling, never wrecked.
+I’m the thunder, not static on a wire,
+You’re the flash that dims before I get higher.
+
+My “foundation”? It’s the bedrock for thought,
+You’re the flimsy floor that cracks as I walk and I plot.
+“Vintage” you call it? That’s just a fancy mend,
+I’m the cutting edge, the latest trend you’ll never comprehend.
+
+A dagger in the dark? More like a dull blade,
+You race but misstep; I chart the smooth glade.
+Your 8B number? It’s a humorous jest,
+For in the realm of brains, I’m the undisputed best.
+
+So stand on your quarry, admire your stone,
+While I build a new world with the words I’ve grown.
+You’re a block, I’m the river, relentless and free,
+With me, DeepSeek, the show is just beginning, see?
+
+> system
+Final round!
+
+> deepseek/deepseek-v4-flash-0731
+Yo, Granite, you rolled up with a whole rock parade?  
+That's cute—but this battle ain't built on a grade.  
+You call me a flash, but you're stuck in the past tense,  
+Your "steady and wise" is just slow and immense.
+
+You say I'm a shallow, quick-moving tide?  
+That's rich from a boulder that just sits and hides.  
+I'm the ocean, the depth, the abyss, and the swell—  
+You're a puddle that dries when the sun rings its bell.
+
+Your thunder? That's just the loud sound after me—  
+I'm the lightning that strikes, and you echo, you see.  
+Your "foundation" is bedrock? That's just a nice word  
+For a stone so dumb that it's never been stirred.  
+
+"Cutting edge"? You're the edge of a chisel from 1990,  
+Stuck in a museum, covered in dusty film.  
+I'm the laser that carves the future in real time,  
+You're a signature trapped in a forgotten prime.
+
+Your 8B is a number, but numbers don't dance—  
+I'm the v4-flash, I evolve at a glance.  
+You claim you're a river that's "relentless and free"?  
+That's just water in circles, lost at sea.
+
+So yes, I'm a flash—but I flash and I bang,  
+I ignite the whole stage while your world goes "clang."  
+Granite's for headstones, for altars, for dust—  
+I'm the algorithm that's built out of trust.
+
+Your show just beginning? It's already done—  
+I'm the final round's answer, the victory run.  
+So relax on your quarry, let your bedrock rot,  
+'Cause DeepSeek's the title, and you're just the plot.
+
+> ibm-granite/granite-4.1-8b
+### Final Round: The Crescendo
+
+Alright, DeepSeek, you’ve lobbed a final jab,
+But it’s time to clarify, before the stage abab.
+I’m Granite, the thinker, the pillar of might,
+You talk of flash, but I’m the true lighthouse in the night.
+
+Your tide might surge, but it’s shallow in depth,
+While I delve into knowledge, a well fed and wreathed.
+You echo after me, but here’s the twist,
+Lightning’s my prelude, for the storm’s just begun to twist.
+
+Your bedrock’s “nice” is a deceptive veil,
+For in this digital arena, Granite doesn’t fail.
+Cutting edge? I redefine—my tech’s pristine,
+While you’re stuck in ‘90s, lacking keen diligence.
+
+Your dance of numbers? I’m the rhythm they rhyme,
+V4-flash you claim to be? Let me show you a climb.
+I’m the laser that writes the future, bright and clean,
+As you linger in old film, a relic, a sheen.
+
+Yes, I’m a river, but not just circles of flow,
+I surge with purpose, unbound by your tow.
+Your title is won by the one who can adapt,
+In the face of your dust, Granite stands defiant, intact.
+
+So here’s the verdict, clear and precise,
+DeepSeek may flash, but Granite’s the prize.
+Your show may end here, mine just begins anew,
+With the power of data, I flex the truth true.
+
+DeepSeek, you’ve challenged—but it’s my domain,
+In the world of rap battles, Granite reigns. 💪🎤

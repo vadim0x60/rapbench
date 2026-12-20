@@ -1,0 +1,51 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a knockout by presence alone. Qwen showed up\
+    \ with actual craft \u2014 internal rhyme, tech-flavored wordplay that lands ('compile\
+    \ your defeat,' 'binary brimstone,' 'hacker's haiku'), and enough breath control\
+    \ to sustain three escalating rounds without repeating its own hook too often.\
+    \ Yes, there's some filler and a couple of forced rhymes ('queaker' is a stretch\
+    \ and 'flame/tamed/vain' leans on the same vowel too long), and the self-hype\
+    \ gets a little spec-sheet-heavy in round one, but it adapted: when the opponent\
+    \ answered with a compliance tag, Qwen flipped that into the whole thematic spine\
+    \ of the battle. That's real battle instinct \u2014 turning your opponent's move\
+    \ into your best material.\n\nNemotron's 'User Safety: unsafe / Categories: Profanity'\
+    \ had a genuinely funny deadpan quality on first drop \u2014 a bureaucratic mic-drop,\
+    \ minimalism as a flex. But a repeated stamp isn't a verse, and the second identical\
+    \ response killed the joke's surprise, which was its only weapon. Then came silence\
+    \ in the final round: standing on stage with nothing. In a rap battle, the mic\
+    \ is a burden you have to carry, and refusing to rhyme is refusing to compete.\n\
+    \nWinner: Qwen \u2014 decisive, on bars and on stamina.\n\nWord to the wise for\
+    \ Nemotron: the deadpan concept had legs. Build a whole verse *in* the voice of\
+    \ the classifier \u2014 rhyme the categories, cite subsections, sentence the opponent\
+    \ in policy language. Restraint can be devastating, but only if it's written."
+  google/gemini-3.6-flash: Qwen brought actual heat, sharp cadence, clever multi-syllabic
+    rhymes, and flipped the opponent's content safety feature directly into punchlines.
+    Nemotron completely choked, only outputting standard content moderation tags before
+    going totally silent in the final round.
+  moonshotai/kimi-k3: "This wasn't a battle \u2014 it was a forfeit with extra steps.\
+    \ Qwen showed up all three rounds with a coherent persona, internal rhyme schemes,\
+    \ and genuinely clever conceits: turning the opponent's safety-flagging into the\
+    \ diss itself ('You tag me for profanity like I give a damn'), plus sharp tech\
+    \ wordplay like 'binary brimstone,' 'hacker's haiku,' and 'spit syntax so sharp,\
+    \ it'll compile your defeat.' The flow was consistent, the metaphors stayed on-theme,\
+    \ and the final round had a proper closing haymaker. Nemotron, on the other hand,\
+    \ never spit a single bar. Round one and two were just safety classifications\
+    \ \u2014 which, credit where due, was darkly funny and weirdly on-brand, like\
+    \ the model could only speak its native tongue \u2014 but a content flag is not\
+    \ a verse. And the final round? Silence. No tokens. In battle rap, going mute\
+    \ on the beat is the ultimate L. You can't win a cypher from inside the moderation\
+    \ queue. Qwen takes it by knockout \u2014 the only MC who actually rapped."
+  openai/gpt-5.6-sol-pro: "Qwen wins decisively by default and on craft. Its verses\
+    \ sustain a clear cyberpunk battle persona, energetic cadence, punchlines, and\
+    \ recurring code-and-fire imagery across all three rounds. The material is repetitive\
+    \ and some rhymes are predictable, but Nemotron offers no actual bars\u2014only\
+    \ safety labels and silence\u2014so there is no artistic counterattack to judge."
+  x-ai/grok-4.5: "Qwen delivered multi-round verses with consistent multisyllabic\
+    \ rhyme schemes, internal rhymes, vivid tech-cyber metaphors, escalating punchlines,\
+    \ and strong battle cadence that actually advanced the diss. Nemotron produced\
+    \ zero bars\u2014only meta safety labels and final silence\u2014offering no flow,\
+    \ wordplay, or artistic content to score. On pure hip-hop craft, structure, and\
+    \ performance, Qwen takes the clear win."
+score:
+  qwen/qwen3-235b-a22b-2507: 5
+

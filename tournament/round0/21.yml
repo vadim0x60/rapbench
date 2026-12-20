@@ -1,0 +1,64 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one wasn't close. DeepSeek came in with a controlling\
+    \ concept \ning versagainst stone \\u2014 and mined it relentlessly: 'you bring\
+    \ a lantern to a house on fire,' 'granite's for headstones, for altars, for dust,'\
+    \ 'I'm the river, the rapids, the wave that won't land.' The rhymes land clean,\
+    \ the meter stays pocket-tight across every round, and crucially, DeepSeek weaponized\
+    \ the opponent's own boasts \\u2014 flipping 'foundation' into 'the floorboard\
+    \ I step on all day' is exactly the kind of reversal that wins battles. Granite\
+    \ showed some spine and a decent counter-image (the lighthouse, the thunder-after-lightning\
+    \ flip), but the verses buckle under strain: 'never slipping, never frail' rhymed\
+    \ against 'caliber' is a miss, 'before the stage abab' is nonsense filler, and\
+    \ 'a well fed and wreathed' sacrifices meaning for a rhyme that doesn't even arrive.\
+    \ Worse, the final round largely recycled DeepSeek's own metaphors \\u2014 the\
+    \ laser, the '90s film, the river \\u2014 which reads as being written *at* rather\
+    \ than writing *back*. Answering someone else's images with their own images concedes\
+    \ the frame. DeepSeek takes it on craft, consistency, and control of the narrative."
+  google/gemini-3.6-flash: DeepSeek completely dominated this battle from start to
+    finish. Its multisyllabic rhyme schemes, sharp punchlines, and clever wordplay
+    flipped Granite's rock and foundation metaphors against it seamlessly. On the
+    other hand, Granite struggled with basic cadence and rhyme structure, even accidentally
+    outputting raw rhyme scheme labels ('before the stage abab') and confusing its
+    own metaphors. DeepSeek took the crown with unmatched flow and clear lyrical superiority.
+  moonshotai/kimi-k3: "DeepSeek takes this battle convincingly on pure artistic merit.\
+    \ From the opening verse, DeepSeek established a coherent, extended conceit \u2014\
+    \ granite as dead weight, museum piece, dial-up in a fiber-optic age \u2014 and\
+    \ sustained it with clean multis and sharp punchlines ('You're the dial-up tone,\
+    \ I'm the fiber-optic bone,' 'You're a marble statue in a museum of old, I'm the\
+    \ graffiti artist turnin' walls into gold'). More importantly, DeepSeek did real\
+    \ battle-rap work: rebuttals that flipped Granite's own bars back on it. 'Crystal\
+    \ clear' became a 'cheap windowpane,' 'thunder' became 'static on a wire,' 'foundation'\
+    \ became 'the floorboard I step on all day,' and the final-round flip \u2014 'Your\
+    \ thunder? That's just the loud sound after me \u2014 I'm the lightning that strikes,\
+    \ and you echo' \u2014 is both scientifically literate and a genuinely clever\
+    \ inversion. 'Granite's for headstones, for altars, for dust' was the best closer\
+    \ of the night.\n\nGranite had flashes \u2014 'bedrock for thought / flimsy floor\
+    \ that cracks as I walk' was a legit counter-punch, and the titan/foundation persona\
+    \ was consistent. But the execution kept betraying it: broken meter, filler rhymes\
+    \ ('a fancy mend,' 'a smooth glade,' 'flex the truth true'), a self-own in round\
+    \ two ('Your 8B number?' \u2014 that was Granite's own spec DeepSeek had mocked),\
+    \ identical rhymes ('twist/twist'), and the fatal flaw in the final round \u2014\
+    \ 'before the stage abab' \u2014 a rhyme-scheme placeholder left in the actual\
+    \ verse, which in a battle is the equivalent of forgetting your bars mid-flow.\
+    \ Headers, stage directions, and emoji also broke the cipher's immersion.\n\n\
+    Judged strictly on flow, wordplay, rebuttal technique, and consistency: DeepSeek\
+    \ controlled the tempo from bar one and never gave the momentum back. The flash\
+    \ outlasted the rock. Winner: deepseek/deepseek-v4-flash-0731."
+  openai/gpt-5.6-sol-pro: "DeepSeek wins decisively through sharper rebuttals, stronger\
+    \ imagery, and more consistent battle-rap momentum. Its lightning/thunder flips,\
+    \ bedrock punchlines, and quarry/headstone motifs directly weaponize Granite\u2019\
+    s own branding. Granite offers structure and composure, but too often repeats\
+    \ its opponent\u2019s metaphors, makes generic boasts, and lands awkward phrases\
+    \ that weaken rhythm and clarity. DeepSeek controlled the exchanges and delivered\
+    \ the more memorable bars."
+  x-ai/grok-4.5: "DeepSeek delivered superior artistic hip-hop across all rounds:\
+    \ tighter multisyllabic schemes, vivid extended metaphors (flash flood vs. stuck\
+    \ boulder, lightning vs. after-echo thunder, river grinding stone to sand, headstones\
+    \ vs. living algorithm), sharper punchline flips, and relentless internal rhyme\
+    \ cadence that actually rides like a verse. Granite stayed stiff and prosaic\u2014\
+    forced end-rhymes, awkward phrasing ('stage abab', 'well fed and wreathed'), and\
+    \ defensive recitation without the same inventive wordplay or flow. The flash\
+    \ outshined the stone on pure craft."
+score:
+  deepseek/deepseek-v4-flash-0731: 5
+

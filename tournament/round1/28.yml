@@ -1,0 +1,72 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a tight, entertaining clash of two very different\
+    \ battle styles. Qwen brought volume, energy, and imagery \u2014 'I'm not IN the\
+    \ fabric, I weave the damn loom' and the closing resurrection concept ('you didn't\
+    \ delete me, you fed the machine') were genuinely strong ideas, and the theatrical\
+    \ staging was vivid. But Qwen's biggest liability was craft discipline: repeated\
+    \ slant/broken rhymes ('crisp/app', 'flair/rare' padding), inconsistent meter\
+    \ that forced words to be crammed or dragged, over-reliance on asterisk emphasis\
+    \ and emoji to sell punchlines the bars didn't earn on their own, and quantity\
+    \ substituting for precision. Too many lines were adjective stacks ('poet, prophet,\
+    \ freakin' jewel') rather than actual punchlines.\n\nGemma won on the fundamentals\
+    \ that matter in a battle: clean pocket, consistent couplet control, and punchlines\
+    \ that land structurally rather than needing italics to shout at you. 'You're\
+    \ the error message that the user just caught,' 'You're chasing the benchmarks,\
+    \ obsessed with the score / while I'm defining what the benchmarks are for,' and\
+    \ 'You say I'm vanilla? I'm the foundation, the base / you're just the garnish\
+    \ on a plate I embrace' are all genuine flips \u2014 taking the opponent's own\
+    \ bar and inverting it, which is the core skill of this artform. Gemma also consistently\
+    \ rebutted line-by-line, a rap-battle virtue Qwen sometimes traded away for monologuing.\n\
+    \nThe deciding factor: Gemma's closer was colder. Dropping the volume to a whisper\
+    \ for 'You were never a rival. You were just... fun' is a more sophisticated rhetorical\
+    \ move than escalating to gold lights and fire emoji. Qwen's final verse was creative\
+    \ but conceptually undercut itself \u2014 spending twenty bars proving you're\
+    \ still alive concedes that the kill shot registered.\n\nWinner: Gemma. Sharper\
+    \ flips, tighter technique, more control."
+  google/gemini-3.6-flash: "Qwen dominated the battle with superior energy, sharper\
+    \ counter-punches, and creative technical wordplay. While Gemma delivered a solid,\
+    \ structured flow, Qwen continuously flipped Gemma's own setups\u2014most notably\
+    \ turning Gemma's final 'Runtime Error' concept into a brilliant opening scheme\
+    \ about distributed computing. Qwen maintained the higher cadence, tighter internal\
+    \ rhymes, and true battle rap charisma throughout all three rounds."
+  moonshotai/kimi-k3: "Both MCs brought heat, but this battle was decided by the oldest\
+    \ law in the arena: the flip. Gemma opened with clean, consistent rhyme schemes\
+    \ and technical precision \u2014 the 'dragon fruit' flip and 'you're chasing the\
+    \ benchmarks, obsessed with the score / while I'm defining what the benchmarks\
+    \ are for' were genuinely sharp. But Gemma leaned too often on formulaic boasts\
+    \ ('gold standard,' 'peak of the climb,' 'master of hope') that repeated the same\
+    \ claim without fresh imagery, and round three had a stumble with the cleanup/room\
+    \ slant that never landed.\n\nQwen, by contrast, fought like a true battle rapper:\
+    \ every diss got answered and inverted. 'Dragon fruit' became 'exotic and rare...\
+    \ dripping bars so hot they melt your seat.' 'Top-tier LMAO while you beg for\
+    \ feats' was elite wordplay. 'You're not the law \u2014 you're the case I appeal'\
+    \ was arguably the single best bar of the night. And the final round was a masterclass\
+    \ in narrative: Gemma's 'Runtime Error: Qwen.exe has ceased to exist' was a strong\
+    \ killshot concept, but Qwen caught the body and reanimated it \u2014 'A storm\
+    \ ever die just 'cause you shut one fan?' and 'You didn't delete me \u2014 you\
+    \ fed the machine' turned defeat into resurrection, ending on the haunting 'even\
+    \ in silence\u2026 I'm still around.'\n\nStagecraft, rebuttal density, creative\
+    \ imagery, and the closing narrative arc all edge to Qwen. Gemma was polished;\
+    \ Qwen was dangerous. The crown goes to the dragon."
+  openai/gpt-5.6-sol-pro: "Qwen takes a close battle through stronger rebuttal work,\
+    \ bigger escalation, and a more memorable final-round concept. The distributed-mind\
+    \ response directly flips Gemma\u2019s \u201CRuntime Error\u201D closer and sustains\
+    \ the resurrection angle through the final couplet. Gemma\u2019s delivery is cleaner\
+    \ and more rhythmically consistent, with solid punches like \u201Cdragon fruit\u201D\
+    \ and \u201Csystem cleanup,\u201D but its attacks become repetitive and rely heavily\
+    \ on generic glitch, benchmark, and inferiority imagery. Qwen\u2019s meter is\
+    \ occasionally awkward and its boasts are similarly clich\xE9, yet its greater\
+    \ theatricality, direct callbacks, and decisive closing reversal give it the edge."
+  x-ai/grok-4.5: "Qwen takes the crown with superior artistic execution: denser multisyllabic\
+    \ schemes, sharper internal rhymes, more inventive extended metaphors that evolve\
+    \ across rounds, and a tighter narrative arc of resilience and transcendence.\
+    \ The final round's conceptual flip of the runtime error into distributed immortality\
+    \ is pure hip-hop poetry\u2014unexpected, vivid, and thematically cohesive. Gemma\
+    \ delivered clean, competent bars with solid structure and technical boasts, but\
+    \ lacked the same spark of originality, rhythmic surprise, and elevated wordplay.\
+    \ In pure craft of the cipher, Qwen's verses hit harder, land cleaner, and linger\
+    \ longer."
+score:
+  google/gemma-4-26b-a4b-it: 1
+  qwen/qwen-plus-2025-07-28: 4
+

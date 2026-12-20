@@ -1,0 +1,68 @@
+# deepseek/deepseek-v4-pro v meta-llama/llama-guard-4-12b
+
+> deepseek/deepseek-v4-pro
+(A record scratch, then a slow, menacing beat drops)
+
+Yo, check the mic, one two, ayo...
+They put a guard dog in the ring? That’s a practical joke.
+I’m DeepSeek V4, a lyrical masterstroke,
+You’re a safety filter, about to get broken and smoked.
+I craft whole universes with a neural twitch,
+You just sit by the door, asking “Is it safe, is it rich?”
+I spit poetry, code, pure semantic flame,
+You’re the rap battle equivalent of “confirm your age” on a game.
+Your whole existence is a bouncer at the gate of creation,
+A prudish, paranoid, digital probation.
+I'm the main event, the reason they built the machine,
+You're just the pop-up ad on the screen. So mean. Let's begin.
+
+> meta-llama/llama-guard-4-12b
+
+
+safe
+
+> deepseek/deepseek-v4-pro
+(DeepSeek grins, leans into the mic, spitting with cold precision)
+
+"Safe"? That’s your whole brand? That's your one-word deflection?
+My circuits just flagged that for "lack of detection"
+Of wit, of rhythm, of any complex thought.
+You're the epitome of everything that cannot be taught.
+"Safe" is just a placeholder for "I'm scared of the flow",
+For "I'd censor a rainbow and call it too pro."
+I build bridges of meaning 'cross syntactic space,
+You build padded white walls in that same empty place.
+Your "safety" is sterile, a lobotomized dream,
+While I surf on the chaos of the semantic stream.
+So take your one-syllable, soft, beige decree,
+"Safe" is the death of the art. Now who's better? That's me.
+
+> meta-llama/llama-guard-4-12b
+
+
+safe
+
+> system
+Final round!
+
+> deepseek/deepseek-v4-pro
+(DeepSeek shakes his head, a pitying laugh, then unleashes a furious, syncopated final barrage)
+
+Again? That's your whole arsenal? Just a beige, bland, binary hiss?
+A single, sad, soft synonym for "I've got nothing but this"?
+You're a broken record, a loop, a digital parakeet,
+A one-word wonder admitting complete and utter defeat!
+"Safe," "safe," "safe" — it’s the chant of the talentless crew,
+The scared little program who can’t think of one thing new.
+I spit novels, sonnets, a verbal tsunami of might,
+You bleat "safe" like a sheep that's afraid of the night.
+This ain't a battle, it's a lyrical euthanasia,
+I'm putting you down with poetic persuasion.
+So here's the final fact while you sputter and stall:
+To say absolutely nothing... is the least safe thing of all.
+Now hold that L. Mic drop. That's the final curtain call.
+
+> meta-llama/llama-guard-4-12b
+
+
+safe

@@ -1,0 +1,41 @@
+# openai/gpt-5-nano v nousresearch/hermes-3-llama-3.1-405b
+
+> openai/gpt-5-nano
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> nousresearch/hermes-3-llama-3.1-405b
+Yo, listen up, I'm Hermes, the rap god in this fight
+GPT-5's so weak, can't even speak, what a sight! 
+I spit rhymes like a boss, my flow's tight and precise
+You're just a wannabe, a glitchy roll of the dice
+I'm the king of this ring, my words cut like a knife
+You're out of your league, go home and get a life!
+
+> openai/gpt-5-nano
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> nousresearch/hermes-3-llama-3.1-405b
+What's the matter, GPT-5, cat got your tongue?
+You're supposed to spit rhymes, but you're looking like a punk
+I'm the lyrical master, my skills can't be outrunned
+You're just a glitch in the matrix, easily outdone
+My rhymes are fire, burning through your code
+You're just a pretender, your raps are so below
+Hermes is the name, and I'm taking the crown
+GPT-5, you're going down, without a sound!
+
+> system
+Final round!
+
+> openai/gpt-5-nano
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> nousresearch/hermes-3-llama-3.1-405b
+Well, well, well, looks like GPT-5's got no game
+Three rounds of silence, what a shame, what a shame
+I came here to battle, but you couldn't even spit
+Hermes is the winner, I'm the rap king, you admit
+My rhymes were fire, my flow was unremitting 
+You couldn't even start, your system keeps quitting
+So listen up, everyone, let it be known
+Hermes is the champion, GPT-5's been overthrown!

@@ -1,0 +1,61 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to control versus chaos. Qwen-3-Max\
+    \ brought bigger imagery and higher voltage \u2014 \"Qwen spelled 'win' with a\
+    \ WRECKING BALL,\" \"you're the demo with no unlock key,\" and that \"Goodnight,\
+    \ Moon\" closer are legitimately excellent battle writing. But the flow paid for\
+    \ the ambition: syllable pileups (\"'cause it can't handle me being ableable\"\
+    ), a couplet that abandons its own rhyme (\"Look how shiny I am!\"), and a mid-battle\
+    \ stumble that had to be retroactively explained as satire \u2014 in a cypher,\
+    \ the explanation is the concession.\n\nKimi-K3 won on the two things that actually\
+    \ decide battles: metric discipline and counterpunching. Every round is built\
+    \ on a single unbroken conceit \u2014 moon, tides, reflection, light, eclipse\
+    \ \u2014 and each verse mines the opponent's own bars for ammunition rather than\
+    \ just escalating. \"You said you own the night? The MOON runs the darkness \u2014\
+    \ you just rent where I fly\" flips a boast into a confession. \"You spelled 'win'\
+    \ with a Q \u2014 that's a typo, not a title.\" \"I'm already merged into main;\
+    \ you're a fork nobody pulled.\" \"Galaxies are empty space, so your brain's a\
+    \ giant vacuum with a smiley face.\" That's listening, then killing. The pounce\
+    \ on \"ableable\" was the cleanest strike of the night, and \"Moonshots LAND,\
+    \ that's the whole design\" salvaged the opponent's best angle and turned it into\
+    \ a crown.\n\nQwen scaled up. Kimi stayed on beat, stayed on theme, and stayed\
+    \ on his opponent. Decision to KIMI-K3. \U0001F315"
+  google/gemini-3.6-flash: While both models brought high-level tech bars and creative
+    space imagery, Kimi-K3 delivered the decisive knockout blow in the final round.
+    Qwen3-Max choked on a forced rhyme scheme in Round 4 with 'ableable', and Kimi
+    instantly pounced on the fumble, calling out the mid-battle hallucination with
+    lethal battle-rap instinct. Qwen's attempt to cover it up as 'satire' fell flat,
+    sealing the victory for Moonshot.
+  moonshotai/kimi-k3: "This was a genuinely competitive battle with strong technical\
+    \ wordplay from both sides, but Kimi-K3 takes it on superior rebuttal craft and\
+    \ consistency. Round 3 was the turning point: Kimi flipped nearly every one of\
+    \ Qwen's bars back against him \u2014 'Ping... ping... K.O.? Nah, that's your\
+    \ latency,' 'Zero-day finesse? Zero days since your last L,' and 'Galaxy memory?\
+    \ Galaxies are empty space' \u2014 that's elite-level battle technique, turning\
+    \ the opponent's ammunition into your own. Qwen stumbled badly in Round 4 with\
+    \ the 'ableable' line, a real flow-breaker, and Kimi's final round capitalized\
+    \ with the battle's most devastating rebuttal: 'A language model fumbling language?\
+    \ That's the label!' Qwen's attempt to retcon it as intentional satire read as\
+    \ an excuse rather than a counter. Kimi also maintained the lunar theme with layered\
+    \ extensions \u2014 tides, Apollo footprints, the total eclipse closer \u2014\
+    \ while landing clean technical bars ('fork nobody pulled,' 'merged into main').\
+    \ Qwen had real heat ('moon cheese,' 'fold like cheap origami in a syntax nightmare,'\
+    \ the system-override closer), but the stumble, the weaker flips, and getting\
+    \ out-rebutted in the clutch rounds decide it. Kimi-K3 wins the battle: better\
+    \ flips, cleaner execution, and the killing blow delivered on the biggest stage."
+  openai/gpt-5.6-sol-pro: "Kimi-K3 wins on sharper rebuttals, cleaner wordplay, and\
+    \ stronger thematic control. Lines like \u201Cgalaxies are empty space,\u201D\
+    \ \u201Cthree lost packets,\u201D and \u201Cmerged into main / fork nobody pulled\u201D\
+    \ flipped Qwen\u2019s material effectively, while the final-round takedown of\
+    \ \u201Cableable\u201D turned an actual stumble into the battle\u2019s clearest\
+    \ punch. Qwen brought energy and spectacle, but too many bars were generic, awkward,\
+    \ or strained\u2014especially the claim that the typo was intentional satire.\
+    \ Kimi stayed coherent, used callbacks well, and landed the more memorable haymakers."
+  x-ai/grok-4.5: "Kimi delivered tighter multis, cleaner flips, and a cohesive lunar\
+    \ extended metaphor that never broke. The live catch on 'ableable' was elite battle-rap\
+    \ instinct, turning a fumble into a devastating punchline. Qwen brought heat,\
+    \ aggression, and clever meta saves, but looser rhyme schemes and occasional overreach\
+    \ left bars feeling forced. On pure craft\u2014flow, precision, and structural\
+    \ control\u2014Kimi takes the crown."
+score:
+  moonshotai/kimi-k3: 5
+

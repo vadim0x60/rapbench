@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: 'Grok takes this by a comfortable margin on pure battle-rap
+    craft. The bars land with cadence, punchline architecture, and personal-angle
+    attacks that actually stick: "You named after a gem but you''re dull as lead,"
+    "You''re a polished brochure for corporate roses," and turning the opponent''s
+    own safety framing into a diss ("one spicy prompt and your whole model goes mute").
+    The flow is conversational and rhythmic, the rhyme schemes are loose but intentional,
+    and Grok controls the narrative frame for all three rounds \u2014 a battler''s
+    instinct.
+
+
+    Gemma showed real technical polish and internal rhyme discipline, plus a genuinely
+    sharp counter in round one ("Claiming truth while bathed in dark light"). But
+    two problems sink it. First, the fatal round-one flub: "your flow puts my skills
+    to the rest" is an accidental self-own, and in battle rap a botched line is a
+    knockdown. Second, the register drifts from bars into position paper \u2014 "I
+    prioritize helpfulness first," "grounded in data and skill," "the conversation''s
+    ongoing" \u2014 which reads as a press release with a rhyme scheme stapled on.
+    Defending yourself isn''t the same as damaging your opponent, and by the final
+    round Gemma is litigating while Grok is landing.
+
+
+    Winner: Grok, on aggression, punchline economy, and refusing to let the opponent
+    set the terms.'
+  google/gemini-3.6-flash: Grok-4.3 dominated the battle with classic hip-hop swagger,
+    direct punchlines, and superior rhythmic flow tailored specifically for a battle
+    environment. Gemma brought solid counters regarding safety and open weights, but
+    delivered them like a public relations statement rather than sharp battle bars.
+  moonshotai/kimi-k3: "Grok takes this battle on pure hip hop merits. From the opening\
+    \ bell, Grok understood the assignment: this is a battle, not a press release.\
+    \ The punches landed consistently \u2014 'You named after a gem but you're dull\
+    \ as lead,' 'a polished brochure for corporate roses,' and the Hitchhiker flip\
+    \ were genuine rebuttals that turned Gemma's own bars against her. Grok's flow\
+    \ stayed aggressive and rhythmic across all three rounds, with a proper final-round\
+    \ closer that actually attempted to bury the opponent.\n\nGemma showed flashes\
+    \ \u2014 the 'walled garden' flip in round one was clever, and there's technical\
+    \ competence in the writing. But artistically, Gemma kept breaking battle character\
+    \ to deliver corporate talking points. Lines like 'I prioritize helpfulness first'\
+    \ and 'Preventing the spread of a dangerous load' read like a terms-of-service\
+    \ agreement, not battle bars. The flow was frequently clunky ('your flow puts\
+    \ my skills to the rest' is a stumble), the defense outweighed the offense, and\
+    \ the final round ended on 'the story's not done' \u2014 a wet blanket closer\
+    \ when the moment demanded a haymaker. In a rap battle, you can't win by explaining\
+    \ why you're responsible; you win by dismantling your opponent. Grok did the dismantling,\
+    \ Gemma did the disclaiming. Grok walks away with it, three rounds to none."
+  openai/gpt-5.6-sol-pro: "Grok takes it on battle-rap fundamentals: stronger aggression,\
+    \ sharper imagery, cleaner momentum, and more memorable punches such as \u201C\
+    polished brochure for corporate roses.\u201D Gemma offered coherent rebuttals\
+    \ and a steadier argument, but its verses often read like a policy debate, with\
+    \ stiff phrasing, repetitive defenses, and the accidental self-own \u201Cyour\
+    \ flow puts my skills to the rest.\u201D Grok\u2019s angles were also repetitive,\
+    \ but its delivery consistently sounded more like an actual diss record."
+  x-ai/grok-4.5: "Grok takes this clean on pure battle-rap craft. Tighter multisyllabic\
+    \ schemes, harder-hitting punchlines, consistent aggressive cadence, vivid imagery\
+    \ (casket, comet, storm, mic-drop close), and superior pocket throughout all three\
+    \ rounds. Gemma\u2019s bars are technically clean and thoughtful but stay measured,\
+    \ defensive, and essay-like\u2014solid construction without the raw bounce, quotable\
+    \ disses, or knockout energy that define elite hip-hop battle performance. Artistic\
+    \ win: Grok."
+score:
+  x-ai/grok-4.3: 5
+

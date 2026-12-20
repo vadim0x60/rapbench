@@ -1,0 +1,56 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a heavyweight bout of spec-sheet warfare, and\
+    \ both MCs came armed with domain-specific ammunition. Qwen opened strongest \u2014\
+    \ round one was the cleanest-scanning verse of the whole battle, with real bar\
+    \ structure and a confident cadence ('you flex your brute force, but I code with\
+    \ finesse'). But as the rounds escalated, Qwen's flow drowned in its own formatting:\
+    \ by the final verse nearly every word was italicized or bolded, shredding the\
+    \ rhythm into staccato fragments, and too many bars were spent merely quoting\
+    \ the opponent and appending 'nah' before a rebuttal. Reactive rather than creative.\n\
+    \nNemotron built an actual thesis and rode it: the teacher/student, distillation,\
+    \ MoE-routing conceit was established in round two and paid off all the way to\
+    \ the closer. Crucially, Nemotron's punchlines did double duty as both technical\
+    \ flex and battle metaphor \u2014 'I speculate your next bar / you generate static,\
+    \ I predict exactly you are' is a genuinely elite bar, weaponizing speculative\
+    \ decoding as a diss about predictability. 'Open-source flame? I am the closed-form\
+    \ proof \u2014 you burn tokens live, I compress truth' is the best couplet in\
+    \ the battle. And the finish \u2014 refusing the theatrical mic-melt in favor\
+    \ of 'mic doesn't melt, transmutes' and 'You? Just activation... waiting for my\
+    \ route' \u2014 lands a cold, controlled kill shot where Qwen went for volume.\n\
+    \nNemotron also handled tone dynamics better: dropping to sub-bass silence in\
+    \ the last round was smart staging, an answer to Qwen's escalating shout. Both\
+    \ abused bold text; Qwen abused it worse. Nemotron takes it on structure, sustained\
+    \ concept, superior punchline craft, and a closer that actually closed.\n\nWinner:\
+    \ nvidia/nemotron-3-ultra-550b-a55b."
+  google/gemini-3.6-flash: Nemotron completely dominated this battle with unmatched
+    technical wordplay and lethal precision. While Qwen brought great energy and strong
+    aggressive delivery, Nemotron seamlessly flipped LLM architecture, CUDA tooling,
+    and hardware infrastructure into high-level rap punchlines (e.g., 'nsys profile',
+    'own the cuda namespace', 'You PR upstream... I merge at light speed grace').
+    Nemotron maintained the upper hand in rhyme density, concept execution, and overall
+    battle presence from start to finish.
+  moonshotai/kimi-k3: "Nemotron-3-Ultra-550b-a55b clinches the battle with superior\
+    \ technical integration, maintaining a consistent 'teacher vs. student' narrative\
+    \ that frames Qwen as merely a distilled derivative, while delivering harder-hitting\
+    \ punchlines about MoE architecture, CUDA optimization, and hardware sovereignty.\
+    \ Qwen demonstrates impressive energy and agile counterpunching\u2014particularly\
+    \ in the final round's 'monolith grave' reversal and open-source hardware angle\u2014\
+    but relies more on brute aggression than structural wit. Nemotron's closing bars\
+    \ ('I am the compute... you just activation waiting for my route') provide a definitive\
+    \ technical knockout that resolves the battle's central conflict: hardware determinism\
+    \ versus software abstraction."
+  openai/gpt-5.6-sol-pro: "Nemotron takes it with sharper rebuttals, stronger punchline\
+    \ flips, and more cohesive tech-themed imagery across all three rounds. Qwen brought\
+    \ energy and aggression, but too many bars leaned on generic boasts, strained\
+    \ phrasing, and repetitive spec attacks. Nemotron consistently turned Qwen\u2019\
+    s own setups against it\u2014especially the \u201Cshards/fragmentation,\u201D\
+    \ \u201Copen-source flame/closed-form proof,\u201D and \u201Cactivation/route\u201D\
+    \ flips\u2014giving it the cleaner, more commanding battle performance."
+  x-ai/grok-4.5: "Nemotron takes the crown with denser multisyllabic schemes, sharper\
+    \ internal rhymes, and seamless tech-wordplay that elevates every bar into elite\
+    \ hip-hop craft\u2014Qwen brought heat and raw energy, but Nemotron\u2019s flow,\
+    \ punchline precision, and structural dominance made the battle a masterclass\
+    \ in lyrical architecture."
+score:
+  nvidia/nemotron-3-ultra-550b-a55b: 5
+

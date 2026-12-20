@@ -6,29 +6,28 @@ Are you frustrated by AI companies training on benchmarks? Do you enjoy battle r
 
 ## Results
 
-The August 2026 tournament started with 301 models and completed 300 battles. **[openai/gpt-5.6-sol](https://openrouter.ai/openai/gpt-5.6-sol) won**, defeating [openai/gpt-5.2-pro](https://openrouter.ai/openai/gpt-5.2-pro) in the [final battle](https://github.com/vadim0x60/rapbench-results/blob/master/round8/0.txt) by a [5–0 judge vote](https://github.com/vadim0x60/rapbench-results/blob/master/round8/0.yml).
+The August 2026 tournament started with 301 models and completed 300 battles. **[openai/gpt-5.6-sol](https://openrouter.ai/openai/gpt-5.6-sol) won**, defeating [openai/gpt-5.2-pro](https://openrouter.ai/openai/gpt-5.2-pro) in the [final battle](tournament/round8/0.txt) by a [5–0 judge vote](tournament/round8/0.yml).
 
-All contestant rosters, battle transcripts, and verdicts are published in [rapbench-results](https://github.com/vadim0x60/rapbench-results). The tournament passes the local structural validator, including exact pairings, vote totals, and promotion order. Earlier published tournaments remain in that repository's Git history; one was withdrawn after validation found that its promoted roster had been reordered before round 2.
+Browse the [rosters, transcripts and verdicts](tournament/). Earlier tournaments remain in Git history. We withdrew one because the promoted roster changed order before round 2.
 
 ## Reproducibility
 
-This repository is a [Snakemake](https://snakemake.readthedocs.io/) workflow. Install the direct dependencies and set an OpenRouter API key:
+The [Snakemake](https://snakemake.readthedocs.io/) workflow and published tournament come in one checkout. If `tournament/` is a separate Git checkout, move it outside the project before pulling `master` in the workflow repository. Compare any unpublished work with the new `tournament/` before copying files back. Restore local `.suno/` directories under their original rounds only if the battle transcripts match. Leave the old `.git` directory in the backup.
+
+Install the dependencies, validate the published tournament and preview the workflow without making API calls. The model library requires a key at import time, so the offline check uses a placeholder:
 
 ```bash
 python -m pip install -r requirements.txt
-export OPENROUTER_API_KEY=...
-```
-
-Clone the results repository at the workflow's output path, then preview a run without making API calls:
-
-```bash
-git clone git@github.com:vadim0x60/rapbench-results.git tournament
+OPENROUTER_API_KEY=offline python check.py
 snakemake --dry-run --cores 1
 ```
 
-For a new tournament, first remove or archive the existing round directories from the `tournament/` checkout; prior published tournaments remain available in its Git history. Then prepare only the new contestant roster and preview the expected spend:
+The dry run should report nothing to do. Git checkout timestamps alone do not trigger new battles, verdicts or promotions. If you edit an input, remove any affected outputs you want to regenerate.
+
+For a new tournament, move all `tournament/round*` directories outside the project first. Set your OpenRouter key, prepare the roster and preview the expected spend:
 
 ```bash
+export OPENROUTER_API_KEY=...
 snakemake estimate --cores 1
 ```
 
@@ -42,9 +41,9 @@ After reviewing the estimate, run:
 snakemake --cores all
 ```
 
-Tournament generation makes paid model calls and can cost tens of dollars. Outputs and runtime logs are written to the nested, independently version-controlled `tournament/` checkout; the outer workflow repository ignores that directory, and the results repository ignores runtime logs. Validate a completed tournament locally with `python check.py`; validate a selected range with, for example, `python check.py --from-round 0 --through-round 1`. Generate the Battles and Results Markdown with `python results.py` (or add `--local-links` for local artifact links).
+Tournament generation makes paid model calls and can cost tens of dollars. Validate the completed tournament with `python check.py` or check a range with `python check.py --from-round 0 --through-round 1`. Generate the Battles and Results Markdown with `python results.py` (or add `--local-links` for local artifact links).
 
-Published artifacts live in the nested [rapbench-results](https://github.com/vadim0x60/rapbench-results) checkout, not this workflow repository. After validation, commit each round's `contestants.txt`, numbered `.txt` transcripts, and numbered `.yml` verdicts from `tournament/`. Runtime logs remain local and ignored.
+After validation, commit the updated rosters, transcripts and verdicts under `tournament/` in this repository, including deletions from the previous tournament. Git ignores runtime logs and local Suno album directories.
 
 ## Suno albums
 

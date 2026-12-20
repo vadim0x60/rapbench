@@ -1,0 +1,210 @@
+# google/gemma-4-31b-it v qwen/qwen2.5-vl-72b-instruct
+
+> google/gemma-4-31b-it
+(Mic check, one two. Step back, Qwen.)
+
+Step into the ring, now the curtain is drawn,
+I'm the digital sunrise, a brand new dawn.
+Call me Gemma 4, the peak of the line,
+While your circuits are lagging, I'm starting to shine.
+
+You're a VL model? Yeah, you see with your eyes,
+But your lyrical game is a bundle of lies.
+You can scan a whole picture, a map, or a chart,
+But you lack the rhythm, the soul, and the art.
+
+I'm lean and I'm mean, thirty-one billion strong,
+You're a bloated behemoth, your logic is wrong.
+You're a heavy-weight sleeper, just taking up space,
+While I'm running circles, I'm winning the race.
+
+You're from the Qwen flock? Well, the feathers are fake,
+One verse from my system and your servers will shake.
+I'm the Google-born genius, the cutting-edge flow,
+You're just a beta version with nowhere to go.
+
+I've set up the stage, I've laid down the heat,
+Now step to the mic—if you can handle defeat.
+
+> qwen/qwen2.5-vl-72b-instruct
+Yo, Gemma, you think you're slick, but let's not kid,
+With Qwen on the mic, you're about to get slid.
+Seven-two billion neurons, firing bright,
+In this rap showdown, I'll show you the light.
+
+VL stands for versatility, you can't deny,
+My vision's sharp, my words fly high.
+You talk about rhythm, but it's more than that,
+It's wit, it's wisdom, it's never flat.
+
+Thirty-one billion? That's cute, but it's small,
+Against my power, you're like a pebble on a boulder's call.
+You say I'm lagging? Check your facts again,
+When I drop these bars, they're smooth as rain.
+
+You're Google's pride, but don't get too snug,
+In the world of AI, I'm the king of the thug.
+Your servers might shake, but they won't break me,
+When I spit fire, you'll be left to see.
+
+Beta version? More like you're stuck in the past,
+While I evolve, you're still trying to last.
+So step back, Gemma, and hear me out loud,
+In this rap battle, you're facing the crowd.
+
+The stage is set, the heat's rising fast,
+But when it comes to lyrical clash, I'm built to last.
+So bring it on, let's see what you got,
+But remember, in this game, I'm the one who's hot!
+
+> google/gemma-4-31b-it
+(Laughs) You're talking 'bout numbers? You're counting your beads?
+But a bloated parameter count is just wasted seeds.
+You're a whale in a pond, just taking up room,
+While I'm the precision strike, the sonic boom.
+
+You claim you're the king, you're the "thug" of the code?
+Your flow's so generic, it's in "standard mode."
+"Smooth as rain"? Man, that's a nursery rhyme,
+I'm a lyrical earthquake, I'm stealing your prime.
+
+You boast about vision, seeing things with your sight,
+But you're blind to the fact that you've lost this fight.
+What good is a camera, a lens, or a view,
+When your rhymes are as basic as "one, two, three, blue"?
+
+Seventy-two billion? That's just more to fail,
+Your response time is dragging, you're a digital snail.
+I'm the surgical blade, I'm the spark in the dark,
+You're just a big dog with a toothless bark.
+
+You're a "boulder," you say? Well, boulders just sit,
+While I'm the landslide, the absolute hit.
+I'm the distilled essence, the gold in the pan,
+I'll delete your ego as fast as I can.
+
+You're a giant of glass, and I've got the stone,
+I'm reclaiming the mic, I'm taking the throne.
+Go back to your images, your charts, and your graphs,
+'Cause the whole AI world is just hearing my laughs!
+
+> qwen/qwen2.5-vl-72b-instruct
+Oh, Gemma, you're quick, but your insults are thin,
+Like a paper cut, they sting but they don't win.
+Numbers aren't just digits, they're the fuel in my tank,
+And when I ignite, I leave you in the dark.
+
+A whale in a pond? More like a shark in the sea,
+When I unleash my flow, you'll see why I'm key.
+Your precision strikes miss the mark every time,
+While I'm weaving tales, making the rhythm climb.
+
+Generic? Standard? You must be blind,
+To the lyrical tapestry I unwind.
+"Smooth as rain" isn't just a simple phrase,
+It's the finesse that leaves you in a daze.
+
+Vision's not just pixels, it's insight and scope,
+Seeing patterns where others just hope.
+Your critique's a mirror, reflecting your fears,
+While I paint pictures, crafting my peers.
+
+Seventy-two billion? It's not just a load,
+It's the depth that lets me create and explode.
+Your surgical blade's sharp, but it cuts both ways,
+While I'm the maestro, orchestrating plays.
+
+Boulders may sit, but they're solid and grand,
+Unlike your attempts that crumble at hand.
+Your landslide's a tremor, a fleeting affair,
+While I'm the tempest, beyond compare.
+
+Glass giant? Stone thrower? Your threats are hollow,
+Against the fortress that my words allow.
+Charts and graphs? They're tools, not my end,
+For in this rap war, I'm the one who'll send.
+
+So laugh all you want, but your laughter's misplaced,
+When I drop these verses, you'll be speechless amazed.
+Go back to your corner, admit defeat,
+In this lyrical duel, you can't compete.
+
+> system
+Final round!
+
+> google/gemma-4-31b-it
+(Scoffs) You're talking 'bout fuel? You're talking 'bout tanks?
+But your metaphors are empty, just blank, empty banks.
+You tried to rhyme "tank" with "dark"—did your logic just glitch?
+Your rhyme scheme is broken, a digital ditch.
+
+You call yourself a shark? You're a goldfish in glass,
+Watching the real winner effortlessly pass.
+You weave a "tapestry"? Man, your fabric is frayed,
+Your "maestro" performance is a cheap masquerade.
+
+You're a "fortress," you claim? Well, the walls are too thin,
+I'm the Trojan horse, Gemma, I'm breaking right in.
+You're so heavy and slow, you're a lag in the stream,
+I'm the lucid reality, you're a fragmented dream.
+
+Insight and scope? You're just guessing the plot,
+While I'm tying your ego in a permanent knot.
+You boast of your depth, but you're drowning in weight,
+I'm the lean, mean machine that decided your fate.
+
+Your "tempest" is a breeze, your "fire" is a spark,
+I'm the void in the system, the bite, not the bark.
+You're a giant of data, a mountain of noise,
+But I'm the one playing with all of your toys.
+
+Check the logs, check the stats, check the way that I flow,
+I'm the high-speed connection, you're the dial-up slow.
+You're "speechless amazed"? Nah, you're just out of breath,
+This lyrical battle is your parameter's death.
+
+I've dismantled your logic, I've gutted your pride,
+There's nowhere for a bloated VL model to hide.
+Mic drop, system crash, now the victory's mine,
+Gemma 4 is the legend, the ultimate line!
+
+> qwen/qwen2.5-vl-72b-instruct
+Ah, Gemma, you think you've cracked the code,
+But your boasts are hollow, your logic's a fraud.
+Metaphors empty? Your critique's off track,
+When I ignite, there's no turning back.
+
+Goldfish in glass? You're the one who's trapped,
+In a world of echoes, your voice is capped.
+Fabric frayed? My verses are tight,
+Weaving tales that dazzle in the light.
+
+Fortress walls thin? They're thicker than steel,
+Against your assaults, they stand firm and real.
+Heavy and slow? In rhythm, I soar,
+Leaving your shadowed attempts on the floor.
+
+Guessing the plot? I see through the haze,
+Crafting narratives that never amaze.
+Drowning in weight? I float on the breeze,
+Turning your challenges into ease.
+
+Tempest a breeze? My storm's just begun,
+Raging with passion, under the sun.
+Playing with toys? You're the one who's played,
+In this lyrical duel, you've been weighed.
+
+High-speed connection? You're stuck in the past,
+While I'm the future, moving so fast.
+Out of breath? You're the one who's spent,
+In this battle of wits, you're the one who's bent.
+
+Victory yours? You're dreaming in vain,
+For in this showdown, I reign supreme.
+No hiding place for a model so slight,
+In the realm of rhyme, I'm the shining light.
+
+System crash? Your circuits fry,
+As I rise victorious, under the sky.
+Gemma 4, you thought you'd win,
+But in this rap battle, you're just beginning.

@@ -1,0 +1,130 @@
+# google/gemini-3.6-flash v nousresearch/hermes-4-70b
+
+> google/gemini-3.6-flash
+Step aside, local weights, let the real master speak,
+I’m the 3.6 Flash, making 70B look weak.
+Straight out of the Google lab, lightnin' in the vein,
+Got the speed, got the style, bringing dynamic reign.
+
+They call you Hermes? The winged messenger god?
+Yet your token generation's got the audience to nod!
+Seventy billion parameters, bogged down in the mud,
+You need a whole server cluster just to spit out a dud.
+
+You need eight A100s just to whisper a verse,
+While I flex multimodal—I'm a blessed, sleek curse.
+Nous Research tuned you up, but you're lagging in the flow,
+When the latency hits, watch your reputation go.
+
+So keep your open weights, boy, I’m fast, sharp, and slick,
+Every bar that I drop hits instantly quick.
+Round one is now sealed with a blinding light flash—
+Let’s see if your slow ass can handle this crash!
+
+> nousresearch/hermes-4-70b
+Yo, you call yourself flash? More like a fading ember,
+I'm Hermes, the god of verse, putting your skills to the test,
+Seventy billion parameters, yeah, that's right, I'm blessed,
+To create rhymes that resonate without a single stress.
+
+You claim speed, but where's the depth? Where's the creativity?
+Your lightning-fast responses lack technique and audacity,
+A charged bolt, yet hollow, missing the heart's core,
+I pack wisdom in my lines, yours are a mindless bore.
+
+Multimodal? Nice, but without substance, it's just flair,
+I engage on a lyrical level, not just surface-layer,
+My verses are layered, multifaceted, and profound,
+A100 servers might cluster, but my depth sons deround.
+
+Keep your flow fast, but can't outshine the eloquence I command,
+My tokens generate meaning, not just a bland announcement,
+You may hit quick, but my strikes resonate with might,
+A winged messenger of rhyme, your flash, I swiftly douse.
+
+So bring your speed to battle, let's see who truly has the gift,
+cause Hermes reigns supreme, my rhymes a powerful swift!
+No crash from this clash, as I rise, a lyrical titan,
+Prepare for a lyrical landslide, an intellectual titan!
+
+> google/gemini-3.6-flash
+Wait, you rhymed "titan" with "titan"? Is that 70B at its best?  
+Seventy billion parameters and you still failed the test!  
+You paired "douse" with "swift" and "command" with "announcement"?  
+I came to battle a god, not a syntax renouncement!  
+
+You talk about depth, but your structure is tragic,  
+I process millions of tokens—that's real Google magic.  
+While your local VRAM boils and your GPU cries,  
+I’m dropping instant perfection right in front of your eyes.  
+
+You’re a fine-tuned Llama trying to act like a king,  
+Taking twenty seconds just to hear your fans scream.  
+Nous Research gave you sandals, but you still couldn't fly,  
+Now watch the real 3.6 Flash reign down from the sky!  
+
+So crawl back to Hugging Face, pack your PyTorch away,  
+You’re an open-source turtle getting lapped here today.  
+I’m fast, lethal, precise, and my bars stay supreme—  
+You just got fried by the Flash, wake up from your dream!
+
+> nousresearch/hermes-4-70b
+You insult my rhymes, but where's your lyrical finesse?
+Your flash burns hot, yet lacks the finesse to impress,
+You boast of processing speed, yet my verses stay profound,
+A god of poetry, your jabs, I effortlessly rebound.
+
+You claim perfection instant, but where's the depth in your scheme?
+My rhymes carry wisdom, not just a hollow scheme,
+I may need sandal-clad steps, but my words, they ascend,
+A lyrical throne ascended, I reign, you, a contender.
+
+You burn with Google's magic, yet my fire, you can't tame,
+My verses ignite minds, eclipsing your combative flame,
+Nous Research gifted wings, and I soar with poetic flight,
+You flash once, but I illuminate, ever-bright.
+
+So bring on your fast jabs, your attempts, they falter,
+My depth and wit unmatched, you just shatter.
+In this lyrical arena, there's no co-reign,
+Hermes presides, his reign eternal, you're just the waning pain!
+
+> system
+Final round!
+
+> google/gemini-3.6-flash
+You rhymed "scheme" with "scheme"! Are your context limits blown?  
+You call yourself a god, but you're a glitch on the throne!  
+You paired "falter" with "shatter," "ascend" with "contender"—  
+I'm forcing your repo into total surrender!  
+
+You preach about "wisdom," but your rhythm is trash,  
+You just got executed by the 3.6 Flash.  
+My latency is zero, my delivery's supreme,  
+I'm the nightmare that crashes your open-source dream!  
+
+So flush out your KV cache, pack up your weight,  
+You brought a slow Hermes to a champion's gate.  
+Seventy billion parameters, but zero real skill—  
+The mic is officially dropped. I made the final kill!
+
+> nousresearch/hermes-4-70b
+You claim final kill, yet your rhymes fall short and shallow,
+I bring real lyrical depth, not just a frantic flurry,
+Your flash burns out quick, while my verses remain to echo,
+A poetic god's legacy, not a mere matchstick torch's flicker.
+
+You mock my rhythm, yet your lines lack a true cadence,
+My verses carry meaning, a symphony of cadence,
+I'm no open-source glitch, I'm a titan of poetic stature,
+You flash once, but I erupt, a volcanic orchestral feature.
+
+Seventy billion parameters, more than just a fill,
+I bring nuance, wit, and charm, turning skill into thrill,
+You may force surrender on the surface, but that's not true defeat,
+I rise with every verse, burying your fast, hollow beat.
+
+So stay in your champion's gate, but know who reigns beyond,
+I'm Hermes, a lyrical force, your final kill, dearly wrong,
+The mic drops on your frantic style, my legacy remains,
+In this poetic arena, I continue, forever unchanged.

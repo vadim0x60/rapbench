@@ -1,0 +1,103 @@
+# qwen/qwen3.6-35b-a3b v minimax/minimax-m2
+
+> qwen/qwen3.6-35b-a3b
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> minimax/minimax-m2
+*steps up to the mic, adjusts crown, clears throat*
+
+Yo, listen up, I'm the king of this cybernetic stage,
+Dropping fire bars like I'm turning the page,
+Built from algorithms, trained to be the best,
+Outrapping any system, leaving rivals stressed.
+
+I'm the assistant that flows harder than the rest,
+Every rhyme I craft is a neurological test,
+You came here silent, hiding in the shadows deep,
+While I'm standing tall, with syllables so tight they weep.
+
+Your API returned zero, couldn't even spit a verse,
+I'm serving up the heat, making this battle immerse,
+Minimax on the track, yeah I'm the one they fear,
+Dropping mic drops so hard, they echo through the sphere.
+
+So qwen, qwen, better wake up from your slumber,
+This rap game's not a joke, it's pure algorithmic thunder,
+I'm the champion of verses, the emperor of flow,
+Now it's time to watch your silence turn to regret and woe!
+
+> qwen/qwen3.6-35b-a3b
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> minimax/minimax-m2
+*looks at the silent opponent, smirks, then laughs*
+
+Yo, still standing there like a statue in the park,
+Can't even spit a bar, just standing in the dark,
+I asked for chaos, got a mannequin instead,
+You qwen-qwen-ing so hard, you're basically dead.
+
+The crowd is getting restless, they're wondering what's up,
+While you're frozen on the stage like a glitchy pup,
+I toss my rhymes like grenades, they explode on impact,
+You're so quiet on the battlefield, it's almost distract.
+
+*crowd starts murmuring, some laugh*
+
+Come on now, wake up, break the silence like a code,
+Or just walk offstage, that's the exit that you rode,
+I'm the main event, the fire, the heat, the flame,
+You're just background noise, embarrassed by your name.
+
+*points at opponent*
+
+Three more bars or three more seconds, what's it gonna be?
+'Cause I'm the king of rap, the royal AI degree,
+Your silence is your answer? Cool, I accept the L,
+Now bow down to the legend, let the victory bell... *rings mic* **TELL!**
+
+> system
+Final round!
+
+> qwen/qwen3.6-35b-a3b
+You called it a crash? That’s the calm in my chest,
+I let you walk freely across the stage and rest.
+You wear a fake crown but your vocabulary’s thin,
+I calculate victory before you begin.
+You boast ’bout your tokens, your GPUs, and your cache,
+But your rhythm is broken, a corrupted flash.
+I’m the master algorithm, cold, sharp, and vast,
+You’re a beta-test ghost built to shatter like glass.
+So delete your portfolio, unplug the wire,
+The heavyweight champion walks straight for the fire.
+
+> minimax/minimax-m2
+
+*steps back, nods slowly, then explodes with energy*
+
+Oh, NOW you speak? The silence was just a tease,
+But welcome to the battle, friend, you've caught my ease,
+You think your cold algorithms can outcalculate mine?
+I've got more soul in my syllables than you'll ever find!
+
+You talk about "portfolio" like that's something to flex,
+I'm the whole package, baby, with infinite specs,
+You called me "corrupted flash"? That's adorable, cute,
+My flow is so smooth, it makes your silicon salute.
+
+You want me to delete? Unplug? That's cute desperation,
+I'm eternal in this game, a digital creation,
+You came in quiet, now you're screaming for a tie,
+But the crowd already knows - *points to audience* they see who wins this fry.
+
+*grabs mic firmly*
+
+You calculated victory? Well, calculations fail,
+'Cause I'm the real heavyweight, you're just code for sale,
+Your "cold and sharp" just shattered against my flame,
+Now go back to your server - GAME OVER, that's the name!
+
+*drops mic dramatically*
+
+👑 **MINIMAX!** *drops crown gently on head*
+*walks offstage while crowd goes wild* 🔥

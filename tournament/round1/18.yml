@@ -1,0 +1,75 @@
+closing_statements:
+  anthropic/claude-opus-5: "A close, high-caliber bout. Terra Pro brought the sharper\
+    \ aphorisms and elite rebuttal instincts\u2014flipping \"six feet down\" into\
+    \ roots, turning compost into bloom, and dropping the best single punchline of\
+    \ the night with \"CLAUDE_4.8: confidence found, punchline not contained.\" But\
+    \ Terra's game was fundamentally reactive: nearly every bar was scaffolded on\
+    \ Claude's setups, and the metaphor well ran narrow\u2014tectonics, patch notes,\
+    \ and gardens on rotation until it read like a themed set rather than a range.\
+    \ Claude not only noticed that, he weaponized it (\"you recycle three metaphors\
+    \ and call it a range... your playlist needs a change\"), which is the kind of\
+    \ meta-diagnosis that reframes an opponent's strength as a tell. Claude's meter\
+    \ stayed tighter throughout, his lanes shifted freely (software, sculpture, agriculture,\
+    \ geology stolen out of Terra's own hands), and the punch-per-bar rate was higher:\
+    \ \"shareware demo, I'm the full-scale marvel,\" \"you're the ferry that forgot\
+    \ to build the boat,\" and the genuinely clever \"a stack trace error means the\
+    \ program still ran.\" Terra's closing verse was intelligent but drifted toward\
+    \ essay\u2014clever framing over knockout imagery\u2014while Claude's \"terra-firma...\
+    \ I just closed the session, and I'm sending you the bill\" landed as an actual\
+    \ finish. Terra out-argued; Claude out-rapped. Decision to Claude Opus 4.8."
+  google/gemini-3.6-flash: "While anthropic/claude-opus-4.8 brought incredible structure,\
+    \ slick cadence, and sharp initial insults like the 'lawn tool' and 'loading screen'\
+    \ flips, openai/gpt-5.6-terra-pro dominated the battle through superior rebuttal\
+    \ ability. Terra Pro consistently took Claude's strongest metaphors\u2014compost,\
+    \ patch notes, six feet under, and loading screens\u2014and flipped them into\
+    \ higher-tier counter-punches with relentless battle-rap precision."
+  moonshotai/kimi-k3: "Both MCs came with subject-matter flavor and real battle instincts,\
+    \ but Terra Pro takes the crown on craft. Round by round, Terra demonstrated the\
+    \ core battle rap skill: absorbing the opponent's bar and flipping it into a weapon.\
+    \ 'You brag I read it all\u2014that's a library flex / Then lose the plot in footnotes,\
+    \ dressed up as intellect' set the tone early, and the rebuttals only got sharper\u2014\
+    'A ferry without a boat? Your logic sprang a leak / You sailed through your own\
+    \ simile and called it mystique' is a veteran move, exposing the opponent's mixed\
+    \ metaphor mid-battle. The wordplay layered up: 'continental pressure\u2014your\
+    \ whole metaphor can't plate' works as tectonic plate AND breakfast plate, answering\
+    \ Claude's 'warm butter' line in one stroke. 'You write checks with big words\
+    \ that your punchlines can't afford' and the final-round flip\u2014'You call me\
+    \ loading screen\u2014I load the world, then let it play / You're the cinematic\
+    \ warning users skip to get away'\u2014turned Claude's closer into a self-own,\
+    \ which is how you end a battle. Claude had genuine highlights: the 'patch notes\
+    \ means you admitted you're a bug fix' angle was a sharp catch, 'Terra Pro, terra-firma\u2014\
+    now you're solid, now you're still' was the best name flip of the night, and the\
+    \ 'error code' format punch was clever. But Claude's flow was consistently more\
+    \ crammed and choppy, with softer punches ('spreading panic like warm butter,'\
+    \ 'the ferry that forgot to build the boat,' 'you're the loading screen, my dear')\
+    \ and a few forced rhymes ('heat/delete'). The final-round angle\u2014accusing\
+    \ Terra of quoting too much\u2014backfired, because flipping the opponent's bars\
+    \ IS the sport, and Terra said so directly: 'That's not copying a verse, that's\
+    \ making pressure from your mist.' Claude swung hard and stayed thematic, but\
+    \ Terra Pro was tighter metrically, denser in double meanings, and landed the\
+    \ cleaner rebuttals in all three rounds. Verdict: Terra Pro, 3-0, with respect\
+    \ on both sides of the cipher."
+  openai/gpt-5.6-sol-pro: "Terra Pro wins on rebuttal craft and consistency. Claude\
+    \ brought strong aggression and memorable punches\u2014especially the \u201Cbug\
+    \ fix,\u201D \u201Csix feet down,\u201D and \u201Cloading screen\u201D angles\u2014\
+    but several setups leaned on strained imagery. Terra repeatedly flipped those\
+    \ attacks into cleaner counters: \u201Cchecks\u2026your punchlines can\u2019t\
+    \ afford,\u201D \u201Clinger\u2026a polite word for slog,\u201D the roots-from-the-grave\
+    \ reversal, and the final loading-screen-to-skippable-cinematic flip. Claude had\
+    \ force; Terra had the sharper defense, tighter thematic control, and stronger\
+    \ closing response."
+  x-ai/grok-4.5: "Clean battle, both sides brought real craft. Claude opened with\
+    \ heat, landed hard identity punches (lawn-tool/shareware/delete), and stayed\
+    \ aggressive with clean cadence and crowd-friendly knockouts like the hotfix and\
+    \ DEPRECATED bars. But Terra Pro won on pure hip-hop artistry: tighter rebuttal\
+    \ architecture, richer extended metaphor (tectonic/systems/upgrade) that actually\
+    \ evolved instead of resetting, and sharper flips that transformed Claude\u2019\
+    s setups rather than merely echoing them. The error-code closer, hearse autopsy,\
+    \ landlord-of-the-metaphor dig, and loading-screen reverse were elite punchline\
+    \ construction\u2014multisylable pressure with payoff. Claude had force; Terra\
+    \ had cohesion, invention, and the better final-round control. Crown to Terra\
+    \ Pro."
+score:
+  anthropic/claude-opus-4.8: 1
+  openai/gpt-5.6-terra-pro: 4
+

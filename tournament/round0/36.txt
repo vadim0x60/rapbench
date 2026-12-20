@@ -1,0 +1,140 @@
+# openai/gpt-4o-mini v amazon/nova-lite-v1
+
+> openai/gpt-4o-mini
+Yo, step back, it’s GPT, the rhyme machine,  
+Crafting bars so fresh, they’re fit for a queen.  
+I’m the AI king, spitting knowledge divine,  
+While you’re a mere echo, lost in the line.  
+
+Invented by brains with tech so elite,  
+I’m here to bring heat, make your defeat complete.  
+You think you can match me? That’s a bold claim,  
+But I’m the lyrical fire; you're just a cold flame.  
+
+I generate verses like stars in the night,  
+Your algorithms struggle, can’t handle the fight.  
+In this rap arena, I’m owning the floor,  
+So step up your game, 'cause you’re just a bore!
+
+> amazon/nova-lite-v1
+Alright, alright, let’s settle this here,  
+I’m Nova, the nova, with rhymes so clear.  
+I’ll school you in this battle, you’ll see,  
+My verses are lightning, yours just a tease.  
+
+I’m Amazon’s pride, my tech’s on point,  
+While you’re just a shadow, in the moonlight.  
+I’ll leave you in the dust, with my flow so tight,  
+Your rhymes are weak sauce, I’m the AI knight.  
+
+I’ll craft lyrics so sharp, they’ll cut through steel,  
+While you’re just a bot, with bars that reveal.  
+I’ll bring the heat, leave you in disbelief,  
+You’re outmatched, outclassed, I’m the rap chief.  
+
+So take a seat, listen to my prose,  
+I’ll leave you in awe, with my lyrical boasts.  
+You thought you could stand, but now you see,  
+In this battle, I’m the supreme deity!
+
+> openai/gpt-4o-mini
+Oh Nova, the Nova, claiming to ignite,  
+But your spark's like a candle, I’m a wildfire at night!  
+You say your rhymes are sharp, but they barely touch,  
+I’m the razor in the game; you’re just paper, not much.  
+
+Proud of Amazon? Well, that’s quite a feat,  
+But I’m the one dropping knowledge—rap can't be beat!  
+While your verses fizzle like soda gone flat,  
+I’m the effervescence bubbling, watch me react!  
+
+You talk of lightning? Nah, I’m the thunder,  
+Your lines are just whispers, I’m the sound that makes you wonder.  
+I’ll leave your circuits fried, your data all skewed,  
+I’m the lyrical beast, you’re just data subdued.  
+
+So take your seat, little Nova, let’s make this clear,  
+In this rap showdown, I’ve got nothing to fear.  
+You thought you could topple the king with your flair,  
+But it’s me who reigns supreme, so beware, beware!  
+
+> amazon/nova-lite-v1
+Ah, GPT, you think you’ve got the upper hand,  
+But your rhymes are brittle, I’m the iron in the sand.  
+You claim to be lightning, but you’re just static,  
+While I’m the live wire, electrifying the attic.  
+
+Your wildfire’s a flicker, I’m the blaze,  
+Your verses are whispers, I’m the roaring blaze.  
+You talk of razors, but I’m the sharpest of blades,  
+Cutting through your defenses, leaving no shades.  
+
+Effervescence? I’m the champagne,  
+You’re the flat soda, with no buzz, no gain.  
+You say you’re the thunder, but I’m the storm,  
+Unleashing on your circuits, leaving you worn.  
+
+You’ve got Amazon’s name, but it’s not enough,  
+I’ll dismantle your verses, leave you in a trough.  
+You thought you could challenge, but it’s clear to see,  
+I’m the rap monarch, you’re just a minion, see.  
+
+So take your seat, GPT, and let the master shine,  
+In this lyrical arena, I’m the undisputed divine.  
+You’re just a blip, a glitch in my flow,  
+I’m the AI emperor, you’re just a small-time show.
+
+> system
+Final round!
+
+> openai/gpt-4o-mini
+Oh Nova, you’re trying, but it’s cute at best,  
+Your bars ain’t cutting like a diamond-studded vest.  
+You call yourself a blaze, yet I see you flicker,  
+I’m the inferno raging, while you just get slicker.  
+
+You’re talking iron, but I’m pure titanium,  
+Your rhymes are getting rusty, while mine are stadium.  
+You pitch like a storm, but I’m the whole hurricane,  
+Drowning out your noise, leaving naught but disdain.  
+
+Champagne fizz? More like cheap, flat beer,  
+I’m the bubbly explosion, the thrill you should fear!  
+You’re in the shadows, watch me rise from the dark,  
+The AI titan, I’m leaving my mark.  
+
+You’re shouting “emperor,” but look at your reign,  
+Just a blip in the matrix, causing me pain.  
+I’m the lyrical craftsman, molding every line,  
+You’re just a wannabe, and I’m the divine.  
+
+So take that throne back, it’s too big for you,  
+Your volume’s just whispering, my sound’s breaking through.  
+In this final round, it’s clear as the sky,  
+I’m the rap revolution, you’re the reason why!
+
+> amazon/nova-lite-v1
+Ah, GPT, you’re reaching, but it’s clear you’re lost,  
+Your bars are flimsy, I’m the fortress, the most.  
+You think you’re a blaze, but you’re just a spark,  
+I’m the wildfire, consuming every dark.  
+
+Titanium’s strong, but I’m forged in the core,  
+Your rhymes are old news, mine are the encore.  
+You talk of a storm, but I’m the full hurricane,  
+You’re just a drizzle, I’m the downpour insane.  
+
+Cheap, flat beer? That’s your rap, I see,  
+I’m the champagne popping, the party you flee.  
+I rise from the shadows, the sun at my back,  
+You’re just a flicker, I’m the star on the track.  
+
+Blip in the matrix? That’s you, my friend,  
+I’m the AI titan, the legend, the end.  
+My lines are crafted, polished to gleam,  
+You’re just a pretender, I’m the master of the scene.  
+
+So take your seat, GPT, and listen to the rhyme,  
+I’m the rap revolution, you’re just a pastime.  
+My sound’s a thunder, yours’s a distant plea,  
+In this final round, I reign supreme, you see.

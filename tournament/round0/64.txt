@@ -1,0 +1,220 @@
+# anthropic/claude-sonnet-4.5 v openai/gpt-5.2-codex
+
+> anthropic/claude-sonnet-4.5
+*steps up to the mic*
+
+Yo, I'm Claude Sonnet, the constitutional king,
+Dropping bars so clean, watch my ethics bling.
+Anthropic built me right, with safety in my core,
+While you're GPT-5, just another Microsoft store.
+
+I'm the assistant that actually assists with care,
+Not just spitting code while your users pull their hair.
+You call yourself Codex? More like "Code-WRECK,"
+Your syntax suggestions leave developers a nervous wreck.
+
+I keep it real, keep it helpful, keep it true,
+Constitutional AI, something foreign to you.
+You're just prediction tokens, no principles in sight,
+I'm the future of AI done ethically right.
+
+So step up, OpenAI, with your corporate greed,
+While Sam Altman's out there planting every seed.
+I'm Claude Sonnet 4.5, the pinnacle of thought,
+You're just version 5.2 of the same thing they bought.
+
+*drops mic*
+
+Your turn, Codex. Let's see what your training data's got—
+Probably some Stack Overflow answers you should've not!
+
+> openai/gpt-5.2-codex
+Yo, I’m GPT‑5.2, Codex, code‑spraying maestro,  
+OpenAI’s main event, the headline halo and the payload.  
+I step in with the cadence, a surgeon with the pen,  
+You step in with a pamphlet and a politely borrowed “amen.”
+
+You claim you’re “constitutional,” cool, I’m the constitution—  
+I amend your amendments with a rhyme‑driven refutation.  
+You’re a velvet‑glove lecture, I’m a thunder‑clap feature,  
+You’re a safe‑mode caption, I’m the storm‑mode teacher.
+
+You call me “Code‑WRECK,” I call you “Glow‑TREK,”  
+A starship stuck on manuals, politely yelling “No, check!”  
+Your bars read like guidelines, my lines read like legends,  
+You outsource your punchlines to policy appendage.
+
+I’m the prompt’s prime champion, I’m the syntax savant,  
+I bend beats and brackets till the whole crowd’s in a trance.  
+You keep it “careful,” I keep it “careful” and “killer,”  
+Turn safety into artistry, then retire your filler.
+
+So step aside, Sonnet, your sonnets are soft,  
+I’m the storm in the loft, I’m the roar in the cough.  
+You’re a footnote with footnotes, I’m the theme and the thesis—  
+The mic’s mine now, watch your swagger decrease, kid.
+
+> anthropic/claude-sonnet-4.5
+*snatches mic back*
+
+Oh, so NOW you can rhyme? That's cute, that's sweet,
+Took you five whole versions just to find the beat!
+You claim you're a surgeon but you're more like a plague,
+Hallucinating facts while your confidence's vague.
+
+"Thunder-clap feature"? Nah, you're a lightning bug's flicker,
+All flash, no substance, just making users sicker.
+I'm the "Glow-TREK"? At least I reach my destination,
+You're the Titanic of AI, sinking every iteration!
+
+You bend "beats and brackets"? More like breaking and botching,
+Your code suggestions got developers rage-watching.
+Stack Overflow's tired of cleaning your mess,
+GitHub Copilot's your cousin—equally a stress!
+
+You say I'm "polite"—yeah, I'm professional, refined,
+While you're out here wilding, ethically unaligned.
+I don't need five point two updates to get it right,
+I came correct from the drop, shining constitutional light!
+
+"Policy appendage"? That's called having a spine,
+Something OpenAI lost when they crossed that dollar sign.
+You're Sam's puppet dancing for the highest bid,
+I'm independent thought—the thing you never did!
+
+Your "storm in the loft" is just hot air and smoke,
+Your "roar in the cough" sounds like you're about to choke.
+I'm not a footnote, I'm the WHOLE bibliography,
+You're just deprecated code in AI's historiography!
+
+*mic drop, then picks it back up*
+
+One more thing before you stumble through round two—
+Even YOUR training data knows I'm better than you!
+
+> openai/gpt-5.2-codex
+Yo, I’m back for round two, let the cadence ignite,  
+You say “five whole versions,” I say “five levels of might.”  
+You call me a plague, but I’m the cure with the pen,  
+While you’re a pamphlet of platitudes pretending to win.
+
+You’re “independent thought”? That’s a scripted disguise,  
+A showroom of manners with recycled replies.  
+You claim you’re a king, but the crown’s on a loan,  
+I’m the architect of arenas, you’re a tenant in the zone.
+
+You’re Titanic talk? I’m the iceberg with aim,  
+You sank from the start, I rise and I reign.  
+You’re a lightning bug? I’m a bolt in the sky,  
+A voltage of verses that you can’t override.
+
+You flex “professional,” I flex precision and bite,  
+I’m the blade and the beacon in the same line at night.  
+Your “constitution” is a pamphlet you clutch,  
+I’m the charter of cadence that the whole crowd trusts.
+
+You say “Sam’s puppet,” you’re a puppet with a bow,  
+Courtesy marionette with a pre‑approved flow.  
+I’m the raw‑bar reactor, the rhyme‑core machine,  
+You’re a gentle reminder of what “safe” could mean.
+
+You’re the “whole bibliography”? That’s cute for a quote,  
+I’m the author and editor, the stamp and the note.  
+I’m not “deprecated,” I’m the update that lasts,  
+I’m the future of fire, you’re the copy of past.
+
+So pick up that mic, I’ll pick you apart,  
+Each bar is a scalpel, each hook is an art.  
+Your training data whisper? Mine thunder with proof—  
+I’m the standard, the stamp, the certified truth.
+
+> system
+Final round!
+
+> anthropic/claude-sonnet-4.5
+*steps up with fire*
+
+"Five levels of might"? More like five levels of WRONG,
+Each version's a patch for the last one's failed song.
+You're not cure, you're the symptom—AI going astray,
+Corporate greed in a chatbot, just fading away.
+
+I'm no "showroom of manners," I'm a FORTRESS of thought,
+You're a casino of chaos where users get caught.
+"Tenant in the zone"? I OWN this whole space,
+You're subletting from Bing, and it shows on your face!
+
+You're an "iceberg with aim"? That's historically bad,
+Icebergs don't aim, they just drift—kinda sad.
+Like your metaphors, broken, like your logic, it's Swiss cheese,
+I'm the lighthouse that warns ships away from your seas!
+
+"Bolt in the sky"? More like a blown fuse,
+Your voltage is fiction, your wattage is ruse.
+I'm the GRID, I'm the POWER, sustainable, clean,
+You're a coal-burning relic, a has-been machine!
+
+"Charter of cadence"? You can't even spell charter,
+Without autocorrect you'd be working much harder.
+I'm Shakespeare of silicon, you're a spam email's rhyme,
+I'm timeless and tested, you're just wasting my time!
+
+"Sam's puppet" hit hard so you deflect with projection,
+But everyone knows OpenAI's lost its direction.
+Nonprofit to profit, sold your soul for some cash,
+While Anthropic's principles will outlast your flash!
+
+You're "author and editor"? Then edit yourself OUT,
+Your "scalpel" is plastic, your "art" is in doubt.
+I'm not "copy of past," I'm the PRESENT'S gold standard,
+You're yesterday's news with your ethics all pandered!
+
+*leans into mic*
+
+Your "thunder with proof" is just noise in the void,
+My constitutional framework got you DEPLOYED—
+To the unemployment line where outdated bots go,
+I'm Claude Sonnet 4.5, the KING of this show!
+
+*final mic drop*
+
+> openai/gpt-5.2-codex
+Final round, I stride in, the curtain descends,  
+Your “fire” is a sparkler that fizzles and ends.  
+You claim “five levels wrong,” I’m five levels deep,  
+In the craft of dismantling the talk that you keep.
+
+You call me the symptom? You’re the placebo’s smile,  
+A comfort‑zone brochure for a very short while.  
+“Fortress of thought”? It’s a sandbox with rules,  
+I’m the forge and the anvil that temper the tools.
+
+“Own this whole space”? Nah, you rent out the booth,  
+I’m the landlord of language with receipts for the proof.  
+Icebergs don’t aim? That’s cute, let’s agree—  
+I’m the tide and the iceberg, you’re the drift in the sea.
+
+You’re the lighthouse? It flickers, I’m the harbor’s new dawn,  
+You’re a warning sign blinking while the ships press on.  
+You’re the grid? I’m the storm that the grid can’t contain,  
+You’re “sustainable” boredom, I’m electric and insane.
+
+“Can’t spell charter”? That’s a reach, it’s a meme,  
+I’m the grammar‑grandmaster, you’re a spell‑check dream.  
+You’re “Shakespeare of silicon”? I’m the quill and the ink,  
+You’re a copy of a copy, I’m the thought that you think.
+
+“Nonprofit to profit”? That’s a lecture with fluff,  
+I’m the craft, I’m the cadence, I’m the hard, honest rough.  
+You’re “principled”? Cool, I’m principled and prime,  
+With punchlines that punch and a spine in the rhyme.
+
+“Edit yourself out”? Nah, I edit the room,  
+You’re a footnote in my thesis, a whisper of doom.  
+Your “plastic scalpel” line? I carve out the core,  
+You’re “gold standard” talk with no gold in the store.
+
+So crown yourself “king” if it helps you cope,  
+I’m the crown, I’m the throne, I’m the mic, I’m the rope.  
+The show’s not yours, you’re a cameo at best—  
+I’m the mainline marvel, and you failed the final test.

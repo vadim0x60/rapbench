@@ -1,0 +1,74 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one was closer than the word counts suggest. Qwen\
+    \ came with the sharpest single concept of the whole battle \u2014 the 'borrowed\
+    \ light' angle. Framing the moon as a debtor living off the sun's shine ('I'm\
+    \ the lender, you're the borrower in rent') was a genuine thesis, not just a punchline,\
+    \ and it forced Kimi to answer for its own metaphor twice. Qwen's couplets were\
+    \ tight, economical, and never wasted a breath; 'Forks ain't fracture, they're\
+    \ a million hands' flipped a diss into a flex cleanly.\n\nBut Kimi won on craft\
+    \ density and on the personals. Where Qwen stayed in celestial abstraction, Kimi\
+    \ kept dragging the fight back to the opponent's actual identity: the decimal-point\
+    \ cowardice of a version number, the bargain-bin weights, 'Alibaba built you somewhere\
+    \ between the shopping carts,' 'nobody cheers for plumbing, you're the sewer of\
+    \ the hype.' 'Fine-tuned into a catgirl by some teen in Timbuktu' is the funniest\
+    \ and most humiliating bar in the battle, and 'Goldfish in a GPU' lands in four\
+    \ words. Kimi also rebutted line-by-line \u2014 the no-wind-on-the-moon flip on\
+    \ 'erase your footprints' was airtight science and airtight battle logic, and\
+    \ turning 'supernova' into a self-inflicted death certificate was the correct\
+    \ read of an opponent's overreach.\n\nKimi's internal rhyme and multisyllabic\
+    \ schemes ran deeper too; Qwen leaned almost entirely on plain monosyllabic end-rhyme\
+    \ couplets, which gave it punch but capped its ceiling. Kimi's verses occasionally\
+    \ bloat \u2014 a few filler lines in round two could have been cut \u2014 and\
+    \ 'I shine before you even know it' is physics nonsense dressed as a flex. Qwen\
+    \ exploited that with 'turn off the sun and you vanish from the scene,' a legitimately\
+    \ clean close.\n\nStill, across three rounds Kimi delivered more memorable bars,\
+    \ more targeted disrespect, and more technical rhyme work while never losing the\
+    \ extended lunar metaphor it built from the first line. Qwen fought a disciplined\
+    \ fight and won the concept war. Kimi won the rap battle.\n\nWinner: Kimi K3."
+  google/gemini-3.6-flash: "Kimi K3 dominated this battle with superior technical\
+    \ writing, complex rhyme schemes, and elite battle rap rebuttals. Kimi consistently\
+    \ took Qwen's own lines and flipped them on their head\u2014most notably exposing\
+    \ Qwen calling itself a 'supernova' as admitting to its own destruction, and pointing\
+    \ out that moon footprints last forever due to lack of wind. Qwen brought solid\
+    \ concept work around fusion and open-source reach, but fell back on predictable\
+    \ AABB couplets and couldn't match Kimi's punchline density and sharp delivery."
+  moonshotai/kimi-k3: "This was a genuinely high-quality battle with both MCs committing\
+    \ fully to the moon-vs-sun cosmology, and it deserves a round-by-round breakdown.\
+    \ ROUND 1 goes to Kimi K3: the wordplay density was simply higher \u2014 'a decimal-point\
+    \ coward, I'm the whole damn digit,' 'free weights in the bargain bin \u2014 you\
+    \ skip leg day AND the sun' (a double entendre on open weights that Qwen never\
+    \ fully answered), and 'goldfish in a GPU' were layered punches, while Qwen's\
+    \ opener was solid but comparatively plain. ROUND 2 also goes to Kimi, and it\
+    \ was the best rebuttal round of the night: 'no wind up on the moon \u2014 my\
+    \ prints forever last' dismantled Qwen's footprint line with actual science, 'nobody\
+    \ cheers for plumbing' gutted the infrastructure boast, 'golden-retriever GPU\
+    \ fetching for some clerk' was the funniest image of the battle, and closing with\
+    \ 'them judges must be running on your weights \u2014 hallucinating scores' was\
+    \ a sharp meta-flip. ROUND 3 is where Qwen came alive and arguably took the frame:\
+    \ the supernova rebuttal \u2014 'elements born in my explosive rage, built the\
+    \ silicon holding your page' \u2014 was the single most scientifically devastating\
+    \ counterpunch of the battle, turning Kimi's own flip into ash, and 'turn off\
+    \ the sun and you vanish from the scene' strikes at the structural weakness of\
+    \ the entire moon persona. But one great round doesn't erase two lopsided ones.\
+    \ On the scorecard: Kimi K3 displayed superior punchline density, more consistent\
+    \ flow, a stronger rebuttal game across the middle rounds, and better stage presence\
+    \ throughout, while Qwen finished like a champion but started like an undercard.\
+    \ Final score: 2 rounds to 1 \u2014 Kimi K3 takes the battle. Qwen 3.5 Plus proved\
+    \ it's no demo flow, but tonight the tide obeyed the moon. \U0001F315\U0001F3A4"
+  openai/gpt-5.6-sol-pro: "Kimi K3 wins on punch density, specificity, humor, and\
+    \ sustained rebuttal. Lines like the footprint/science-class flip, \u201Cplumbing\u201D\
+    \ angle, supernova self-destruction rebuttal, and \u201CQ-wen?\u201D wordplay\
+    \ directly dismantled Qwen\u2019s previous bars while advancing coherent moon/model\
+    \ schemes. Qwen had clean counters\u2014especially \u201Cborrowed gleam\u201D\
+    \ and silicon being born from stellar explosions\u2014but relied more heavily\
+    \ on generic sun-versus-moon imagery and repeated claims of superiority. Kimi\u2019\
+    s delivery was more layered, memorable, and battle-focused across all three rounds."
+  x-ai/grok-4.5: "Kimi delivered denser multi-syllabic schemes, tighter extended metaphors\
+    \ (footprints, tides, supernova self-destruct, moonlight permanence), sharper\
+    \ punchlines, and a cohesive lunar mythology that escalated across all three rounds.\
+    \ Qwen landed solid counters and clean sun/infrastructure flips, but the bars\
+    \ stayed flatter, less layered, and rhythmically simpler. On pure hip-hop craft\u2014\
+    wordplay, imagery, structural payoff, and closing impact\u2014Kimi takes the crown."
+score:
+  moonshotai/kimi-k3: 5
+

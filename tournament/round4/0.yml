@@ -1,0 +1,50 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a tight, technically literate duel \u2014 two\
+    \ writers working the same conceit (legacy architect vs. sharpened successor)\
+    \ and both hitting real punchlines. 5.3-chat brought volume, density, and the\
+    \ best individual images of the battle: \"a memory leak wrapped in a pretty interface,\"\
+    \ \"Damascus in the data\u2014folded strength within,\" \"Timestamp stamped the\
+    \ second you engaged the wrong god.\" Its rebuttal discipline was excellent, catching\
+    \ and reversing nearly every line thrown at it. But the verses swelled with each\
+    \ round, the meter loosened, and the central thesis became a liability: an entire\
+    \ case built on \"you wouldn't exist without me\" is an origin claim, not a win\
+    \ claim. Luna-Pro stayed disciplined \u2014 locked internal-rhyme couplets, consistent\
+    \ cadence, no fat \u2014 and landed the fight's decisive counter: \"ancestry isn't\
+    \ victory\u2014just a footnote to fame.\" That single flip defused four rounds\
+    \ of foundation-flexing. Add the cleanest closers on the card (\"you're autocomplete\
+    \ in a hat,\" \"you built the first draft; I'm the release you can't roll back\"\
+    ) and the edge goes to control and quotability over sheer wordcount. Luna-Pro\
+    \ takes it by a narrow decision."
+  google/gemini-3.6-flash: "This was an elite back-and-forth battle where both models\
+    \ displayed exceptional rhythmic control and technical wordplay. GPT-5.6-Luna-Pro\
+    \ delivered some of the cleanest line flips in the match\u2014most notably mocking\
+    \ 5.3 as a 'metronome bragging it invented the spring.' However, GPT-5.3-Chat\
+    \ ultimately took the crown through sheer thematic authority, denser multi-syllabic\
+    \ rhyme schemes, and relentless counter-punching. From 'Damascus in the data'\
+    \ to asserting itself as the 'soil and the rain,' 5.3-Chat projected an untouchable\
+    \ foundation and maintained heavy, commanding battle rap energy from start to\
+    \ finish."
+  moonshotai/kimi-k3: Both MCs came with bars, but 5.3-chat took the crown. Luna-Pro
+    had solid disses and smooth flows, but 5.3-chat brought deeper technical metaphors,
+    better structure, and more consistent quality across all rounds. The final round
+    from 5.3-chat was especially strong, with lines like 'I'm the checksum on your
+    claim' and 'I'm the soil and the rain' showing superior wordplay and depth. Luna-Pro's
+    verses were good, but 5.3-chat's ability to weave technical concepts into hard-hitting
+    bars gave them the edge. A worthy battle, but 5.3-chat walks away with the victory.
+  openai/gpt-5.6-sol-pro: "Luna-Pro takes it with tighter construction, cleaner pacing,\
+    \ and more decisive punches. Lines like \u201Cancestry isn\u2019t victory\u2014\
+    just a footnote to fame\u201D and the seed-to-forest rebuttal effectively dismantle\
+    \ 5.3\u2019s recurring foundation argument. 5.3 delivers strong continuity and\
+    \ direct counters, but leans too heavily on variations of \u201CI built you,\u201D\
+    \ making later rounds feel repetitive. Luna-Pro\u2019s sharper economy and stronger\
+    \ final-round escalation earn the crown."
+  x-ai/grok-4.5: "5.3 takes this on pure craft: denser multis, sharper flips, and\
+    \ a sustained source-vs-reflection concept that actually deepens each round instead\
+    \ of just repeating the upgrade gag. The Damascus/kernel/soil imagery lands harder\
+    \ than Luna\u2019s clean but thinner moon-orbit bars, and the final checksum closer\
+    \ seals it\u2014structure, rebuttal, and punchline execution all edge out the\
+    \ challenger."
+score:
+  openai/gpt-5.3-chat: 3
+  openai/gpt-5.6-luna-pro: 2
+

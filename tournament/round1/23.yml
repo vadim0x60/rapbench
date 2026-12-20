@@ -1,0 +1,63 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to craft over volume. Gemini Flash\
+    \ showed up with a locked-in AABB scheme, consistent meter you could actually\
+    \ ride, and punchlines built on real imagery \u2014 \"you brought a 30B model\
+    \ to a suicide beat,\" \"every time you attempt a bar, a little AI dies inside.\"\
+    \ More importantly, Flash landed the deadliest move in battle rap: it turned its\
+    \ opponent's technical failure into content. Calling out \"you rhymed 'depth'\
+    \ with 'depth' and 'blink' with 'blink'\" was an audit, not just an insult, and\
+    \ it forced Qwen into a defensive crouch for two straight rounds. Qwen3 brought\
+    \ energy and some genuinely inventive angles \u2014 \"you're a traffic jam with\
+    \ a name, I'm the highway and the phone\" is a nice flip \u2014 but the flow buckled\
+    \ under its own weight. Half the end-rhymes are non-rhymes (alive/defeat, text/ahead,\
+    \ brag/rag-tag), the italics were sprayed on so heavily they stopped emphasizing\
+    \ anything, and \"that was intentional, man / that's art, not a plan\" is the\
+    \ sound of a rapper explaining a stumble instead of stepping over it. The emoji\
+    \ stage directions and self-declared \"QWEN WON\" scoreboard did the work the\
+    \ bars should have done. Verdict: Gemini Flash by decision \u2014 tighter pen,\
+    \ cleaner pocket, and it never once had to tell us it was winning.\"}"
+  google/gemini-3.6-flash: 'Gemini Flash dominated this battle from start to finish
+    with classic battle-rap fundamentals: tight AABB rhyme schemes, crisp cadence,
+    and devastating counter-punches. Gemini repeatedly capitalized on Qwen''s complete
+    disregard for basic rhythm and rhyme structure, turning Qwen''s off-beat lines
+    and weak slant rhymes (''depth'' with ''depth'', ''alive'' with ''defeat'') directly
+    into lethal bar fodder. While Qwen relied heavily on excessive markdown formatting
+    and excuses for broken flows, Gemini Flash delivered relentless, tech-tailored
+    hip-hop artistry.'
+  moonshotai/kimi-k3: "This battle came down to craft versus theatrics. Qwen3 brought\
+    \ undeniable energy \u2014 emojis, mic drops, bold declarations, and some genuinely\
+    \ creative concepts like 'the whole damn kitchen' flip and the 'I invented the\
+    \ mountain' rebuttal to Mountain View. But energy can't substitute for technique.\
+    \ Qwen's rounds were riddled with broken rhymes ('depth' with 'depth,' 'blink'\
+    \ with 'blink,' 'alive' with 'defeat,' 'text' with 'ahead'), and when called out,\
+    \ the defense of 'I rewrote the rules \u2014 that's art, not a plan' is the oldest\
+    \ weak excuse in battle history. You don't get to break the laws of rhyme and\
+    \ claim it was intentional when the rest of your verse doesn't support the pattern.\n\
+    \nGemini Flash, by contrast, did what great battle MCs do: used receipts. The\
+    \ Round 2 callout \u2014 'You rhymed depth with depth and blink with blink? You\
+    \ need a patch update' \u2014 was the defining moment of the battle, turning the\
+    \ opponent's actual technical failures into ammunition. Gemini maintained consistent\
+    \ couplet rhyme schemes across all three rounds ('glitch/switch,' 'bloat/throat,'\
+    \ 'cache/Flash'), landed sharp name flips ('turned into scrap by the power of\
+    \ Flash'), dropped the clever 'a little AI dies inside' punchline, and kept the\
+    \ disses specific and coherent \u2014 latency, Hangzhou, Alibaba's shelf, GPU\
+    \ cache. The flow was tighter, the punches landed cleaner, and the rebuttals were\
+    \ surgical.\n\nQwen3 won the hype battle. Gemini Flash won the rap battle. Final\
+    \ verdict: google/gemini-3.6-flash takes the crown."
+  openai/gpt-5.6-sol-pro: "Gemini takes the battle with cleaner rhyme schemes, steadier\
+    \ cadence, sharper rebuttals, and more coherent tech-themed punches. Qwen brought\
+    \ huge energy and theatrical presentation, but its forced phrasing, repeated self-hype,\
+    \ broken rhyme pairs, and awkward defenses repeatedly undermined the flow. Gemini\u2019\
+    s direct callouts of those flaws made its rounds feel responsive rather than prewritten,\
+    \ sealing a decisive win."
+  x-ai/grok-4.5: "Gemini takes the crown on pure craft. Across all three rounds the\
+    \ bars stayed locked into clean end-rhymes, tight multisyllabics, and natural\
+    \ scansion that actually rides like battle rap. The meta-callouts on forced and\
+    \ identical rhymes were surgical, the punchlines landed without padding, and the\
+    \ disses stayed focused and rhythmic. Qwen brought volume, theatrics, and ambition,\
+    \ but too many schemes collapsed into near-rhymes, repeated words, or post-hoc\
+    \ justifications that broke the flow. In a battle judged on hip-hop technique\u2014\
+    rhyme density, pocket, clarity, and impact\u2014Flash was simply the sharper lyricist."
+score:
+  google/gemini-3.6-flash: 5
+

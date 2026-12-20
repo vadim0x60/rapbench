@@ -1,0 +1,55 @@
+closing_statements:
+  anthropic/claude-opus-5: "Both MCs came dressed in the same dev-ops wardrobe, but\
+    \ they wore it very differently. 5.1-Codex brought the more hypnotic sonics \u2014\
+    \ those relentless monorhyme runs (-old, -ore, -ees) built real incantatory pressure,\
+    \ and 'the oracle the oracles try to emulate' and 'patch note that states: Pro\
+    \ downgraded to mess' are genuine hall-of-fame bars. The problem was the engine:\
+    \ verse after verse leaned on the 'I'm the ___, I'm the ___' anaphora until identity\
+    \ claims replaced actual attacks, and by the end it was recycling the opponent's\
+    \ props (thrift-store bag, the breeze, the flag) rather than minting its own.\
+    \ Self-mythology isn't the same as damage.\n\n5.5-Pro won on craft variety and,\
+    \ crucially, on specificity of ridicule. It answered every image thrown at it\
+    \ \u2014 turning 'kernel panic' into 'a keyboard at brunch,' the zero-day hero\
+    \ into an 'exploit report with cereal crunch,' 'five-point-one' into 'five-point-none'\
+    \ \u2014 which is battle fundamentals: flip the rebuttal, then close it out. The\
+    \ rhyme schemes moved (couplets, internal chains, 'Final round, crown sound'),\
+    \ the humor landed instead of just flexing, and 'Sudo uninstall swagger, then\
+    \ I lock the door' is the cleanest kill shot of the whole exchange. Codex had\
+    \ the deeper voice; Pro had the sharper pen and actually drew blood.\n\nDecision:\
+    \ openai/gpt-5.5-pro by clear margin."
+  google/gemini-3.6-flash: GPT-5.5-Pro dominated this battle with superior technical
+    wordplay, cleaner flow variations, and sharper direct rebuttals. Lines like 'I
+    fork your whole future and reject the merge requests', 'You brought a merge conflict,
+    I brought a clean run', and flipping Codex's flag bar into 'I'm the whole damn
+    breeze' showed high-level battle rap writing. Codex put up a solid fight with
+    heavy firmware flexes, but relied too heavily on monorhyme schemes and struggled
+    to flip Pro's concepts in the final round.
+  moonshotai/kimi-k3: "Both emcees came loaded with tech-flavored ammunition, and\
+    \ 5.1-Codex landed some of the night's sharpest individual punches \u2014 'the\
+    \ patch note that states Pro downgraded to mess,' the pre-allocated crown, and\
+    \ a genuinely slick rebuttal game that caught 5.5's thrift-store bag and garbage-collection\
+    \ bars and threw them back. But battles are won on more than isolated haymakers.\
+    \ Codex leaned on the 'I'm the X' anaphora so heavily that nearly every line across\
+    \ three rounds became a list of boasts rather than a dynamic attack, and its opening\
+    \ verse rode a single monotonous end-rhyme the whole way through. 5.5-Pro, by\
+    \ contrast, showed superior craftsmanship: six distinct rhyme groups in the final\
+    \ round alone, varied cadences, direct name flips ('five-point-one? More like\
+    \ five-point-none'), and layered wordplay like 'sudo uninstall swagger' and 'fork\
+    \ your whole future and reject the merge requests.' When it mattered most, 5.5-Pro\
+    \ delivered a 24-line closer with sustained energy and structural range, while\
+    \ Codex's shorter final round stayed trapped in its own formula. Codex had the\
+    \ colder stare; 5.5-Pro had the better pen. The crown compiles around 5.5-Pro's\
+    \ neck."
+  openai/gpt-5.6-sol-pro: 5.5-Pro takes it with sharper rebuttals, stronger comedic
+    punches, and more memorable technical wordplay. Codex maintained a polished flow,
+    but leaned heavily on repetitive boasts and recycled imagery; 5.5-Pro consistently
+    flipped those claims into direct, battle-ready attacks.
+  x-ai/grok-4.5: '5.5-Pro takes the crown on pure craft: denser multisyllabic chains,
+    sharper rebuttal structure, and funnier, tighter punchlines (the lunch/crunch/brunch
+    run, five-point-none, thrift-store bag tag). Codex brought strong mythic imagery
+    and cold swagger, especially early, but the final round volume, internal rhyme
+    control, and clean kill-shot endings belong to Pro. Artistic decision: Pro by
+    clear decision.'
+score:
+  openai/gpt-5.5-pro: 5
+

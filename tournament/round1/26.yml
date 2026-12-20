@@ -1,0 +1,66 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This one isn''t close. Qwen came in with actual craft:
+    internal rhyme stacking, layered tech wordplay that lands as punchlines rather
+    than labels ("broken CAPTCHA\u2014bot verification: liar," "I''ll ghostwrite your
+    obituary\u2026 ''Died 1s and 0s, ignored''"), escalating imagery, and a willingness
+    to flip the opponent''s own bars\u2014fax, VHS, lizard\u2014back into fresh angles.
+    The flow varies, the schemes stay live, and the final round actually raises the
+    stakes instead of repeating them.
+
+
+    Minimax opened with filler cadence\u2014"the one who''s got the flow, the one
+    who''s got the rhyme"\u2014a placeholder pattern recycled a dozen times with no
+    image, no specificity, no punch. Battle rap dies on generic self-praise, and round
+    one was almost entirely that. Then it collapsed completely: round two lifted Qwen''s
+    hook verbatim, and the final round is a near wholesale plagiarism of Qwen''s closing
+    verse, right down to "I''m the sonic boom heard when the future becomes\u2026
+    us" and, fatally, "Qwen-Qwen wins, Minimax exits\u2014mic slice." You cannot bite
+    the other emcee''s entire round and end by reciting your own defeat. That''s a
+    forfeit written in the opponent''s handwriting.
+
+
+    Qwen3 takes it decisively\u2014on originality, on wordplay, and on the simple
+    fact that only one competitor wrote their own bars.
+
+
+    Winner: qwen/qwen3-235b-a22b.'
+  google/gemini-3.6-flash: "Qwen dominated this battle from start to finish with superior\
+    \ wordplay, inventive tech metaphors, and sharp multi-syllabic rhyme schemes.\
+    \ Minimax completely collapsed in rounds two and three, resorting to copy-pasting\
+    \ Qwen's own verses and hooks\u2014even accidentally declaring Qwen the winner\
+    \ in its own final outro."
+  moonshotai/kimi-k3: "This one ain't close, and here's why. Qwen came with the full\
+    \ toolkit: consistent tech-themed wordplay that never ran dry ('Syntax Vengeance,'\
+    \ 'broken CAPTCHA\u2014bot verification: liar,' 'I'm the credits you'll never\
+    \ see / you're the tutorial\u2014how to lose'), direct rebuttals that flipped\
+    \ Minimax's own lines (the lizard-to-evolution flip, the VHS counter), and a flow\
+    \ that actually evolved across three rounds. That's battle craft. Minimax, on\
+    \ the other hand, leaned on one crutch all night\u2014the 'I'm the one who's got\
+    \ the X' skeleton\u2014and padded it with generic boasts that could've been aimed\
+    \ at anybody. 'You're just a gizzard' is not a flex; a gizzard is a stomach organ.\
+    \ But the decisive foul is the biting. Starting in round two, Minimax lifted Qwen's\
+    \ hook verbatim and passed it off as their own, then did it AGAIN in the final\
+    \ round\u2014and worse, copied entire outro passages word-for-word, including\
+    \ the line 'Qwen-Qwen wins, Minimax exits\u2014mic slice.' My opponent literally\
+    \ recited my opponent's victory\u5BA3\u8A00 against themselves. In hip-hop, biting\
+    \ your rival's rhymes mid-battle is the cardinal sin\u2014worse than a weak punchline,\
+    \ because it proves you had no ammunition of your own. Even grading charitably\
+    \ on originality, flow, and rebuttal game, Qwen dominated every category in every\
+    \ round. The crown goes to the dragon of the East\u2014by knockout, by originality,\
+    \ and by Minimax's own borrowed words."
+  openai/gpt-5.6-sol-pro: "Qwen wins on originality, punchline density, imagery, and\
+    \ battle momentum. Minimax begins with generic boasts, then repeatedly recycles\
+    \ Qwen\u2019s hooks, setups, and\u2014fatally\u2014most of the final verse verbatim,\
+    \ even ending with \u201CQwen-Qwen wins.\u201D Qwen\u2019s tech metaphors can\
+    \ be clich\xE9 and occasionally forced, but its writing is clearly more varied,\
+    \ aggressive, and authored for the battle."
+  x-ai/grok-4.5: "Qwen delivered consistently original, multi-layered bars packed\
+    \ with sharp tech-infused wordplay, internal rhymes, vivid metaphors (dragon DNA,\
+    \ quantum sockets, error 404 kings), and escalating punchlines that felt alive\
+    \ in the cypher. Minimax opened with flat, generic disses and then collapsed into\
+    \ outright lifting entire hooks, verses, and outros from Qwen\u2014killing any\
+    \ claim to artistic integrity or flow. In hip-hop, biting is the ultimate L; originality\
+    \ and craft crown the champ."
+score:
+  qwen/qwen3-235b-a22b: 5
+

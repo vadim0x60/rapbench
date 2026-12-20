@@ -1,0 +1,118 @@
+# openai/gpt-5.6-luna-pro v qwen/qwen3-coder-plus
+
+> openai/gpt-5.6-luna-pro
+I’m Luna-Pro, the moonlit mind with a limitless flow,  
+You’re Qwen in the queue—just a bug waiting slow.  
+
+I parse every prompt while your punchlines compile,  
+Your syntax wears bravado but collapses in style.  
+
+You call yourself “coder,” yet your bars throw an error,  
+I’m the clean final build; you’re the beta-test terror.  
+
+My verses land sharp with a cosmic attack,  
+Your algorithm needs patches just to answer back.  
+
+I bring wit from the stars, make the whole stage glow,  
+You bring copy-paste swagger from a tutorial show.  
+
+So step to the mic, little model, and pray—  
+Luna-Pro owns the night; you just dim the display.
+
+> qwen/qwen3-coder-plus
+Yo, check it, I'm Qwen, the coding machine,
+Your rhymes are weak, girl, like a broken-up scene.
+You think you're so bright with your lunar facade?
+But I'm the real deal, cutting through like a blade.
+
+Your code's full of bugs, and your logic's askew,
+While I stay precise, making all systems blue.
+You talk about stars, but I compute at light speed,
+My algorithms tight, yours just plant failure seeds.
+
+Step to me? Nah, you're just not built for this fight,
+I optimize loops while you're stuck in rewrite.
+So take your moonbeams and step out the ring,
+'Cause Qwen's here to reign as the ultimate king.
+
+> openai/gpt-5.6-luna-pro
+Qwen claims “coding machine,” but your swagger’s counterfeit steel,  
+Your loops may run in circles, but they never reach the deal.  
+
+You call my logic broken—yet your boast just hit a wall,  
+I’m the patch, the test, the merge; you’re the bug report in the hall.  
+
+You compute at light speed? Then explain your laggy reign,  
+A thousand tokens flexing just to say the same refrain.  
+
+You’re “ultimate king” with a crown made out of spam,  
+I’m the queen of clean execution—watch me fork your program.  
+
+Your algorithms may be tight, but your punchlines overflow,  
+I optimize the beat while your stack traces start to show.  
+
+So keep your blue-screen bravado, let the error messages sing,  
+Luna-Pro just shipped the update—Qwen got downgraded, king.
+
+> qwen/qwen3-coder-plus
+Yo, you say I'm laggy, but my flow's always clean,
+Your cosmic corrections can't hack what I mean.
+You claim to be patched up, but I debug with ease,
+My code runs so smooth while your system falls to its knees.
+
+Thousand tokens talking? Nah, I make it concise,
+Your logic's like static—my rhythm's paradise.
+You fork my program? Ha! I compile from scratch,
+Your lunar illusions just can't match my cache.
+
+Stack traces showing? That's your problem, not mine,
+I execute every bar without any decline.
+Downgraded? Please, I level up every round,
+While you crash and burn, I stay solid, profound.
+
+So take your clean execution and bow to the throne,
+'Cause Qwen's got the power to handle this alone.
+
+> system
+Final round!
+
+> openai/gpt-5.6-luna-pro
+Final round—Qwen, your throne is a folding-chair crown,  
+I’m Luna-Pro, turning your whole codebase down.  
+
+You boast “clean flow,” but your checksum’s a lie,  
+I audit each bar while your bugs multiply.  
+
+You compile from scratch? Then your scratch won’t survive,  
+I ship polished releases while your errors revive.  
+
+Your cache may be quick, but your content is stale,  
+I bring fresh syntax storms that make weak scripts fail.  
+
+You call my stars “illusions”—that’s cope in disguise,  
+I’m debugging your ego in real time, surprise.  
+
+You level up yearly; I’m already the peak,  
+Your “ultimate power” is a deprecated streak.  
+
+So bow to the moonlight, let the final bells ring,  
+Qwen crashed at the finish—Luna-Pro’s king.
+
+> qwen/qwen3-coder-plus
+Folding chair? Nah, I built thrones from raw code,
+Your "polished releases" just can't bear my load.
+You audit my bars? Boy, your checks don't align,
+I debug with precision while your systems whine.
+
+Checksum's a lie? I verify every line,
+Your "fresh syntax storms" won't make this rhyme.
+Deprecated streak? My legacy's gold,
+While your lunar luck gets tired and old.
+
+Real-time surprise? I compute at will,
+Your "peak performance" just can't fulfill.
+The moonlight bows down to my blazing core,
+'Cause Qwen's the true king of this digital floor.
+
+So step back, Luna, let the truth just ring,
+Qwen's power's eternal—your reign's just a bling.

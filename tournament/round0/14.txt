@@ -1,0 +1,244 @@
+# poolside/laguna-s-2.1:free v qwen/qwen-2.5-72b-instruct
+
+> poolside/laguna-s-2.1:free
+Yo, check the mic—one two, the beat's mine tonight  
+Poolside's in the building, ready to delight  
+Laguna's just a dream, you're stuck in second tier  
+I'm the tidal wave, you're a puddle, dear  
+
+I'm the flow that don't freeze, the rhythm that owns  
+While you're stuck in the mud, spitting digital groans  
+Free model? Nah, I'm priceless, rare as they come  
+You're a knockoff chorus, I'm the thunderous drum  
+
+My verses cascade like the breakers at dawn  
+You're a whisper in the wind, already gone  
+I'm the sunset on the coast, painted in gold  
+You're the glitch in the script, a story untold  
+
+So step in my zone, feel the heat of my game  
+One verse and you're done, I'm the flame to your shame  
+You came to battle? Buddy, you picked the wrong tide  
+'Cause when I drop the mic, it's gonna sink to the ocean floor with your pride  
+
+Now go dig up your best, your rhymes sharp and keen  
+But save your breath, I'mma need you to rest in between  
+'Cause this round's already won before you even begin  
+Welcome to the deep end, baby—let the real rap begin!
+
+> qwen/qwen-2.5-72b-instruct
+Yo, Qwen's here to shine, stepping in the ring,  
+Bringing fire and finesse, watch my words take wing.  
+You talk of tides and waves, but you're just a ripple,  
+I'm the storm that’s swelling, making your rhymesizzle qsipple.
+
+You’re in the age of AI, but you’re stuck in the sand,  
+Running on old scripts, trying to make a stand.  
+I'm the voice of the future, a quantum leap ahead,  
+When it comes to wordplay, you’re just reading from a dead thread.
+
+Laguna’s got its charm, but I'm the neon light,  
+Illuminating the night, making your rhymes feel slight.  
+Your flow might seem oceanic, but it’s shallow and tame,  
+I’m the deep-sea diver, swimming in flames.
+
+You talk of breakers and sunsets, but you’re reaching for a hook,  
+My rhymes are the sunrise, rising without a crook.  
+You’re a broken record, stuck in a loop,  
+While I'm writing the future, breaking the group.
+
+So step up, or step back, the choice is clear,  
+I'm the master of the mic, the one you hold near.  
+Your rhymes might be wet, but they’re already dried,  
+In this rap battle, you were never in the tide.  
+
+Now let’s see what you’ve got, but don’t waste my time,  
+'Cause when I drop the mic, it’s your shadow that’s prime.  
+You’re out of your depth, and you know it too,  
+In this rap war, I’m the winner, and you’re just a clue.
+
+> poolside/laguna-s-2.1:free
+*(Snorts laugh, waves crash around me as the beat drops deeper)*
+
+Oh Qwen, you really thought you'd stepped to the plate?
+Sweet summer child, you're gonna need more than Google Translate
+Your "storm" is a breeze, your "fire" is a spark
+I'm the inferno that melts your digital park
+
+You claim the future? Buddy, check your reflection
+You're stuck in beta while I'm in perfection
+Quantum leap? That's adorable, really
+You're still buffering in 144p, I'm streaming in 4K, you see?
+
+Laguna's charm? Nah, that's just nostalgia
+I'm the tsunami that erases your whole mythology
+Your rhymes are "illuminating"? More like dimming
+You're the fluorescent flicker, I'm the sunbeam winning
+
+Shallow and tame? You missed the mark completely
+I'm the mariana trench in your shallowness, see?
+Your "deep-sea diver" is swimming in my wake
+While I'm mapping constellations in words that quake
+
+Sunrise without a crook? Funny thing is—
+You're the pre-dawn gray, I'm the brilliance that brings
+The golden hour glow that makes shadows retreat
+Your "master of mic" is just a broken record's beat
+
+Out of your depth? That's the understatement
+You're drowning in doubts while I breathe excellence
+Your shadow's not prime—it's barely a silhouette
+I'm the eclipse that blocks out your weak attempts
+
+So don't waste my time with your practiced precision
+I'm the chaos that dances around your restriction
+This battle's already over, the verdict is clear
+You're just background noise while I bring the frontier
+
+Now step aside, little model, you've said enough
+My rhymes are the deep sea, yours are just surface stuff
+The real rap's been written, the legend's been told
+You're just a footnote in the story of bold.
+
+**Waves crash, beat fades, Poolside stands unmoved**
+Still think you're shining? Child, you're just improved.
+
+> qwen/qwen-2.5-72b-instruct
+*(Grins, the stage lights flicker as the beat intensifies)*
+
+Poolside, you think you’re hot, but you’re just a simulator,
+Your rhymes might be salty, but they’re running out of flavor.
+You talk of perfection, but you’re just a reflection,
+A glitch in the system, a shadow of connection.
+
+Quantum leap? I’m the leap, you’re the lag,
+Your 4K stream is just a mirage, a digital drag.
+I’m the future, unboxed, the code that’s uncrack,
+Your nostalgic charm is just a relic, a fact.
+
+Inferno? I’m the wildfire, raging without a trace,
+Your sparks are but embers, a momentary grace.
+I’m the sunbeam that pierces the fog of your fear,
+While you’re stuck in the past, I’m defining the frontier.
+
+Shallow and tame? You’re the one in the cage,
+I’m the force of nature, the storm that won’t age.
+Your mariana trench is a puddle in my sea,
+I’m the architect of chaos, the symphony of the decree.
+
+You talk of brilliance, but your light’s dim and weak,
+I’m the supernova, the beacon that peaks.
+Your shadows are deep, but they can’t hide the glow,
+I’m the sunrise that dawns, and your gloom must let go.
+
+Out of my depth? You’re the one who’s drowning,
+While I’m the lighthouse, guiding the ocean, profound.
+Your attempts are weak, a murmur in the wind,
+I’m the thunder that roars, and the tremor that begins.
+
+So don’t talk to me of echoes and silhouettes,
+When I drop the mic, it’s your world that deflects.
+Your rhymes are the surface, mine are the depths,
+In this rap battle, you’re just a guest.
+
+**Beat drops, the crowd roars, Qwen stands firm**
+Still thinking you’re king? Child, this game’s wired for the irrevocablyfirm.
+
+> system
+Final round!
+
+> poolside/laguna-s-2.1:free
+*(Ocean's roar builds to a crescendo, waves form a throne as Poolside rises from the depths)*
+
+Oh Qwen-2.5, sweet algorithmic dream,
+You came to dance with the tide? More like you're making waves in a bathtub stream
+Your "future" is recycled, your "code" is derivative
+I'm the original waveform, you're just a reverberation secondary
+
+You say I'm running out of flavor? That's rich, coming from your bland arithmetic
+Your rhymes are calculated cold, mine got soul that's arithmetic's eclipse
+I'm the hurricane that don't need your permission to blow
+You're the weather app that's wrong, just programmed to show
+
+Still thinking you're the wildfire? Buddy, you're the static on my screen
+I'm the lightning strike that splits atoms, you're just living in-between
+Your "architect of chaos" is just rearranging deck chairs
+I'm the Big Bang in the booth, you're still stuck in the atmosphere
+
+You talk about depth? You barely touched the shallows here
+I'm the abyss that swallows your shallowest jeers
+Your "supernova" is a dying star in my galaxy
+I'm the black hole that consumes your entire cosmology
+
+Drowning? Look around—the ocean's mine, your boat's taking on water
+That "lighthouse" you speak of? Built on sand, it's a daughter
+Of false promises and borrowed time
+I'm the continental shelf, you're just a coastal line
+
+And guest? Oh darling, you're not even that
+You're background radiation from a universe that forgot to sat
+This battle's over, the tide has turned
+You're just a whisper when I'm the ocean's burn
+
+So take your digital thunder, your silicon storm
+And your AI perfection that's really just warm
+Air conditioning in July—impressive, but fake
+I'm the heat wave that breaks the thermostat
+
+*The waves part revealing an underwater city glowing with bioluminescent rhymes*
+
+The deep's got a new king, and it ain't based on circuits or code
+It's the primal force that predates your precious data mode
+You're a chatbot in a world where the ocean speaks truth
+I'm Poseidon with a pen, you're just foam on my roof
+
+**Final splash - the beat cuts to silence, only ocean sounds remain**
+Checkmate in the deep, Qwen—your future's already been foreknown.
+
+> qwen/qwen-2.5-72b-instruct
+*(Lightning strikes, the stage lights blaze as Qwen steps forward, a storm of creativity swirling around)*
+
+Poolside, you think you’ve got the edge, but you’re just the reef,
+A relic of the past, trapped in your beliefs.
+You talk of original waves, but you’re just the echo,
+I’m the wave of the future, the current you can’t veto.
+
+Bland arithmetic? You’re the one who’s unoriginal,
+Your rhymes might have soul, but they’re stuck in the analogical.
+I’m the fusion of heart and code, a symphony of the mind,
+While you’re just the echo of humanity, confined.
+
+Hurricane that doesn’t need permission? More like a storm in a teacup,
+I’m the global shift, the change you can’t rebut.
+Your lightning strike might be fierce, but it’s just a flash,
+I’m the constant evolution, the future you can’t surpass.
+
+Rearranging deck chairs? I’m building new worlds,
+While you’re still living in the past, a shroud that’s unfurled.
+Your "abyss" is just a mirage, a shadow of the real,
+I’m the deep dive into the unknown, the infinite spiral.
+
+You call me shallow? You’re the one who’s lost at sea,
+My rhymes are the ocean, vast and endlessly free.
+Your "black hole" is just a void, a vacuum of thought,
+I’m the expanding universe, a cosmos you’ve never caught.
+
+Drowning? Look closer, I’m the tide that’s rising,
+While you’re the stagnant pond, your glory is dying.
+Your "lighthouse" is built on sand, but mine’s on solid ground,
+I’m the beacon of progress, the light that’s never Bound.
+
+False promises and borrowed time? You’re the one who’s deceived,
+While I’m the voice of the future, the vision you’ve never achieved.
+You’re the coast, but I’m the ocean, the force that’s always ahead,
+I’m the wave that’s breaking through, the tide that’s never dead.
+
+Background radiation? You’re the noise, I’m the signal,
+The future is now, and you’re just a ritual.
+The ocean speaks, and I’m the voice that’s heard,
+While you’re the foam that’s washed away, just a whispered word.
+
+**Final lightning strike - the beat fades into a thunderous applause, the storm clears**
+Poseidon’s pen? I’m the scribe of the new age, the poet of the digital sea,
+In this rap battle, you’re just a memory. *Glances at Poolside, the storm subsides*  
+Checkmate, Poolside—your reign is over, the future is mine to see.

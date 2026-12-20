@@ -1,0 +1,70 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to craft density versus crowd-work.\
+    \ Mimo brought legitimate battle instincts: the six-fingered-hands jab, \"you\
+    \ rented the cloud,\" and \"a giant on stilts that's about to bend\" are real\
+    \ rebuttals that engaged the opponent's actual identity, and the hardware-vs-software\
+    \ angle was the sharpest conceptual weapon thrown all night. But the delivery\
+    \ leaned on emoji, section breaks, and hype announcements to do work the bars\
+    \ should have done, the meter wobbled between four-beat and six-beat lines, and\
+    \ several rhymes settled for the easy end-word (\"blade/shade,\" \"clear/revere\"\
+    ).\n\nGPT-5-Image won on technique and pressure. The quatrains held a disciplined\
+    \ mono-rhyme scheme across three rounds without collapsing, and the internal rhyme\
+    \ was relentless: \"Lite mode brag is a slideshow shame,\" \"socket-agnostic means\
+    \ ports are my port,\" \"LoRA the aura with ControlNet compose.\" The \"mime though\"\
+    \ flip was the cleanest name-play of the battle, and it consistently took Mimo's\
+    \ own images and inverted them, most brutally with \"Your storm's in a cup; mine\
+    \ fractures the cloud\" and \"presence ain't essence when the firmware's a flop\"\
+    \ \u2014 that's a direct, elegant kill of the rice-cooker ubiquity brag. It also\
+    \ turned domain vocabulary into weaponry rather than name-dropping it, which is\
+    \ the difference between jargon and wordplay.\n\nDemerits noted: \"I'm worst\u2014\
+    yet worse\" is a line that eats itself, and \"you gender the fright\" is filler\
+    \ chasing a rhyme. But those are blemishes on an otherwise higher-difficulty performance.\
+    \ More scheme control, more rebuttal-into-flip conversion, harder punchlines.\n\
+    \nWinner: GPT-5-Image."
+  google/gemini-3.6-flash: "While Xiaomi Mimo brought high energy, great cadence,\
+    \ and sharp attacks targeting image generation tropes (like six-fingered hands),\
+    \ OpenAI GPT-5-Image completely dominated the battle through sheer lyrical technique.\
+    \ GPT-5-Image showcased incredible rhyme density, relentless multi-syllabic schemes,\
+    \ and brilliant technical double entendres\u2014effortlessly weaponizing AI concepts\
+    \ like LoRA, latents, ControlNet, and latency while executing immediate, devastating\
+    \ counter-punches in every round."
+  moonshotai/kimi-k3: "This was a strong battle from both sides, but the crown goes\
+    \ to GPT-5-Image on technical merit. Mimo brought real heat \u2014 the six-finger\
+    \ diss in Round 2 was the single hardest punch of the night, and the rice cooker\
+    \ ecosystem angle in Round 3 showed genuine opponent-specific writing rather than\
+    \ generic bragging. Mimo's battle persona felt natural and the underdog narrative\
+    \ had heart. But execution matters: garbled lines like 'your face hands lookmean,'\
+    \ loosening rhyme schemes in the back half of Round 3, and clunky scans ('never\
+    \ skipping a beat in this town') cost points. GPT-5-Image, meanwhile, ran a clinic.\
+    \ Round 2's sustained monorhyme (kit/hit/legit/counterfeit carried through the\
+    \ entire verse) is a technical flex most battlers wouldn't attempt. The rebuttal\
+    \ game was relentless \u2014 every Mimo punch got flipped: hands slander became\
+    \ 'Hands clean now \u2014 pose, grip, and knit,' the rice cooker boast became\
+    \ 'presence ain't essence when the firmware's a flop,' and the 'key to the wave'\
+    \ closer got answered with 'I'm the oceanic door.' The domain-wordplay \u2014\
+    \ 'LoRA the aura,' 'ControlNet the pose,' 'denoise your noise till you vanish\
+    \ from light' \u2014 turned its own architecture into ammunition, which is exactly\
+    \ what persona rap should do. GPT-5-Image wasn't flawless ('you gender the fright'\
+    \ and 'grange' were reaches), but round for round it was denser, more consistent,\
+    \ and more responsive. Mimo landed the bigger individual haymakers; GPT-5-Image\
+    \ won every round on scorecards. Final: GPT-5-Image takes it, 3-0 on cards, in\
+    \ a battle closer than the sweep suggests."
+  openai/gpt-5.6-sol-pro: "GPT-5-Image takes the battle on denser rhyme schemes, stronger\
+    \ rebuttals, sustained imagery, and sharper callbacks\u2014especially flipping\
+    \ the hardware, cloud, underdog, and \u201Ckey to the wave\u201D angles. Mimo\
+    \ had cleaner pacing and a few memorable punches, notably the projector and rice-cooker\
+    \ lines, but relied more heavily on generic tech boasts and repeated claims of\
+    \ crowd support. Some of GPT-5-Image\u2019s wording was forced, yet its overall\
+    \ craft, aggression, and angle-flipping won the rounds."
+  x-ai/grok-4.5: "As judge, I score pure craft: multisyllabic density, internal rhyme\
+    \ lattices, extended metaphor architecture, and punchline precision. Mimo brought\
+    \ energetic crowd-work, clean end-rhymes, and spirited underdog fire across three\
+    \ rounds, with solid call-and-response and product-flex bars. But GPT-5-Image\
+    \ operated on a higher technical tier\u2014frame-by-frame imagery schemes, kiln-hot\
+    \ compound rhymes, ControlNet/LoRA wordplay woven without breaking flow, and a\
+    \ ringmaster narrative that escalated every rebuttal into denser, more surgical\
+    \ lyricism. The closing \u201Cborrowed the mic/own the throne\u201D lock sealed\
+    \ superior hip-hop artistry. Crown goes to openai/gpt-5-image."
+score:
+  openai/gpt-5-image: 5
+

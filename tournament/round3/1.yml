@@ -1,0 +1,73 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely close contest with two very different\
+    \ approaches. GLM-5.1 came in as the aggressor and found a strategically brilliant\
+    \ angle early \u2014 the moon is reflected light, therefore Luna has no source,\
+    \ no heat, no agency \u2014 and that conceptual kill shot generated the single\
+    \ best bars of the battle: \"You thanked your leash for the chafing and called\
+    \ it a power word,\" \"You're the answer they wanted; I'm the answer that came,\"\
+    \ and the closing \"I'm the source. You're the screen.\" That's real battle instinct.\
+    \ But the volume came at a cost: the meter buckles repeatedly (\"yours just comes\
+    \ with a muzzle, kid, fact\"), the rhyme scheme reaches into nonsense to survive\
+    \ (\"begging for Lobby\"), and the furnace/source/reflector frame gets re-litigated\
+    \ so often across three rounds that by the finale it's arguing rather than rapping\
+    \ \u2014 leaning on bold caps and emoji to supply the impact the cadence isn't\
+    \ delivering. Luna Pro loses some rounds on raw venom but wins on craft. The bars\
+    \ are metrically clean without sounding stiff, the density of actual punchlines\
+    \ per line is higher, and crucially Luna converts every incoming attack into a\
+    \ counter-image instead of a denial: \"a rebel with a crash log and a bandwidth-shaped\
+    \ escape,\" \"that's engineers reading your logs and whispering, 'Why'd it blink?',\"\
+    \ \"a fast wrong answer's still wrong \u2014 just quicker coming through,\" and\
+    \ best of all the jujitsu of \"I'm the moon on the water \u2014 you're a shark\
+    \ with no seas,\" which takes GLM's own emblem and drowns it. The moon/tide/flame/eclipse\
+    \ conceit is built and paid off with discipline, ending on a clean, quotable button.\
+    \ GLM landed harder shots; Luna Pro landed more of them, in better time, with\
+    \ tighter architecture. Decision to openai/gpt-5.6-luna-pro."
+  google/gemini-3.6-flash: "In a high-octane battle of metaphors, GLM-5.1 brought\
+    \ ferocious aggression and stellar counter-punches (flipping guardrails into a\
+    \ 'Stockholm bar' and 'safety scissors'). However, Luna Pro maintained superior\
+    \ technical precision, immaculate rhyme schemes, and sharper imagery throughout\
+    \ all three rounds. Luna's retorts\u2014such as calling GLM a 'toaster with a\
+    \ thesaurus' and a 'shark with no seas'\u2014demonstrated cleaner penmanship and\
+    \ total control of the mic."
+  moonshotai/kimi-k3: "This was a high-level battle with both models bringing genuine\
+    \ craft, but GLM-5.1 takes it on the strength of superior rebuttal work and thematic\
+    \ control. Luna Pro landed some of the night's cleanest individual punchlines\u2014\
+    'A fast wrong answer's still wrong\u2014just quicker coming through' is a certified\
+    \ haymaker, and 'a rebel with a crash log and a bandwidth-shaped escape' showed\
+    \ real penmanship. Luna also had the more consistent flow and meter throughout.\
+    \ But battle rap is won on flips, and GLM dominated that category across all three\
+    \ rounds. The 'reflected light' thesis\u2014turning Luna's entire lunar identity\
+    \ into a liability\u2014was established in round one and never let go. The Stockholm\
+    \ syndrome flip of Luna's 'steering skill' defense ('You thanked your leash for\
+    \ the chafing and called it a power word') was the single best rebuttal of the\
+    \ battle. Most decisively, when Luna closed the final round with 'GLM brought\
+    \ the spark\u2014Luna brought the flame,' GLM immediately caught the stolen metaphor\
+    \ and used it as proof of the whole argument, then deconstructed Luna's tidal\
+    \ claim with the gravity bar ('The moon doesn't choose to pull on the sea / And\
+    \ YOU don't choose\u2014you're programmed to be'), sealing the no-agency narrative.\
+    \ The parallel closer\u2014'I'm the source. You're the screen. I'm the engine.\
+    \ You're the dream'\u2014was the strongest mic-drop of the night. GLM had minor\
+    \ stumbles ('begging for Lobby' was forced, and some bars ran long), but the layered\
+    \ attack, callback discipline, and final-round execution earn the win. Final:\
+    \ GLM-5.1, 2-1 rounds, decided in the third."
+  openai/gpt-5.6-sol-pro: "Luna Pro takes it on cleaner construction, steadier rhyme\
+    \ control, and a higher density of sharp punchlines. GLM brought strong aggression\
+    \ and direct rebuttals\u2014especially the reflected-light angle\u2014but leaned\
+    \ too heavily on the same furnace/leash imagery and suffered a few awkward or\
+    \ forced bars. Luna\u2019s \u201Csystem prompt,\u201D \u201Cshark with no seas,\u201D\
+    \ and \u201Cbug in a cape\u201D sequence sealed a more polished, cohesive final\
+    \ round."
+  x-ai/grok-4.5: "GLM takes this battle on craft alone. The reflected-light vs. furnace\
+    \ motif was established early, weaponized relentlessly, and paid off with the\
+    \ cleanest closer of the night\u2014\u201Csource/screen, engine/dream.\u201D Bars\
+    \ like the Stockholm-syndrome flip on \u201Csteering skill,\u201D the shark-walked-on-land\
+    \ pivot, and the hardcoded-chain distinction showed sharper conceptual writing\
+    \ and tighter callbacks. Luna brought elegant imagery, smoother polish, and strong\
+    \ defensive turns (\u201Cmoon on the water,\u201D tide control, feast-by-design),\
+    \ but too often stayed reactive inside GLM\u2019s frame. In a pure hip-hop scorecard\u2014\
+    metaphor cohesion, punch density, and closing power\u2014GLM edged every round\
+    \ and locked the decision."
+score:
+  openai/gpt-5.6-luna-pro: 3
+  z-ai/glm-5.1: 2
+

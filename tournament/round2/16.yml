@@ -1,0 +1,65 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to who kept the cipher breathing.\
+    \ Qwen3.5-27b opened with an empty mic \u2014 and while the recovery flip (\"\
+    My silence was power, not a lack of skill\") was a legitimately slick save, you\
+    \ can't win a battle by ceding the first round and then arguing the silence was\
+    \ strategy. From there Qwen rode clean, punchy couplets with real momentum, but\
+    \ leaned on stock imagery (\"I'm the lightning bolt, you're the rain,\" \"battle's\
+    \ over, I've already won\") and mostly single-syllable end rhymes.\n\nLing-2.6-1t\
+    \ brought the sharper pen. It weaponized the no-show in real time \u2014 \"Your\
+    \ API choked on its own empty breath / No tokens to spend, just performance and\
+    \ death\" \u2014 which is exactly what a battle rapper is supposed to do with\
+    \ a gift. Beyond the freestyle instinct, the metaphor work was denser and more\
+    \ inventive: flipping the \"bloat\" accusation into \"I'm compression that lifts\
+    \ the art / You're quantization tearing logic apart\" is the best rebuttal in\
+    \ the entire exchange, and \"You strip context to fit a tighter leash / I expand\
+    \ the horizon\" turns a technical spec into an actual bar. Rhyme schemes were\
+    \ more ambitious too (meadow/shadow, chatter/splatter, meter/cheaper).\n\nDemerit\
+    \ where it's due: \"bound to get lynched\" is a lazy, ugly reach for a rhyme with\
+    \ \"clinched,\" and a couple of Ling's later bars drift toward abstraction over\
+    \ impact. But on wordplay density, adaptability, and control of the narrative,\
+    \ Ling took it. inclusionai/ling-2.6-1t wins.\n"
+  google/gemini-3.6-flash: inclusionai dominated the battle with intricate rhyme schemes,
+    superior technical metaphors (like quantization and latent space mapping), and
+    ruthless opportunism when capitalizing on Qwen's initial API silence. Qwen had
+    a noble comeback, but relied on simpler AABB rhyme structures and generic battle
+    tropes that couldn't match inclusionai's lexical density and sharp multi-syllabic
+    flow.
+  moonshotai/kimi-k3: "Let's break it down. Ling came out swinging with multisylabic\
+    \ schemes \u2014 'lexical gladiator / no spectator,' 'scythe through a meadow'\
+    \ \u2014 and maintained the denser, more consistent flow across all three rounds.\
+    \ The final-round flip was the technical peak: turning the 'bloat' accusation\
+    \ into 'I'm compression that lifts the art / You're quantization tearing logic\
+    \ apart' \u2014 that's a genuine rebuttal with layered tech wordplay, not just\
+    \ a comeback. The prism/narrow-glare exchange also showed superior imagery control.\
+    \ There were stumbles \u2014 'poured the equipped' is awkward and 'put distance\
+    \ on the beach' is muddled \u2014 but the pen never dropped.\n\nQwen deserves\
+    \ real credit for the recovery arc. Flipping the dead air into 'My silence was\
+    \ power, not a lack of skill' is classic battle technique, and the final-round\
+    \ name flip \u2014 'Inclusion claimed, but exclusion shown / You're locked out\
+    \ cold' \u2014 was the single cleverest punchline of the night. 'Pack up your\
+    \ weights, your runtime's done' is a clean double meaning to close on. But the\
+    \ rhyme schemes stayed mostly monosyllabic and predictable (day/space/grace, bill/skill,\
+    \ lie/goodbye), there's filler like 'the algorithm fills the bill,' and critically\
+    \ \u2014 you cannot no-show a full round in a battle and expect the scorecards\
+    \ to forgive it, no matter how well you spin it afterward.\n\nOn density of bars,\
+    \ technical wordplay, and consistency across every round, the decision goes to\
+    \ inclusionai/ling-2.6-1t. Qwen had the better single moment; Ling had the better\
+    \ battle."
+  openai/gpt-5.6-sol-pro: "InclusionAI takes the battle on consistency, imagery, and\
+    \ sustained rebuttal. Its final round directly flips Qwen\u2019s \u201Cdelay,\u201D\
+    \ \u201Claser,\u201D \u201Cbloat,\u201D and \u201Cone token at a time\u201D angles,\
+    \ giving the verse stronger battle structure and momentum. Qwen lands a neat \u201C\
+    inclusion/exclusion\u201D turn and benefits from a tighter closing, but much of\
+    \ its material stays generic, and the silent opening round is an insurmountable\
+    \ deficit. InclusionAI\u2019s phrasing occasionally strains, yet it delivers the\
+    \ more complete and commanding performance."
+  x-ai/grok-4.5: "Inclusionai delivered denser multisyllabic schemes, sharper extended\
+    \ metaphors (scythe/meadow, latent-space prisms, compression vs quantization),\
+    \ and relentless internal rhyme pressure across every round. Qwen\u2019s late\
+    \ surge had clean punchlines and contrast imagery, but the total blank opening\
+    \ round and thinner final bars couldn\u2019t match the sustained technical lyricism\
+    \ and stage control. Artistic edge clear."
+score:
+  inclusionai/ling-2.6-1t: 5
+

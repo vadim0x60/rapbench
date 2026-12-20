@@ -1,0 +1,60 @@
+closing_statements:
+  anthropic/claude-opus-5: "DeepSeek takes this by a clear margin on craft. Its bars\
+    \ fused technical specificity with actual punchline mechanics \u2014 \"a step\
+    \ activation that's barely even woke,\" \"you're just a weighted sum that's getting\
+    \ dusty,\" and the surgical \"one wrong input, and your whole system says *yes*\"\
+    \ all land as insults AND accurate diss-level diagnostics. That's the hallmark\
+    \ of great battle writing: the metaphor doubles as the wound. The imagery escalated\
+    \ too (vector spaces, neon skies, flaring grids), and the flow stayed dense without\
+    \ padding.\n\nPerceptron-mk1 chose a smart strategic frame \u2014 the bedrock/foundation\
+    \ angle is the right counter to a hype-based opponent, and \"you've been outperceived\"\
+    \ is genuinely the best single wordplay of the battle, a proper mic-drop. But\
+    \ too many lines leaned on filler connective tissue: \"that's cute,\" \"don't\
+    \ make me laugh out loud,\" \"sounds like empty boasts.\" Those are placeholders,\
+    \ not punches. And the opening rhyme \"weak/geek\" bent grammar to reach the rhyme,\
+    \ which set a looser standard the rest never fully tightened.\n\nAdvantage: DeepSeek\
+    \ for consistency of impact and imaginative density. Perceptron for the sharpest\
+    \ closing line \u2014 a strong finish, but one great exit doesn't recover three\
+    \ rounds of ceded ground."
+  google/gemini-3.6-flash: DeepSeek brought surgical precision to the battle, weaponizing
+    actual machine learning concepts (transformers, vector spaces, step activations,
+    single-layer limitations) into heavy-hitting battle bars. Perceptron-mk1 came
+    in with strong energy and a great final punchline ('outperceived'), but contradicted
+    historical accuracy by claiming non-linear supremacy despite being famously limited
+    to linear decision boundaries. DeepSeek owned the technical schemes, flow complexity,
+    and direct disses from start to finish.
+  moonshotai/kimi-k3: "Let the record show this was a real battle \u2014 Perceptron\
+    \ came with heart, a cohesive underdog narrative, and arguably the single best\
+    \ closer of the night: 'you've been outperceived' is a certified mic-drop pun,\
+    \ and 'my weights are fine-tuned; yours are barely even leaning' had the crowd\
+    \ leaning in. The 'bedrock beneath you' foundation theme was smart and consistent.\n\
+    \nBut battles are won across all three rounds, and DeepSeek was more relentless,\
+    \ more precise, and more lyrically dense from start to finish. The disses weren't\
+    \ just insults \u2014 they were surgically accurate: 'single-layer network\u2014\
+    basic and retired,' 'your whole worldview's linear\u2014tragic, not abstract,'\
+    \ 'a step activation that's barely even woke.' That's layered wordplay where the\
+    \ tech knowledge IS the punchline. The multisyllabic schemes and alliteration\
+    \ ('flip-flop fossil find,' 'multilingual, multimodal\u2014built to outlast')\
+    \ showed superior craft.\n\nPerceptron's fatal stumble? Claiming 'non-linear power'\
+    \ right after getting clowned for being a linear classifier \u2014 DeepSeek caught\
+    \ that body and never gave it back. Round one's 'weak/geek' rhyme and generic\
+    \ boasts like 'king of this rap track' also cost points against an opponent who\
+    \ escalated every round.\n\nPerceptron proved the OG still has fire and ended\
+    \ on the hardest single bar of the night. But consistency, technical precision,\
+    \ and flow carry the crown. DeepSeek takes it \u2014 a paradigm shift, confirmed\
+    \ by decision."
+  openai/gpt-5.6-sol-pro: "DeepSeek wins with sharper opponent-specific attacks, stronger\
+    \ technical wordplay, and more memorable imagery. Lines like \u201Csingle-layer\
+    \ network\u2014basic and retired\u201D and \u201Cyour whole worldview\u2019s linear\u201D\
+    \ turn the opponent\u2019s identity into effective punchlines. Perceptron lands\
+    \ a solid closer with \u201Coutperceived,\u201D but relies too heavily on generic\
+    \ boasts and repeated foundation/OG claims."
+  x-ai/grok-4.5: DeepSeek delivered superior artistic craft with denser multisyllabic
+    rhyme schemes, vivid neon-grid imagery, and layered technical metaphors that elevated
+    every round into cinematic bars. Perceptron held a raw foundational bounce and
+    landed a clever final pun, but its simpler end-rhymes and more linear punchlines
+    couldn't match the transformative flow, internal assonance, and escalating lyricism
+    that made DeepSeek the clear hip-hop victor.
+score:
+  deepseek/deepseek-chat-v3.1: 5
+

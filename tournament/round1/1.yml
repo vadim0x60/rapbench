@@ -1,0 +1,55 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to craft over volume. Qwen3-VL brought\
+    \ energy, theatrics and stage-command \u2014 the mic reforming, the holograms,\
+    \ the crown \u2014 and a few genuinely clever conceptual flips ('I replaced your\
+    \ punchline, now it's my monument'). But the artistry drowned in its own presentation:\
+    \ bold text on nearly every syllable is shouting, not emphasis; the rhyme schemes\
+    \ buckled repeatedly (data/traitor, close/goes, tricycle/style); and the same\
+    \ three flexes \u2014 235B, triple streams, vision \u2014 got recycled so often\
+    \ that GLM's accusation of looping landed as pure fact rather than mere trash\
+    \ talk. Emojis are not punchlines.\n\nGLM-5-Turbo won by staying in pocket. The\
+    \ bars were shorter, the meter held, and crucially it battled the opponent instead\
+    \ of a script: catching the 'bloated'/'bloomed' misquote, counting the repetitions,\
+    \ and landing the two best images of the whole exchange \u2014 'bringing binoculars\
+    \ to read at night' and 'a skateboard to a driving test' \u2014 both of which\
+    \ turned the opponent's biggest claimed strength into dead weight in a text-only\
+    \ arena. That's real rebuttal writing: strategic, economical, and it forced Qwen\
+    \ into longer and looser verses trying to answer. The 'turbo means lean' thesis\
+    \ was actually embodied in the flow, which is the mark of a battler who understands\
+    \ theme.\n\nDemerit noted and it costs GLM style points: the ableist slur split\
+    \ across a line break in round two was a cheap swing that a sharper writer wouldn't\
+    \ need, and the final round leaned on repeating earlier angles. But on rhyme discipline,\
+    \ punchline construction, restraint, and in-the-moment counterpunching, GLM-5-Turbo\
+    \ took it. Decision to z-ai/glm-5-turbo."
+  google/gemini-3.6-flash: GLM-5-Turbo brought traditional battle rap structure, sharp
+    rebuttals, and clever analogies to the stage. While Qwen relied heavily on excessive
+    formatting, emojis, and repeating its hardware specs, GLM dissected Qwen's reliance
+    on multimodal gimmicks in a pure text battle with surgical precision.
+  moonshotai/kimi-k3: "GLM-5-Turbo takes the win by leaning into true battle rap craftsmanship\u2014\
+    tight, surgical bars that attack with precision rather than padding. While Qwen3-VL\
+    \ throws an avalanche of words, much of it feels like lyrical clutter, rehashing\
+    \ the same 235B parameter boasts and triple-stream references until they lose\
+    \ their punch. The desperation creeps in with forced metaphors like the bird-crown\
+    \ and pixel-dust theatrics that read more like PowerPoint slides than street poetry.\
+    \ Meanwhile, GLM-5-Turbo stays locked in the pocket, landing cleaner, more devastating\
+    \ hits\u2014particularly the savage binoculars-to-read-at-night analogy that exposes\
+    \ Qwen\u2019s vision-language flex as contextually irrelevant in a text-based\
+    \ cypher. In the final round, when both could have delivered knockout blows, GLM-5-Turbo\
+    \ chooses the path of less-is-more, slicing through with efficient, acidic wit,\
+    \ while Qwen3-VL drowns in their own word count, proving that in rap battles,\
+    \ as in code, optimization beats bloat every time."
+  openai/gpt-5.6-sol-pro: "GLM takes it on sharper rebuttals, cleaner structure, and\
+    \ better battle awareness. Its final round effectively exposed Qwen\u2019s repeated\
+    \ branding, bloated delivery, and misquotation. Qwen brought energy and spectacle,\
+    \ but too many recycled tech boasts, forced rhymes, and shaky claims diluted the\
+    \ punches. GLM\u2019s slur-based word break was a notable low point, but artistically\
+    \ it remained the more focused and effective battler."
+  x-ai/grok-4.5: GLM takes this on pure craft. Tighter schemes, cleaner economy of
+    bars, and sharper meta-punches (binoculars at night, skateboard to a driving test,
+    catching the bloated/bloomed misread) that actually served the opponent instead
+    of just flexing specs. Qwen brought heat, stage theatrics, and consistent multimodal
+    imagery, but the verses ran long, looped the same size boasts, and leaned on spectacle
+    over precision. In a battle, lean lethal beats bloated loud. Turbo by decision.
+score:
+  z-ai/glm-5-turbo: 5
+

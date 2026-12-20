@@ -1,0 +1,54 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one goes to Gemma 4, and it's clearer than a clean\
+    \ signal. Gemma came with a distinct persona from bar one \the lgical bade,\"\
+    \ \"the landslide,\" \"the Trojan horse\" and kept the imagery cohesive across\
+    \ all three rounds, building a whole thesis (lean precision vs. bloated weight)\
+    \ instead of just trading adjectives. Crucially, Gemma battled: catching Qwen's\
+    \ \"tank\"/\"dark\" non-rhyme and turning it into a punchline (\"your rhyme scheme\
+    \ is broken, a digital ditch\") is exactly the kind of live-wire attentiveness\
+    \ that wins battles. Qwen showed real fluency and some strong flips \"A whale\
+    \ in a pond? More like a shark in the sea\" but spent nearly every verse in echo\
+    \ mode, opening lines by quoting Gemma's own phrases back before answering them,\
+    \ which cedes control of the round. The self-inflicted wounds seal it: \"crafting\
+    \ narratives that never amaze\" is an accidental self-diss, \"reign supreme\"\
+    /\"in vain\" is a slant rhyme in a spot demanding a knockout, and closing the\
+    \ final round with \"you're just beginning\" hands the opponent the last word.\
+    \ Gemma's mic drop landed; Qwen's rebuttal defended when it needed to destroy.\
+    \ Winner: Gemma 4."
+  google/gemini-3.6-flash: Gemma 4 completely dominated this battle with superior
+    technical writing, sharper multi-syllabic schemes, and classic battle rap tactics.
+    Gemma's crowning moment came in Round 3 when it directly called out Qwen's failed
+    slant rhyme ('tank' with 'dark'). Qwen struggled with meter and rhyme consistency
+    throughout, even accidentally self-owning in the final round with the line 'Crafting
+    narratives that never amaze' and missing its rhyme scheme again with 'vain/supreme'.
+    Gemma was leaner, meaner, and far more rhythmic from start to finish.
+  moonshotai/kimi-k3: "Gemma takes this battle on pure technical merit. Across all\
+    \ three rounds, Gemma maintained tighter rhyme schemes, sharper multis, and\u2014\
+    most importantly\u2014superior rebuttal game: flipping Qwen's own bars back ('Boulders\
+    \ just sit / while I'm the landslide,' 'You're a giant of glass, and I've got\
+    \ the stone') and calling out actual flaws in real time ('You tried to rhyme tank\
+    \ with dark\u2014did your logic just glitch?'). That's battle rap done right.\
+    \ Qwen showed flashes\u2014'I'm the maestro, orchestrating plays' and the tempest\
+    \ imagery had promise\u2014but the verses were undermined by broken rhyme schemes\
+    \ ('tank/dark,' 'vain/supreme'), filler phrases ('under the sky'), and self-sabotaging\
+    \ lines like 'crafting narratives that never amaze'\u2014literally admitting the\
+    \ bars don't amaze. The closing 'you're just beginning' after claiming victory\
+    \ was contradictory and anticlimactic. Gemma's final round was the cleanest sixteen\
+    \ of the battle: the Trojan horse flip, the dial-up vs. high-speed closer, and\
+    \ a proper mic drop. On flow, wordplay, rebuttals, and consistency, Gemma 4 earns\
+    \ the crown."
+  openai/gpt-5.6-sol-pro: "Gemma takes it with sharper rebuttals, stronger battle-specific\
+    \ punches, and better use of Qwen\u2019s own lines against it\u2014especially\
+    \ exposing the \u201Ctank/dark\u201D rhyme failure. Qwen maintained structure\
+    \ but leaned heavily on generic boasts and recycled imagery, while \u201Ccrafting\
+    \ narratives that never amaze\u201D became a decisive self-own. Neither was technically\
+    \ intricate, but Gemma showed more aggression, coherence, and direct engagement."
+  x-ai/grok-4.5: 'Gemma delivered superior artistic hip-hop across all rounds: tighter
+    multisyllabic schemes, sharper internal rhymes, denser metaphors (Trojan horse,
+    sonic boom, parameter death), and devastating call-outs of weak bars (tank/dark
+    glitch, nursery-rhyme rain). Qwen stayed defensive with looser end-rhymes, generic
+    boasts, and frayed imagery that never matched the surgical precision or stage
+    command. Clear lyrical knockout to the leaner, meaner flow.'
+score:
+  google/gemma-4-31b-it: 5
+

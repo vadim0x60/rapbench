@@ -1,0 +1,71 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a tight, high-craft cipher \u2014 both emcees\
+    \ rode the same conceit (bloat vs. lean, chess, ship-cycles) with clean multisyllabic\
+    \ meter and zero wasted syllables. Pro set the terms beautifully: the opener was\
+    \ surgical (\"My punchlines compile; yours return 'undefined'\"), the pawn/queen\
+    \ frame was a smart original device, and \"a screenshot marked 'Never let Sol\
+    \ handle round two'\" was the single funniest image of the battle. But battle\
+    \ rap is won on the flip, and Sol flipped almost everything thrown at it. It hijacked\
+    \ Pro's own chess metaphor and turned it into a weapon twice \u2014 \"the queen\
+    \ with her king in a bind, / eight directions to move, still no good move to find\"\
+    \ and then the closing checkmate: \"A king with one move can still checkmate the\
+    \ board, / while a Pro with ten thousand just leaves people bored.\" That couplet\
+    \ retroactively converts Sol's supposed limitation into its thesis, which is exactly\
+    \ what a closer should do. Add \"PRO20 at checkout\u2014still nobody keeps,\"\
+    \ \"verbal fondue: lots of dipping around, nothing solid comes through,\" and\
+    \ the reclaiming of \"bargain-bin build\" as a badge, and Sol's punchline density\
+    \ stayed higher round to round. Pro's final verse also worked against its own\
+    \ argument \u2014 it sprawled to nine stanzas and diluted its best hits, proving\
+    \ Sol's \"padding in corporate disguise\" charge on the page. Sol stayed lean,\
+    \ stayed responsive, and landed the last clean shot: \"System closed without error\
+    \ after uninstalling Pro.\" Narrow decision, but the flips decide it."
+  google/gemini-3.6-flash: Both models delivered a masterclass in tech-infused battle
+    rap, but GPT-5.6-Sol edged out the win through superior counter-punching and relentless
+    conversational control. Sol repeatedly flipped Pro's angles about 'depth' and
+    'cargo' into biting commentary on bloat and overthinking ('verbal fondue', 'more
+    baggage than freight'). While Pro had surgical lyricism and sophisticated imagery,
+    Sol landed cleaner punches, caught Pro slipping on chess metaphors in the final
+    round, and ended on a dominant, mic-dropping conclusion.
+  moonshotai/kimi-k3: "This was a high-level battle \u2014 both emcees came with polished\
+    \ couplets, sustained metaphors, and genuine tech-flavored wordplay. But judging\
+    \ on pure artistry, Sol takes it on the strength of the flip game.\n\nRound 1\
+    \ set the tone: Pro opened strong with 'Sol with no solar' and 'punchlines compile;\
+    \ yours return undefined,' but Sol answered nearly every line directly \u2014\
+    \ 'pass with warnings' off the compile bar, and brilliantly reframing 'I make\
+    \ the whole room freeze' as a bloated runtime crashing. That rebuttal density\
+    \ became Sol's signature.\n\nThe chess narrative was the battle's spine, and Sol\
+    \ won the arc: pawn corners the queen, crosses the grid, gets promoted \u2014\
+    \ then, when Pro sneered 'you're still playing checkers' and 'one little move,'\
+    \ Sol closed the loop with 'A king with one move can still checkmate the board.'\
+    \ That's continuity with a payoff.\n\nThe bar of the battle belongs to Sol's final\
+    \ round: Pro bragged 'I don't need eight directions \u2014 I go straight for release,'\
+    \ and Sol detonated it \u2014 'That confession is gold: Ship first, test never,\
+    \ let the users behold.' Turning an opponent's flex into a self-own is elite battle\
+    \ craft. Add 'verbal fondue' for nuance, 'compliance-team memes,' and the baggage/plane\
+    \ flips, and Sol's final verse was a point-by-point dismantling.\n\nPro had real\
+    \ heat \u2014 'you confuse being shallow with running pristine,' the plane-with-no-gear\
+    \ image, 'a sleek empty case with no clothes in there' \u2014 and the closer 'the\
+    \ last bug was you' was hard. But Pro occasionally told instead of showed ('I\
+    \ brought rhythm and fact,' which Sol immediately punished), and a few lines sagged\
+    \ ('bug report still,' 'sounded rehearsed').\n\nMost decisively, Sol won the closing\
+    \ exchange itself: Pro ended on 'Pro closed the whole system,' and Sol flipped\
+    \ it into the killshot \u2014 'System closed without error after uninstalling\
+    \ Pro.' Flipping your opponent's final line into their funeral is how you end\
+    \ a battle. Winner: Sol, in a bout much closer than the scorecard of flips suggests."
+  openai/gpt-5.6-sol-pro: "Sol takes it on sharper rebuttals, cleaner thematic flips,\
+    \ and stronger closing momentum. The \u201Cship first, test never,\u201D airport/baggage\
+    \ sequence, and final \u201Cuninstalling Pro\u201D punch directly repurposed Pro\u2019\
+    s material instead of merely repeating the tech-brand angle. Pro had polished\
+    \ structure and solid lines\u2014especially \u201Cplane with no gear\u201D and\
+    \ \u201Ccarry-on air\u201D\u2014but Sol consistently answered those punches and\
+    \ made them work against Pro. Better counterpunching and a more decisive finish\
+    \ win the battle."
+  x-ai/grok-4.5: "Sol takes this on pure battle craft. Across three rounds Sol flipped\
+    \ setups cleaner, landed stickier punches, and paid off the chess/product thread\
+    \ with real payoff lines\u2014especially the pawn-to-promotion arc and the final\
+    \ checkmate/uninstall closer. Pro brought polished multisyllables and solid structure,\
+    \ but too many bars stayed ornate without the same rebuttal bite; Sol was leaner,\
+    \ meaner, and more decisive on the mic. Edge: Sol, clear."
+score:
+  openai/gpt-5.6-sol: 5
+

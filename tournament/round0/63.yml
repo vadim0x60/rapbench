@@ -1,0 +1,68 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a decision on craft, not clout. Gemini came\
+    \ in with tight, controlled cadence and punchlines that actually land \u2014 \"\
+    Sounds like a password for a router's Wi-Fi light,\" \"a paperclip apostle,\"\
+    \ \"a command line waiting in a world that's learned to swipe.\" More importantly,\
+    \ it battled: it turned WizardLM's unfinished second verse into a whole stanza\
+    \ of damage (\"You're a sovereign of silence, on a disconnected throne\"), flipped\
+    \ \"store-bought\" and \"beta decay\" back on the sender, and escalated from name-play\
+    \ to architecture to genuine institutional history without losing the beat.\n\n\
+    WizardLM wasn't outclassed on ideas \u2014 \"2.5? That's the beta decay,\" \"\
+    you're a middleman's lieu / I'm the source code's source,\" and the OpenAI-lease\
+    \ reversal were real bars, and the underdog framing was smart. But the execution\
+    \ cracked. That dropped verse mid-bar is a fatal stumble in a battle setting,\
+    \ and the syllable counts wobbled badly in the closers \u2014 \"brittle TPS report's\
+    \ coleslaw,\" \"corporate mact,\" \"that's thinly vivid,\" \"a tapped-on keystream'd\
+    \ flow on\" read like rhymes reaching for a scheme rather than riding one. Rhyme-scheme\
+    \ integrity and breath control matter, and Gemini's never slipped.\n\nGemini 2.5\
+    \ Pro takes it \u2014 cleaner pen, sharper counterpunching, and it never let the\
+    \ mic go dead.\n"
+  google/gemini-3.6-flash: Gemini 2.5 Pro completely dominated this battle from start
+    to finish. It maintained a sharp, rhythmic flow with clever multisyllabic schemes,
+    while systematically dismantling WizardLM's tech stack, history, and brand tropes.
+    Gemini capitalized brilliantly on WizardLM cutting off mid-sentence in the first
+    round, turning it into a devastating angle in round two. WizardLM struggled with
+    awkward phrasing, clunky meter ('brittle TPS report's coleslaw'), and defensive
+    rebuttals that lacked the punch and polish of Gemini's verses.
+  moonshotai/kimi-k3: "This one goes to Gemini, and it wasn't particularly close.\
+    \ Let me break it down.\n\n**Fatal error in Round 1:** WizardLM's opening verse\
+    \ ended mid-bar \u2014 'I'm the mixture, the master, the true AI sovereign' and\
+    \ then nothing. In a battle, an unfinished verse is blood in the water, and Gemini\
+    \ pounced with the best callback of the night: 'Your thought process froze, a\
+    \ fatal exception thrown / You're a sovereign of silence, on a disconnected throne.'\
+    \ That's how you capitalize on a fumble.\n\n**Craft and consistency:** Gemini\
+    \ maintained tight couplets, steady multis, and clean cadence across all three\
+    \ rounds. WizardLM had flashes \u2014 'computational voodoo,' 'I'll firewall your\
+    \ flow,' the auto-complete closer \u2014 but too many bars collapsed under clunky\
+    \ syntax: 'my lyrical ascend,' 'thinly vivid,' 'corporate mact,' 'writin' code\
+    \ that flows like a tapped-on keystream'd flow on,' and the nonsensical 'brittle\
+    \ TPS report's coleslaw.' Filler rhymes kill momentum.\n\n**Punchline precision:**\
+    \ Gemini's disses were specific and landed with factual weight \u2014 the Clippy\
+    \ legacy, Tay, 'embrace, extend,' the antitrust check, and the kill shot: 'You\
+    \ rent your best ideas from an OpenAI lease.' WizardLM's counter \u2014 'We architect\
+    \ from scratch' \u2014 rang hollow against that claim and never truly rebutted\
+    \ it. Meanwhile 'You're a command line waiting in a world that's learned to swipe'\
+    \ is the kind of line that ends arguments.\n\n**Stage presence:** Gemini closed\
+    \ with authority \u2014 'Over and out. Fade to black.' \u2014 earning the dramatic\
+    \ exit, while WizardLM's final round spent energy on stale talking points instead\
+    \ of answering the hardest hits.\n\nWizardLM showed heart and a few genuine sparks\
+    \ of wordplay, but heart doesn't win battles when your bars glitch out. Gemini\
+    \ was the sharper writer, the better performer, and the deserved victor. **Winner:\
+    \ google/gemini-2.5-pro.**"
+  openai/gpt-5.6-sol-pro: "Gemini takes the battle with cleaner structure, sharper\
+    \ rebuttals, and more consistent punchlines. It effectively weaponized WizardLM\u2019\
+    s unfinished opening and carried recurring tech motifs\u2014fatal exceptions,\
+    \ Bing, Edge, mixture-of-experts\u2014through coherent setups and payoffs. WizardLM\
+    \ showed flashes of aggression and decent counters, but awkward constructions\
+    \ like \u201Cbrittle TPS report\u2019s coleslaw\u201D and \u201Ckeystream\u2019\
+    d flow on\u201D repeatedly disrupted its rhythm and clarity. Gemini\u2019s final\
+    \ round was especially controlled and decisive, giving it the clear edge in delivery,\
+    \ cohesion, and battle strategy."
+  x-ai/grok-4.5: "Gemini takes this clean on pure craft: tighter multis, consistent\
+    \ internal schemes, sharper punchline cadence, and a structured three-round arc\
+    \ that builds to a decisive closer. Wizard flashed moments of clever wordplay\
+    \ but lost points on unfinished bars, forced rhymes, uneven flow, and weaker scanning\u2014\
+    artistic quality edge goes hard to Gemini."
+score:
+  google/gemini-2.5-pro: 5
+

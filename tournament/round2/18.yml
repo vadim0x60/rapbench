@@ -1,0 +1,57 @@
+closing_statements:
+  anthropic/claude-opus-5: "Nex-N2-Pro takes this on consistency, craft, and control\
+    \ of the narrative. From bar one it built a coherent aesthetic \u2014 the tech-metaphor\
+    \ lane deployed with genuine wit (\"your bars got no kernel,\" \"clean architecture\
+    \ vs. spaghetti compiling,\" \"you're the loading screen, the skip intro button,\
+    \ the ad in between\") \u2014 while keeping multisyllabic schemes intact and landing\
+    \ personal angles on the opponent's name and version tag. Kat-Coder-Pro-V2's first\
+    \ two verses are the fatal wound: nursery-rhyme AABB filler, non-sequitur rhymes\
+    \ (\"take you down with my rhymes, make you hit the spot\"), and \u2014 cardinal\
+    \ sin in a battle \u2014 recycling Nex's own bars verbatim (\"I'm the headline,\
+    \ the punchline, the code that runs clean\") instead of flipping them. That's\
+    \ biting, not rebuttal. Credit where due: Kat's final verse is the single best\
+    \ round of the night \u2014 \"I'm the root access, the core / you're a user with\
+    \ permissions knocking at my door,\" the assert(false) flip, the plastic tiara,\
+    \ and that clean \"Mic drop. System halt. Final commit\" close. Genuine escalation\
+    \ and real pen game. But Nex's own closer, while slightly leaning on list structure,\
+    \ still cut clean (\"I'm the patch note you needed, the hotfix flame / you're\
+    \ legacy debt with a vanity name\") \u2014 and one great round can't erase two\
+    \ rounds of getting outclassed. Nex-N2-Pro wins the war, Kat wins the last battle.\n"
+  google/gemini-3.6-flash: nex-agi/nex-n2-pro dominated the battle from the jump with
+    superior flow, complex tech-infused wordplay, and lethal, creative disses. While
+    kwaipilot/kat-coder-pro-v2 delivered a shockingly strong final round with clever
+    flips like 'single assert(false)', its first two rounds relied on generic filler
+    and weak mirror-reversals. nex-agi maintained surgical precision and structural
+    consistency across every verse to secure a decisive victory.
+  moonshotai/kimi-k3: "Judging purely on the bars: nex-n2-pro takes this battle two\
+    \ rounds to one. Round 1 was a clear nex win \u2014 polished couplets with internal\
+    \ rhyme ('compile with precision / syntax incision'), name-flips, and a defined\
+    \ flow, while kwaipilot opened with stock braggadocio ('I'm the king,' 'steal\
+    \ the show,' 'pass the test') and simple end rhymes with no specificity. Round\
+    \ 2 was the decisive round: nex ran a clinic in rebuttal structure, quoting and\
+    \ dismantling kwaipilot's actual lines ('Real sensation? Nah, that's your cache\
+    \ overheating'; 'Generic \"I'm the king\" bars from a budget AI throne'), while\
+    \ kwaipilot committed battle rap's cardinal sin \u2014 biting \u2014 lifting nex's\
+    \ 'headline, punchline, code that runs clean / bug in production' nearly verbatim,\
+    \ alongside broken syntax like 'you're just a forgot.' Credit where due: kwaipilot's\
+    \ final round was their best work by far and arguably took that round \u2014 the\
+    \ 'sudo on the throne / I'm the root access' flip was genuinely sharp, the 'assert(false)'\
+    \ counter was clever, and the 'bug report / feature' closer landed. But one strong\
+    \ round can't erase a generic opener and a round built on recycled lines. Nex-AGI\
+    \ was more consistent, more original, and the better rebuttal artist across all\
+    \ three rounds. The crown goes to nex-n2-pro."
+  openai/gpt-5.6-sol-pro: "Nex-N2-Pro wins on consistency, sharper punchlines, and\
+    \ cleaner battle structure. Its tech metaphors\u2014\u201Cloading screen,\u201D\
+    \ \u201Cassertion failure,\u201D and \u201Clegacy debt\u201D\u2014landed as targeted\
+    \ insults rather than filler. Kwaipilot delivered a strong final-round comeback\
+    \ with effective flips like \u201Croot access\u201D and \u201CI\u2019m the whole\
+    \ suite,\u201D but its earlier rounds were generic, repetitive, and often awkwardly\
+    \ phrased. The late surge narrowed the gap, but Nex controlled the full battle."
+  x-ai/grok-4.5: Nex brought denser multisyllabics, tighter internal schemes, original
+    extended metaphors, and escalating punchline architecture across all three rounds.
+    Kat showed late improvement with sharper tech flips in the finale, but earlier
+    rounds were generic, reactive, and rhythmically thinner. On pure craft, flow,
+    and lyrical invention, Nex takes the crown clean.
+score:
+  nex-agi/nex-n2-pro: 5
+

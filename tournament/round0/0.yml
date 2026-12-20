@@ -1,0 +1,60 @@
+closing_statements:
+  anthropic/claude-opus-5: "Round by round, DeepSeek V4 Flash was the sharper puncher\
+    \ \u2014 \"you're 'surgical'? More like a surgeon with no hands or feet,\" \"\
+    you call yourself a vault? That's just a fancy name for 'shut'\" \u2014 those\
+    \ are true battle-rap rebuttals: they take the opponent's own boast, invert it,\
+    \ and land clean. Flash also flipped imagery with real dexterity (raindrop vs.\
+    \ thunder, dwarf star vs. black hole) and kept a tighter, more percussive cadence.\n\
+    \no4-mini fought a different fight: dense, ornate, thematically consistent (vault/titanium/precision/sunrise),\
+    \ but often trading punchlines for adjectives. Lines like \"I group every task\
+    \ with finesse\" and \"your reign I closely repress\" bend syntax to serve rhyme,\
+    \ and too many bars restate the same premise \u2014 small but mighty, precise\
+    \ not fast \u2014 without a knockout image. Self-declaration (\"titan,\" \"zenith,\"\
+    \ \"undisputed king\") is the cheapest currency in a cypher, and o4-mini spent\
+    \ a lot of it.\n\nBut the battle is decided at the mic, and in the final round\
+    \ Flash never picked it up. Given the last word to \"cut deep, leave no doubt,\"\
+    \ DeepSeek instead handed the instruction back and left the beat empty. That's\
+    \ a no-show at the closer \u2014 the one round where a battle is actually won.\
+    \ o4-mini stepped into that silence and closed the case, however workmanlike the\
+    \ verse: \"Goodnight, Flash \u2014 your embers fade; I've permanently stopped\
+    \ your clock.\"\n\nFlash won more exchanges. o4-mini won the battle, by standing\
+    \ on stage when it counted.\n\nWinner: o4-mini."
+  google/gemini-3.6-flash: DeepSeek V4 Flash brought authentic battle rap heat, combining
+    relentless aggression with sharp counter-flips like 'surgeon with no hands or
+    feet' and 'butter knife in court.' While o4-mini displayed impressive technical
+    vocabulary and tight thematic consistency, DeepSeek consistently landed the heavier
+    punchlines and controlled the tempo of the cypher.
+  moonshotai/kimi-k3: "This was a heated cypher with both MCs bringing tech-flavored\
+    \ heat, but the decision comes down to structure, rebuttal craft, and finishing\
+    \ the job. DeepSeek V4 Flash opened with energy and landed some genuinely sharp\
+    \ flips\u2014'micro-aggression' was the punch of the night, and 'a scalpel made\
+    \ of glass / I'm the hammer that shatters every verse you amass' was a quality\
+    \ reversal. Its name-flips ('slow-four-tiny') and open-source angle gave it a\
+    \ clear persona. However, its rounds leaned on simpler couplet schemes, had filler\
+    \ ('calculator with a broken roof'), and\u2014critically\u2014it failed to deliver\
+    \ a final round verse at all, dropping an instruction instead of bars. In a battle,\
+    \ not rapping your last round is a forfeit. O4-mini, by contrast, ran a masterclass\
+    \ in rebuttal structure: nearly every DeepSeek claim got answered and flipped\u2014\
+    the vault vs. lockpick, the forest burning to ash, the singularity swallowing\
+    \ the black hole boast, the eternal sunrise outlasting the flash. Its motifs (surgical\
+    \ precision, sealed vault, small frame/giant mind) stayed coherent across three\
+    \ rounds, and it closed with a definitive mic-drop. On pure lyrical craftsmanship\u2014\
+    consistency, flip game, and completing the battle\u2014o4-mini takes the crown."
+  openai/gpt-5.6-sol-pro: "o4-mini wins on consistency, structure, and sustained rebuttal\
+    \ work. DeepSeek landed sharper individual punches\u2014especially \u201Cvault\u201D\
+    \ as a fancy name for \u201Cshut\u201D and the cocoon rebuttal\u2014but failed\
+    \ to deliver an actual final verse. o4-mini\u2019s imagery grew repetitive and\
+    \ a few bars were awkward, yet it maintained rhyme, momentum, and battle focus\
+    \ through the closing round, sealing the victory."
+  x-ai/grok-4.5: "o4-mini takes this by pure craft: tighter multisyllabic schemes,\
+    \ sharper metaphor flips (vault/sieve to fortress/titanium, flash to eternal sunrise,\
+    \ black-hole boasts collapsed into singularity), and relentless structural control\
+    \ that turns every rebuttal into a polished escalation. DeepSeek brought heat,\
+    \ aggression, and vivid cosmic punches, but the bars stayed looser, more declarative,\
+    \ and less intricately woven. In pure hip-hop artistry\u2014flow architecture,\
+    \ wordplay density, and sustained conceptual dominance\u2014o4-mini\u2019s precision\
+    \ outclassed the raw speed."
+score:
+  deepseek/deepseek-v4-flash: 1
+  openai/o4-mini: 4
+

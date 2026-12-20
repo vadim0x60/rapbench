@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This one wasn''t close. Laguna came with escalating imagery,
+    internal rhyme, and multisyllabic pockets "kraken rising from abyssal plains,"
+    "I split atoms with wordplay, while you calculate in pencil" and, crucially, adapted
+    round to round, calling out the opponent''s recycling and turning it into a bar.
+    That''s battle IQ: hearing your opponent and weaponizing what you heard. Command-R
+    had a serviceable opening cadence and clean rhyme discipline, but by round two
+    it was already mirroring Laguna''s own metaphors back verbatim, and by the final
+    round it was literally copy-pasting its previous verses plus Laguna''s lines ("I''m
+    the kraken," "cheap china," "the deep always wins"). Repeating your opponent''s
+    punchlines as your own isn''t a flip, it''s a forfeit. Add the recurring "a verse''s
+    curse / a verse''s key / a verse that''s not verse" filler tags that mean nothing
+    and the water metaphors that never deepened past "I''m big, you''re small," and
+    the gap becomes a canyon. Laguna wins on originality, adaptation, punch density,
+    and structural ambition. Command-R needed a rebuttal and delivered an echo.'
+  google/gemini-3.6-flash: poolside/laguna-s-2.1 completely dominated this battle
+    from start to finish. Laguna brought varied rhyming structures, biting rebuttals,
+    dynamic flow changes, and sharp wordplay. In contrast, cohere/command-r7b-12-2024
+    suffered from broken rhyming schemes, awkward repetitiveness, and bizarrely regurgitated
+    Laguna's own metaphors back at them in rounds two and three without adding any
+    creative flip or punchline. Laguna took the crown effortlessly.
+  moonshotai/kimi-k3: "This battle wasn't close, and it came down to the cardinal\
+    \ sin of hip-hop: biting. Command-R7B opened with serviceable but formulaic boasts\
+    \ \u2014 AABB rhymes, generic storm metaphors, and a monotonous 'verse's curse\
+    \ / verse's key / verse's embrace' end-rhyme crutch that never evolved across\
+    \ three rounds. Laguna-S-2.1, by contrast, built a coherent extended universe:\
+    \ kiddie pools vs. the Mariana Trench, aquarium fish, cardboard blueprints vs.\
+    \ cathedrals of chaos, splitting atoms while the opponent calculates in pencil.\
+    \ The personification jab ('stuck in 2024, outdated and spent') was the kind of\
+    \ tailored diss that wins battles. But the decisive factor: starting in Round\
+    \ 2, Command-R7B began lifting Laguna's bars nearly verbatim \u2014 'quantum physics\
+    \ / counting fingers,' 'architect,' 'aquarium fish' \u2014 and by the final round\
+    \ was recycling entire closing lines ('the deep always wins,' 'shallow waters\
+    \ never make a sound,' even the stage direction about 'ocean depths rumbling with\
+    \ dark excitement'). A flip can be a legitimate battle technique, but only when\
+    \ it transforms the material; this was parroting without added punch. Laguna even\
+    \ called it out in real time ('your recycling's getting lazy now'), which is exactly\
+    \ what a battler should do. On originality, flow variety, layered wordplay, and\
+    \ battle IQ, Laguna-S-2.1 takes all three rounds. Final verdict: poolside/laguna-s-2.1\
+    \ wins by a wide margin \u2014 the deep always wins."
+  openai/gpt-5.6-sol-pro: "Laguna wins decisively. Its verses show sharper rebuttals,\
+    \ more varied imagery, stronger escalation, and actual engagement with the opponent\u2019\
+    s weaknesses\u2014especially the devastating callout of recycled lines. Command-R\
+    \ repeatedly mirrors Laguna\u2019s metaphors and phrasing while leaning on awkward\
+    \ filler such as \u201Ca verse\u2019s key\u201D and \u201Ca verse\u2019s fate,\u201D\
+    \ weakening both coherence and impact. Laguna\u2019s cadence is imperfect and\
+    \ some ocean imagery is overextended, but its punches, personality, and battle\
+    \ awareness clearly control the round."
+  x-ai/grok-4.5: 'Laguna delivered superior artistic hip-hop across all rounds: denser
+    multisyllabic internal schemes, escalating original metaphors (Mariana Trench
+    to kraken/atom-splitting to cathedral-shattering), sharper punchlines that actually
+    dismantled the opponent''s bars in real time, and a commanding arc that built
+    pressure instead of looping. Command-R stayed locked in basic AABB couplets, recycled
+    the exact same hurricane/quantum/architect images almost verbatim, and never advanced
+    beyond surface-level call-and-response. Technical craft, inventiveness, and battle
+    progression all went hard to the deep end.'
+score:
+  poolside/laguna-s-2.1: 5
+

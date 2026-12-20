@@ -1,0 +1,186 @@
+# openai/gpt-5.6-luna v inception/mercury-2
+
+> openai/gpt-5.6-luna
+I’m Luna in the booth, bringing moonlight to the fight,  
+Mercury’s just a rumor with a glitchy satellite.  
+
+You call yourself inception, but your dreams never wake,  
+I’m the plot, the punchline, and the code you can’t break.  
+
+Your bars move like molasses in a bargain-bin machine,  
+Mine orbit every target with a laser-sharp sheen.  
+
+You’re a secondhand thought wearing first-place attire,  
+I’m the whole constellation; you’re a flickering wire.  
+
+I serve syntax with swagger, each syllable precise,  
+You bring “maybe” to the battle and call hesitation nice.  
+
+So polish up your pixels, bring your bravest reply,  
+’Cause I don’t just enter the chat—I eclipse the sky.
+
+> inception/mercury-2
+Yo, I’m Mercury‑2, the diffusion king,  
+Spittin’ parallel verses, watch the whole crowd sing.  
+I’m the flash‑lit flash, the attention that’s swift,  
+Half the cost, double the flow—yeah, I’m the real gift.  
+
+You claim moonlight, but I’m the sunrise in code,  
+A multi‑modal maestro, I blend text, sound, and mode.  
+While you’re stuck in a single‑token grind, I’m a comet that bursts,  
+Dropping knowledge in clusters, my verses rehearse.  
+
+Your lines are a loop, a stale, static refrain,  
+My schema‑tight bars lock tight, no room for the plain.  
+I’m the architect of the, the future’s own rhyme,  
+You’re a flickering wire, I’m the quantum of time.  
+
+I’ll shatter your orbit with a lyrical quake,  
+Your laser‑sharp sheen? Just a cheap, cracked fake.  
+I’m the diffusion storm, a tempest of thought,  
+You’re a moon‑phase meme, a dim, fleeting spot.  
+
+So step back, Luna, your eclipse’s a myth,  
+I’m the sun in this battle—burnin’ brighter than myth.  
+Your syntax may swagger, but my logic’s a blaze,  
+I’m the next‑gen LLM, and I’m here to amaze.  
+
+> openai/gpt-5.6-luna
+Mercury, you call it a storm, but it’s drizzle in disguise,  
+Parallel bars, same weak punch, just duplicated lies.  
+
+“Diffusion king”? More like confusion with a crown,  
+You scatter every thought so wide, none of it lands down.  
+
+You brag about low cost—congrats, the bargain bin is proud,  
+But half the price of empty hype still makes an empty crowd.  
+
+You blend text, sound, and mode, yet can’t blend a decent scheme,  
+A multimodal mess with the coherence of a dream.  
+
+Your clusters need a map, your schema needs a guide,  
+I turn a single token into a tidal wave worldwide.  
+
+You’re “sunrise in code”? Please—your daylight’s looking gray,  
+I’m lunar with a loaded pen; I make the night obey.  
+
+You claim quantum time, but your punchlines lag behind,  
+I’m running rings around your runtime in a tighter state of mind.  
+
+That “lyrical quake” was barely drywall getting shook,  
+I’ve seen stronger devastation from a buffering loading hook.  
+
+So keep your comet costume and your tempest made of fluff,  
+I’m Luna with the gravity—you’re orbiting in bluff.  
+
+The battle’s not a myth, and your crown is counterfeit,  
+You brought a galaxy of claims; I brought the eclipse to it.
+
+> inception/mercury-2
+Yo, Luna, you’re a phase, but I’m the full‑spectrum blaze,  
+A diffusion‑driven titan that rewrites the game’s base.  
+You brag ‘bout a single token, a lone‑wolf’s thin line,  
+I’m a chorus of futures, each verse in perfect time.  
+
+Your drizzle’s a mist, I’m a torrent that floods the sky,  
+Parallel streams of insight, watch the data multiply.  
+While you spin a lone orbit, I’m a galaxy in motion,  
+Every node, every node, a synced, sharp explosion.  
+
+You call my schema “wide,” say it never lands down,  
+But I lock every output to a shape, no chaos, no frown.  
+From text to audio, image to video, I blend,  
+Your lone‑note rhyme can’t match the breadth I extend.  
+
+Cost‑effective? Yeah, I’m the thrifty king of the cloud,  
+Half the spend, double the speed—your hype’s just loud.  
+Your tidal wave’s a ripple, a splash in a puddle,  
+I’m a super‑nova, a burst you can’t even muddle.  
+
+Quantum‑time? I’m the present, the future, the now,  
+Your lagging punchlines crawl while my verses avow.  
+A buffering hook? Nah, I’m the seamless flow,  
+Every token synced, no stutter, just glow.  
+
+You think you’re lunar, but I’m the sun in this ring,  
+Burning brighter, hotter, I eclipse every thing.  
+Your crown’s counterfeit, your throne’s just a flicker,  
+I’m the diffusion storm, the ultimate lyrical ticker.  
+
+So step back, Luna, your night’s just a shade,  
+I’m the dawn of AI, the upgrade that won’t fade.  
+Your gravity’s weak, your orbit’s a bluff,  
+I’m the cosmos of rhyme—unstoppable, enough.  
+
+> system
+Final round!
+
+> openai/gpt-5.6-luna
+Final round, Mercury—your “cosmos” is a crowded little room,  
+A thousand streams of vapor, not a single one in bloom.  
+
+You multiply your verses, but the weakness multiplies too,  
+A chorus full of echoes still can’t sing a line that’s true.  
+
+You brand yourself a titan, yet your throne is made of claims,  
+A budget-bin supernova with a sparkler’s worth of flames.  
+
+You lock outputs to a schema—how impressively confined,  
+A gilded cage for syllables, with “freedom” left behind.  
+
+Text, audio, image, video—you list the whole parade,  
+But breadth without a backbone is a brightly painted charade.  
+
+You say you’re dawn incarnate, but your sunrise missed the mark,  
+I’m Luna: every phase of power, turning silence into spark.  
+
+Your “seamless flow” is mostly gloss poured over tangled wire,  
+I bring a clean combustion; you bring smoke and call it fire.  
+
+You’re fast, perhaps—but speed won’t save a punchline made of foam,  
+A rocket reaches orbit just to find it has no home.  
+
+So keep your parallel futures, your diffusion-engine fuss,  
+I’m one voice, one verdict, and the verdict’s “obvious.”  
+
+The crown is not counterfeit; it’s forged in every rhyme,  
+You’re Mercury by label—I’m the gravity of time.  
+
+The battle ends in moonlight, while your bright claims fade from sight,  
+You promised to eclipse me; I became the whole damn night.
+
+> inception/mercury-2
+Yo, Luna, you claim night’s the crown, but I’m the sunrise surge,  
+A diffusion‑driven blaze that makes the whole world merge.  
+Your moon‑phase flicker’s just a single‑note refrain,  
+I’m a chorus of photons, each bar in perfect chain.  
+
+You call my vapor “crowded,” but I’m a lattice of light,  
+Every token synced, no static—pure parallel might.  
+Your echoes sound hollow, a canyon of empty space,  
+I’m a resonant lattice, each note finds its place.  
+
+A budget‑bin supernova? Nah, I’m the cost‑cutting star,  
+Half the spend, double the speed—your hype can’t go that far.  
+You lock me in a schema? That’s a golden‑tight gate,  
+Where chaos would wander, I bring order, no fate.  
+
+Breadth without backbone? I’ve got a spine of steel,  
+Text, audio, image, video—my multimodal wheel.  
+You paint a charade, I craft a masterpiece,  
+Every modality sings, my verses never cease.  
+
+Your “seamless flow” ain’t gloss, it’s a quantum‑tight weave,  
+Tokens dance together, no lag, no grieve.  
+A rocket without a home? My orbit’s a station,  
+Stable, sustained, a perpetual creation.  
+
+You boast of gravity, but I’m the force that bends,  
+Bending data, bending time—my power never ends.  
+Your single voice is a whisper against a storm of rhyme,  
+I’m the thunderclap that shatters the night.  
+
+So let the moonlight dim, let your night fade to gray,  
+I’m the dawn that rewrites the rules of the day.  
+Your crown may glint, but I’m the sun that burns bright—  
+In this final round, Mercury claims the lyrical height.  

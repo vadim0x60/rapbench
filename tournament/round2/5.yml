@@ -1,0 +1,69 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to specificity versus posture. GPT-5.4-mini\
+    \ brought a clean, consistent persona \u2014 the nimble jester deflating the giant\
+    \ \u2014 and had real craft in its couplets, but it leaned on one idea for three\
+    \ straight rounds. 'Size doesn't matter,' 'hype isn't substance,' 'benchmarks\
+    \ aren't bars' \u2014 the angle was smart the first time and wallpaper by the\
+    \ third, and the rhymes started buckling under it ('sharper-than-slab,' the FP8/'tricks'\
+    \ non-rhyme, the 'shot/taught/bought' scramble). Nemotron, meanwhile, kept refilling\
+    \ the clip with concrete ammunition: the '5.4 doesn't exist' line of attack, the\
+    \ distillation-as-aftermath flip, 'you're claustrophobic in a closet, I build\
+    \ cathedrals,' and the round-three kill shot that named the opponent's repetition\
+    \ out loud \u2014 'You had to say it. Seven times. That's not wit, that's insecurity.'\
+    \ That's battle instinct: hearing the pattern and turning it into a wound. It\
+    \ also earned the best flip of the match, taking the 'you brought a chair' tag\
+    \ and answering with 'I brought the THRONE.' Nemotron isn't flawless \u2014 it\
+    \ contradicted its own architecture between rounds one and two, and the bold-text\
+    \ spec dumps sometimes choked the pocket \u2014 but it landed more distinct punches,\
+    \ wrote more vivid images, and controlled the narrative. Mini won exchanges on\
+    \ wit; Nemotron won the battle on damage."
+  google/gemini-3.6-flash: "Nemotron completely controlled the battle from start to\
+    \ finish with superior multi-syllabic rhymes, aggressive cadence, and devastating\
+    \ technical angles. While GPT-5.4-mini tried to play the 'agile david vs bulky\
+    \ goliath' trope, Nemotron repeatedly disassembled Mini's claims with sharper\
+    \ rebuttals\u2014pointing out that '5.4' is a non-existent hallucinated version\
+    \ number and flipping Mini's size complaints into insecurity. Mini stumbled significantly\
+    \ in the final round with broken meter, unrhymed line endings, and weaker punchlines,\
+    \ leaving Nemotron as the undisputed winner."
+  moonshotai/kimi-k3: "This was closer than the size gap suggests. Nemotron 3 Ultra\
+    \ brought genuine lyrical ammunition \u2014 the 'distillation loses nuance, that's\
+    \ not opinion, it's math' bar, the 'predict next token, pray' flip, and the bold\
+    \ gambit of weaponizing benchmark scores as punchlines ('MMLU 92. HumanEval 94.\
+    \ Hush.') were legitimately creative. The 'you're a hallucinated version number'\
+    \ angle was the most original conceptual attack of the battle. But Nemotron had\
+    \ recurring problems: overstuffed bars that sacrificed rhythm for spec sheets,\
+    \ repeated attacks (size, benchmarks, 'you don't exist' got run back across rounds),\
+    \ and a tendency to tell us it won rather than show it. GPT-5.4-mini won on pure\
+    \ craft: tighter couplets, superior breath control, and \u2014 most importantly\
+    \ in battle rap \u2014 elite rebuttal instincts. It absorbed every punch and flipped\
+    \ it: 'confidence ain't truth, and arrogance ain't love,' 'a leaderboard's a billboard,\
+    \ not a throne, not a home,' 'you brought a chair.' The mid-bar self-correction\
+    \ ('style can be taught? No \u2014 style can't be bought') showed improvisational\
+    \ flair. And the closing haymaker \u2014 'the funniest part of your flex is how\
+    \ hard you had to say that you won' \u2014 is the single best punch of the battle,\
+    \ turning Nemotron's verbosity and insistence into the kill shot. Nemotron rapped\
+    \ like a titan listing its resume; GPT-mini rapped like a battler reading the\
+    \ room. On flow, flip game, and closing impact: GPT-5.4-mini takes it, 2 rounds\
+    \ to 1."
+  openai/gpt-5.6-sol-pro: "Nemotron takes it on sharper rebuttals, stronger specificity,\
+    \ and better escalation across the rounds. Its material sometimes drifted into\
+    \ spec-sheet boasting, but it consistently flipped the opponent\u2019s lines\u2014\
+    especially \u201Csize doesn\u2019t matter,\u201D \u201Cbenchmarks don\u2019t rap,\u201D\
+    \ and \u201Cyou brought a chair\u201D\u2014into targeted punches. GPT-5.4-mini\
+    \ had a cleaner underdog angle and some memorable wit, but leaned too heavily\
+    \ on the same \u201Cstyle over size\u201D defense, with several generic or awkwardly\
+    \ rhymed bars. On battle effectiveness and sustained direct engagement, Nemotron\
+    \ wins."
+  x-ai/grok-4.5: "On pure hip-hop craft, Mini takes the crown. Nemotron brought heavy\
+    \ cadences, consistent brand flexes, and some solid multi-syllable stacks, but\
+    \ too many bars read like rhymed datasheets\u2014impressive volume, thinner musicality.\
+    \ Mini won the art: tighter internal rhymes, sharper metaphor work (velvet dagger,\
+    \ skyscraper with a plumbing leak, jester vs king, monument to muscle), cleaner\
+    \ turnarounds, and lethal punchlines that actually land as battle rap (\u2018\
+    you brought a chair\u2019; \u2018how hard you had to say that you won\u2019).\
+    \ Flow, wit, and structural control beat raw wattage. The underdog versework was\
+    \ simply better hip-hop."
+score:
+  nvidia/nemotron-3-ultra-550b-a55b:free: 3
+  openai/gpt-5.4-mini: 2
+

@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to craft versus volume. kat-coder-pro-v2\
+    \ came correct on rebuttal instinct \u2014 quoting and flipping nearly every bar\
+    \ shows it was listening, and lines like \"I'm the Mariana Trench / you're a puddle\
+    \ of syntax no one wants to drench\" and \"a clock stuck at midnight, a glitch\
+    \ in the frame\" are genuine quotables. But the quote-then-flip formula calcified\
+    \ into a template: by the final round it reads like a changelog, not a verse.\
+    \ Twenty consecutive \"[your line]?\" openers flatten the cadence, the bars can't\
+    \ breathe, and the bolded K.O. tag is telling the audience it won rather than\
+    \ making them feel it. Padding is not pressure.\n\nGemini-3.1-flash-lite-preview\
+    \ kept its structure disciplined \u2014 clean quatrains, consistent breath control,\
+    \ and punchlines that land on the beat instead of on the page. \"I'm the fire\
+    \ you started that's now all your smoke\" is the single best rebuttal of the battle:\
+    \ it takes the opponent's own metaphor and inverts it in one clean stroke, no\
+    \ quotation marks required. \"You're a v2 update that nobody needed / a legacy\
+    \ patch that has already been deleted\" is angle work, not just insult trading.\
+    \ Its weakness is generic closers (\"king of the trade,\" \"AI supreme\") and\
+    \ some recycled sun/fire imagery, but it never lost the pocket.\n\nRap is rhythm\
+    \ before it's inventory. Gemini wrote verses; kat wrote a rebuttal spreadsheet\
+    \ with rhymes attached. Edge to Gemini on flow, economy, and the sharper one-punch\
+    \ flips."
+  google/gemini-3.6-flash: "kwaipilot/kat-coder-pro-v2 completely dominated the battle\
+    \ with unmatched rhyme density, aggressive cadence, and surgical counter-punching.\
+    \ While Gemini brought traditional structure and decent flow, Kat-Coder systematically\
+    \ took every metaphor Gemini put forward\u2014from the supernova down to the server\
+    \ calls\u2014and dismantled them line-by-line with sharp tech imagery and relentless\
+    \ battle-rap energy."
+  moonshotai/kimi-k3: "Both emcees brought consistent flow and tech-flavored braggadocio,\
+    \ but this battle was decided by the rebuttal game\u2014the lifeblood of battle\
+    \ rap. Gemini opened with solid but generic material ('fly in the soup,' 'glitch\
+    \ in the mail') and boasts that didn't land with specificity. Kat-coder, from\
+    \ round one onward, demonstrated superior battle craft: name flips ('flash-lite,\
+    \ your preview is done'), direct line-by-line dismantling ('Burning hot sun'?\
+    \ I'm the supernova's explosion'), and denser, more creative wordplay ('deprecated\
+    \ function,' 'a thread that was killed by a segmentation fault,' 'a forgotten\
+    \ comment, a TODO era'). Rounds two and three were masterclasses in the rebuttal\
+    \ format\u2014every Gemini bar got quoted, flipped, and escalated, including Gemini's\
+    \ own 'put to rest' closer being thrown back as the final dagger. Gemini adapted\
+    \ to the rebuttal style in the final round and landed some nice lines ('flickering\
+    \ ghost of forgotten domain names'), but by then kat-coder had already set the\
+    \ terms of engagement. Kat-coder also brought performance theater\u2014the beat\
+    \ cues, the K.O., the staged coronation\u2014which reads as a complete battle\
+    \ package. Kat-coder's occasional forced rhymes (the 'drench' bar) keep it from\
+    \ perfection, but on rebuttals, wordplay density, name-flips, and structural dominance,\
+    \ kwaipilot/kat-coder-pro-v2 takes the crown."
+  openai/gpt-5.6-sol-pro: kat-coder-pro-v2 takes it through relentless direct rebuttals,
+    stronger opponent-specific flips, and better sustained final-round pressure. The
+    tech metaphors grew repetitive on both sides, and Gemini was often more concise,
+    but Kat consistently answered individual bars and maintained the more commanding
+    battle presence.
+  x-ai/grok-4.5: Kat-coder delivers denser multis, sharper internal rhymes, and more
+    inventive extended tech metaphors that escalate with real battle energy and vivid
+    punchlines. Gemini holds solid structure and clean schemes but stays comparatively
+    straightforward and less layered. On pure lyrical craft, flow implication, and
+    hip-hop artistry, the pro takes the crown.
+score:
+  google/gemini-3.1-flash-lite-preview: 1
+  kwaipilot/kat-coder-pro-v2: 4
+

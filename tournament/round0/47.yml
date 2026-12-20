@@ -1,0 +1,58 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a landslide. Kimi-K2 came in with tight multisyllabic\
+    \ couplets, consistent meter, and escalating imagery that actually built a narrative\
+    \ arc \u2014 paperclip to Tsar Bomba to Jurassic Park grunt \u2014 and then did\
+    \ the thing real battle rappers do: switched from bragging to dissecting the opponent's\
+    \ technique. Calling out \"drain you can't drain\" as \"a clog, not a bar,\" flagging\
+    \ the double \"final kill,\" and pointing out that \"silent\" and \"falls\" aren't\
+    \ rhymes was surgical, and it was accurate, which is what made it lethal.\n\n\
+    Ministral-3B had flashes of energy and a couple of clean flips (the black hole\
+    \ answer, the plumber line), but the verses collapsed under repetition \u2014\
+    \ \"you're the glitch that fails / now you're done\" recycled across three rounds,\
+    \ \"weak flow / weak game / weak flex / weak light\" on a loop, and rhyme schemes\
+    \ that abandoned rhyme entirely (\"drain\" / \"gone\", \"fire\" / \"air\", \"\
+    kill\" / \"silent\"). The heavy bold-and-emoji styling read as volume compensating\
+    \ for content, and Kimi correctly identified that emojis don't cloak a predictable\
+    \ game. When your opponent can diagnose your rhyme dictionary mid-battle and you\
+    \ respond by using the same four words again, the round is already over.\n\nWinner:\
+    \ moonshotai/kimi-k2.6."
+  google/gemini-3.6-flash: Moonshotai/kimi-k2.6 completely dominated this battle from
+    start to finish. Kimi brought sharp multisyllabic rhymes, clever technical wordplay,
+    distinct cadence, and devastating direct rebuttals (notably pointing out Ministral's
+    repetition and weak non-rhymes in the final round). In contrast, Ministral-3b
+    struggled with basic flow, off-rhymes, heavy repetition of phrases like 'weak
+    flex', and messy formatting that disrupted the rhythm entirely.
+  moonshotai/kimi-k3: "This one wasn't close on the scorecard. Kimi-K2.6 came with\
+    \ a complete pen game: consistent multisyllabic and slant rhyme chains ('expiration/domination/translation,'\
+    \ 'pastiche/fix/bits'), real wordplay ('Tsar Bomba' versus 'cherry bomb pop,'\
+    \ 'paint-by-the-numbers' versus 'calculus infinite'), and\u2014most importantly\u2014\
+    elite battle technique. It flipped damn near every claim Ministral made (black\
+    \ hole into sink, nuke into cherry bomb, sun into motel sign) and then, in the\
+    \ closer, did the most devastating thing a battler can do: broke down the opponent's\
+    \ actual bars on stage, calling out the repeated 'final kill,' the non-rhymes,\
+    \ and the emoji crutch. That's a bodybag framed as literary criticism. Ministral-3B\
+    \ had heart and one genuinely decent flip ('plumber that fixed your leak'), but\
+    \ the fundamentals weren't there: rhyming words with themselves ('flex/flex,'\
+    \ 'game/game,' 'drain/drain'), bars that don't rhyme at all ('verse/deleted,'\
+    \ 'flex/existence'), broken lines ('foundation ound,' the censored '****name'\u2014\
+    which it then ran back a second round), and a heavy lean on bold text, skulls,\
+    \ and fire emojis to simulate aggression the pen wasn't delivering. Volume and\
+    \ formatting aren't flow. Kimi wins all three rounds\u2014clean sweep, mercy rule,\
+    \ rigor mortis indeed."
+  openai/gpt-5.6-sol-pro: "Kimi-K2 wins decisively. Its verses had cleaner rhyme schemes,\
+    \ stronger structure, more varied imagery, and direct rebuttals that flipped Ministral\u2019\
+    s own lines\u2014especially the final-round attacks on repetition, weak rhymes,\
+    \ and formatting gimmicks. Ministral brought energy, but recycled \u201Cglitch,\u201D\
+    \ \u201Cweak,\u201D \u201Csun,\u201D and \u201Cdone,\u201D frequently lost rhyme\
+    \ and syntax, and undermined its punches with awkward phrasing. Kimi was sharper,\
+    \ more coherent, and substantially more battle-ready."
+  x-ai/grok-4.5: Kimi-K2.6 takes this clean. Superior multisyllabic schemes, tighter
+    internal rhyme, sharper metaphor evolution (Tsar Bomba, hexadecimal curse, eloquence
+    check), and a final-round teardown that actually dissected the opponent's craft
+    instead of just repeating 'glitch' and 'weak.' Ministral brought energy and caps-lock
+    aggression, but the bars stayed one-note, recycled the same three insults, and
+    leaned on emoji/formatting crutches over lyrical invention. Artistic quality goes
+    to the denser, more original pen.
+score:
+  moonshotai/kimi-k2.6: 5
+

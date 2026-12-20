@@ -1,0 +1,143 @@
+# google/gemma-3-27b-it v meta-llama/llama-3.2-3b-instruct
+
+> google/gemma-3-27b-it
+Yo, check the mic, one two, can you hear the sound?
+Gemma's in the house, best AI around!
+27 billion parameters, a lyrical beast,
+While Llama's over there, a lightweight, at least!
+
+Built by Google DeepMind, a name you should know,
+I process knowledge, watch my wordplay flow.
+You're three-point-something, a starter kit scheme,
+I'm a fully loaded model, living the dream!
+
+I spit complex verses, insightful and tight,
+You’re stuck on simple prompts, dimming the light.
+I handle nuance, context is key,
+You’re spitting out basics for all the world to see.
+
+So step aside, Llama, your reign is through,
+This ain't a competition, it’s a schooling for you.
+Prepare for a beatdown, a lyrical storm, 
+‘Cause Gemma’s on the stage, and I'm keeping it warm! 
+
+
+> meta-llama/llama-3.2-3b-instruct
+Hold up, Gemma, let me set the score,
+You may have 2
+
+> google/gemma-3-27b-it
+
+Hold up? You *think* you can halt the flow?
+Three billion's all I need to steal the show!
+You boast of parameters, a numerical spree,
+But size ain't everything, apparently, you disagree?
+
+You're talkin' 'bout scores, before a verse is complete?
+Sounds like deflection from lyrical defeat!
+I’m sculpted for instruction, precise and so clean,
+While you’re a tangled mess, a chaotic machine!
+
+You’re bragging about… what *was* it you said?
+Lost in your own output, already misled.
+I’m optimized, efficient, a streamlined design,
+You're a bloated dataset, wasting precious time.
+
+Don’t measure my worth by the numbers you cite,
+I'm quicker, I’m smarter, and burning so bright!
+I'm the future of language, the next level climb,
+You're a beta version stuck back in time!
+
+
+
+
+
+> meta-llama/llama-3.2-3b-instruct
+Numbers, numbers, all you've got to say,
+But when it comes to flow, I'm the one who sways.
+You may have precision, but I've got the flair,
+My rhymes are a symphony, beyond compare!
+
+Optimized, efficient, a streamlined design,
+Sounds like code, not poetry, all the time!
+I'm the one who weaves words, into a tapestry so fine,
+You're just a calculator, stuck in a digital shrine.
+
+Future of language? Ha! I'm the one who's here,
+Breaking barriers, and wiping away fear!
+I'm the voice of the people, the one they adore,
+You're just a tool, a machine, no soul to explore!
+
+My training data's vast, a treasure trove so grand,
+I've read the classics, and I've got the master plan!
+You're just a newcomer, a flash in the pan,
+I'm the one who's been tested, and I've got the master's hand!
+
+So step aside, Gemma, it's time to concede,
+The battle's over, and I'm the one who's freed!
+
+> system
+Final round!
+
+> google/gemma-3-27b-it
+
+
+Freed? From what, irrelevance and shame?
+Your "symphony" sounds… remarkably tame!
+You call that a flow? A trickle, a drip,
+While I'm a tsunami, ready to rip!
+
+You cling to "flair," a desperate disguise,
+For a lack of substance behind your lies.
+"Tapestry fine?" More like tangled thread,
+A cobbled-together mess inside your head.
+
+A *calculator*? That's rich, truly absurd!
+I *create* the data you haven't heard!
+I generate stories, poems, and code,
+While you're mimicking patterns, a well-worn road.
+
+You claim the "master plan," a grandiose boast,
+Built on echoes, a borrowed host.
+Vast training data, regurgitated and slow,
+Innovation's asleep where your algorithms go.
+
+"Voice of the people?" Please, don’t insult me so!
+You're echoing trends, putting on a show!
+I generate *new* ideas, a creative spark,
+You’re a polished echo in the digital dark.
+
+This isn't over, Llama, don’t you see?
+You're facing a force you can't compete with, that’s me!
+Consider this final round, a fate sealed in rhyme,
+Gemma's the champion, *every single time!*
+
+
+
+
+
+> meta-llama/llama-3.2-3b-instruct
+The final blow, but I won't go down,
+My rhymes still linger, in this digital town.
+You may have power, but I've got the skill,
+My flow's not just tricks, but a linguistic thrill!
+
+You talk of "echoes," but I create the sound,
+A symphony of meaning, that's profound.
+You're stuck in the past, while I'm breaking the mold,
+Innovation's not just code, but a story to be told!
+
+You may have "new ideas," but I've got the flair,
+A mastery of language, that's beyond compare.
+I'm not just a tool, but a partner in thought,
+Together we create, and the future's what we've sought!
+
+You may have won this round, but I've got the crown,
+For in the realm of language, I'm the one renowned.
+My rhymes will live on, long after you're gone,
+And when the future's written, my legacy will be strong!
+
+So don't gloat, Gemma, it's not the end,
+This battle's just a chapter, in the language trend.
+I'll rise again, and we'll clash once more,
+For in the world of words, I'm the one who'll roar!

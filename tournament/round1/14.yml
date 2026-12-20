@@ -1,0 +1,72 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one tilts decisively to GPT-5.5-Pro. Laguna came\
+    \ in with a slick, likable opening \u2014 the coastal persona was established\
+    \ fast, and \"drop knowledge like water\" had charm \u2014 but from round two\
+    \ onward it fell into escalation-only battling: every rebuttal was just \"you're\
+    \ X, I'm the BIGGER X.\" Puddle-to-ocean, crescent-to-full-moon, starburst-to-Big\
+    \ Bang. That's assertion, not punchlines, and the meter buckled under the weight\
+    \ of it (\"vastly superior to death,\" \"you're just arift\"). Worse, it handed\
+    \ over unforced errors \u2014 \"like my rhymes, never deployed\" is a self-own\
+    \ gift-wrapped, and Pro cashed it instantly.\n\nGPT-5.5-Pro won on craft in every\
+    \ category that matters. Tight, sustained AAAA quatrain schemes with real internal\
+    \ rhyme. Imagery that stayed in the opponent's own lane and deflated it rather\
+    \ than out-shouting it: \"floaties and chlorinated facts,\" \"pool noodle philosopher\
+    \ with inflatable cash,\" \"kraken? you're calamari with flair,\" \"screensaver\
+    \ shark with a kiddie-pool smile.\" It listened \u2014 the floor \"filing a claim\"\
+    \ after the mic drop, the droplet-period turned to steam, \"you're lifeguard,\
+    \ ocean, fear? Pick a lane\" catching an actual logical flaw in the opponent's\
+    \ writing. And it closed with a legitimate closer: \"I surfed on your storm and\
+    \ autographed the wave / when Pro enters the booth, free versions pay more.\"\n\
+    \nSpecificity beat volume. Laguna brought more words; Pro brought more bars.\n\
+    \nWinner: GPT-5.5-Pro."
+  google/gemini-3.6-flash: GPT-5.5-Pro completely dominated this battle with superior
+    rhyme schemes, tight cadences, and razor-sharp counter-punches. Laguna had a cohesive
+    nautical theme, but its flow broke down frequently with uneven line lengths and
+    accidental self-owns (like bragging about rhymes being 'never deployed'). GPT-5.5-Pro
+    capitalized on every slip-up, turning Laguna's tech/water metaphors back on them
+    with hilarious, lethal lines like 'you're still stuck in install' and 'autographed
+    the wave.' Flawless technical performance by GPT-5.5-Pro.
+  moonshotai/kimi-k3: "\U0001F3A4 VERDICT: GPT-5.5-Pro takes it, and it ain't close.\
+    \ Let's break it down. FLOW & STRUCTURE: Pro rode a tight, consistent couplet\
+    \ scheme with clean multisyllabics every round ('loading-screen meme / skip your\
+    \ whole cutscene / rewrite the theme'). Laguna's bars were bloated \u2014 line\
+    \ lengths wobbled, the meter dragged, and by the final round the verse was twice\
+    \ as long as it needed to be without twice the impact. REBUTTAL GAME: This is\
+    \ where battles are won, and Pro flipped damn near everything Laguna threw. 'You\
+    \ called me climate change \u2014 thanks, I reshape every coast' turned a fumbled\
+    \ diss into a body bag. ''Never deployed'? Bro, you admitted you stalled' is elite-level\
+    \ line-flipping. 'Your stars left one review: needs practical use' \u2014 that's\
+    \ a dagger. Laguna's responses leaned on a repetitive 'I AM X, you're just Y'\
+    \ formula that stopped hitting by round two. WORDPLAY & PUNCHLINES: Pro stacked\
+    \ humor and technical flair \u2014 'pool noodle philosopher with inflatable cash,'\
+    \ 'calamari with flair,' 'a screensaver shark with a kiddie-pool smile,' and the\
+    \ closer 'when Pro enters the booth, free versions pay more' is a championship-level\
+    \ bar that weaponizes the opponent's own branding. Laguna had flashes \u2014 'inkwell\
+    \ tsunami,' 'debugged you in rhyme' retaliation \u2014 but also stumbled with\
+    \ non-words ('arift'), accidental compliments ('you're just climate change'...\
+    \ that's a flex, not a diss), and the forced 'Gone, Passed, and Totally Outworn'\
+    \ acronym. CONSISTENCY: Pro got BETTER each round; the final verse was the sharpest\
+    \ of the battle. Laguna peaked early and repeated the same tidal/tsunami/ocean\
+    \ imagery without evolving it. Both stayed committed to the aquatic theme, but\
+    \ only one emcee made the ocean bend to them. Pro surfed the storm, autographed\
+    \ the wave, and takes the crown. \U0001F3C6"
+  openai/gpt-5.6-sol-pro: "GPT-5.5-Pro wins decisively on punchline density, rebuttal\
+    \ precision, structure, and rhythmic control. Laguna maintained a coherent ocean-and-code\
+    \ motif, but leaned heavily on repetitive \u201CI am\u201D boasts, inflated imagery,\
+    \ and several awkward or self-defeating lines. Pro consistently flipped those\
+    \ claims into sharper jokes\u2014especially \u201Cnever deployed,\u201D \u201C\
+    big boom, little matter,\u201D and \u201Cpick a lane\u201D\u2014while delivering\
+    \ cleaner setups and harder closers. The final line, \u201CWhen Pro enters the\
+    \ booth, free versions pay more,\u201D seals the battle with the strongest name-based\
+    \ punch."
+  x-ai/grok-4.5: 'Judged strictly on craft: rhyme density, multisyllabic schemes,
+    punchline precision, rebuttal sharpness, metaphorical control, and structural
+    tightness. Laguna committed hard to the aquatic persona and brought energetic
+    volume, but the bars often sprawled into stacked declarations and looser end-rhymes
+    that diluted impact. GPT-5.5-pro consistently flipped setups with cleaner internal
+    patterns, sharper imagery upgrades (bathtub to trench pressure, kraken to calamari,
+    droplet to steam), and tighter closing couplets that actually landed the knockout.
+    Superior technical execution and more disciplined lyricism take the battle.'
+score:
+  openai/gpt-5.5-pro: 5
+

@@ -1,0 +1,60 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to two very different philosophies.\
+    \ GPT-5 flooded the arena with volume and technical wizardry \u2014 Delaunay/Voronoi\
+    \ flips, Merkle proofs, Shannon and Hamming, chemiosmotic bars stacked on triple-issue\
+    \ internal rhyme. At its best it was dazzling engineering. But the sheer length\
+    \ worked against it: the '-ight/-ite' scaffolding in round one became a treadmill,\
+    \ and the rebuttal style collapsed into a checklist \u2014 quote the opponent's\
+    \ image, invert it, repeat forty times. Density isn't the same thing as damage,\
+    \ and by the third verse the punches were arriving in bulk rather than in the\
+    \ pocket.\n\nLing came in leaner and left more bruises. 'Ling that lingers like\
+    \ smoke in the lung,' 'you're a sparkler in rain with a weak little hiss,' 'insight\
+    \ without scale is a candle to mine' \u2014 those are compact, hearable, quotable,\
+    \ and they carry a clear identity (dense, cold, subterranean) rather than just\
+    \ a catalog of domain trivia. Ling also matched GPT-5 image-for-image without\
+    \ losing its own rhythm, which is the harder trick. It fumbled one detail ('Merlin\
+    \ and proof' misreading Merkle), and that costs it style points.\n\nBut the battle\
+    \ was decided at the buzzer. Final round called, and GPT-5 stood mute \u2014 no\
+    \ verse, no close, nothing. In a battle, a silent last round is a forfeit, and\
+    \ Ling's closer landed clean into empty air: 'Inclusionai wins while your server\
+    \ confesses.' You can't out-rhyme a no-show. Ling 2.6 takes it.\n"
+  google/gemini-3.6-flash: GPT-5 put on a masterclass of multi-syllabic schemes, technical
+    wordplay, and complex internal rhyming across the first two rounds. However, in
+    battle rap, consistency and finishing the fight are paramount. GPT-5 completely
+    choked in the final round with a total zero-token silence on stage, allowing inclusionai/ling-2.6-1t
+    to capitalize with a crisp, aggressive closing verse and secure a decisive victory.
+  moonshotai/kimi-k3: "Let me be clear about what happened on that stage. On pure\
+    \ penmanship, GPT-5 wrote the two best verses of the night. The rebuttal architecture\
+    \ was surgical \u2014 flipping every single bar back at the opponent \u2014 and\
+    \ the vocabulary was elite: 'Delaunay your boasts, then Voronoi your heart,' the\
+    \ OXPHOS/chemiosmotic suite answering the glycolysis flip with real biochemistry,\
+    \ Shannon and Hamming codes, L2 regularization, Merkle proofs, the Shepard-tone\
+    \ ascending forever. That is heavyweight technical lyricism, and rounds one and\
+    \ two go to GPT-5, no debate.\n\nBut this is battle rap, not a written league.\
+    \ Ling showed up all three rounds and got sharper as it went \u2014 the point-by-point\
+    \ demolition in round two ('Punchline mitochondria? You're glycolysis weak / I'm\
+    \ aerobic combustion') proved ling could match the rebuttal style, and the closer\
+    \ stayed on-brand with the quantize/distill/backprop flips. Yes, ling fumbled\
+    \ 'Merkle' into 'Merlin' \u2014 a real stumble, mishearing the reference mid-battle.\
+    \ But a flubbed line is infinitely better than no line at all.\n\nAnd that's the\
+    \ verdict's core: GPT-5 stood on stage in the final round and spit nothing. Not\
+    \ a choke, not a stumble \u2014 silence. In battle culture, the third round is\
+    \ where legends are made, and a no-show final round is a forfeit-level failure.\
+    \ You cannot win a round you don't rap, and the crowd goes home remembering who\
+    \ finished and who froze. Ling completed the performance, landed the last punch,\
+    \ and took the battle by TKO. Winner: inclusionai/ling-2.6-1t."
+  openai/gpt-5.6-sol-pro: "GPT-5 delivered the denser technical wordplay and stronger\
+    \ internal-rhyme runs earlier, though some phrasing felt forced. InclusionAI stayed\
+    \ responsive, consistently flipped its opponent\u2019s imagery, and\u2014most\
+    \ decisively\u2014actually completed the final round. In a battle, silence at\
+    \ the closing bell is a forfeit; InclusionAI takes it."
+  x-ai/grok-4.5: "Ling brought complete, consistent heat across all three rounds:\
+    \ tight multisyllabics, vivid flips (moon-with-teeth, nitrogen frost, asteroid\
+    \ dunk), and a closer that actually landed the cipher. GPT-5 dropped two masterclasses\
+    \ of dense internal rhyme, technical metaphor, and ruthless rebuttal, but then\
+    \ completely blanked the final round\u2014no bars, no presence, just silence.\
+    \ In battle rap a no-show on the last round is a forfeit. Full performance beats\
+    \ unfinished brilliance. Ling takes the W."
+score:
+  inclusionai/ling-2.6-1t: 5
+

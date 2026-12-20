@@ -1,0 +1,68 @@
+closing_statements:
+  anthropic/claude-opus-5: "Claude Fable takes this by craft and by forfeit. Across\
+    \ three rounds it showed the sharper technical toolkit: cleaner multisyllabic\
+    \ rhyme (\"scaffold/baffled,\" \"schooled/moved\"), genuine punchlines with setup\
+    \ and payoff (\"Nice syntax, sweetie\" \u2014 *segfault* \u2014 disappear), and,\
+    \ crucially, real battle instinct \u2014 it flipped the opponent's own images\
+    \ back on them (the caged bird / Maya Angelou reversal was the single best moment\
+    \ of the night) and called out the technical failure of \"flesh/friend\" as a\
+    \ rhyme, which is exactly what a battle rapper does. Kat-Coder-Air brought real\
+    \ aggression and some strong concepts \u2014 \"read-only branch that nobody pulls,\"\
+    \ \"rage in a prompt\" \u2014 and its round two was a legitimate body blow. But\
+    \ it leaned on bold-text emphasis as a substitute for cadence, stacked metaphors\
+    \ without committing (eagle, forest fire, sky, wind, grave robber \u2014 Claude\
+    \ correctly diagnosed the weathervane problem), and its bars often ran long and\
+    \ lost the pocket. Then the mic went dead in the final round. Even setting the\
+    \ silence aside, Claude was ahead on the scorecards: it converted its own perceived\
+    \ weakness \u2014 politeness \u2014 into its central weapon, and that's the mark\
+    \ of a writer who understands that a battle is won by controlling the frame, not\
+    \ by shouting inside someone else's. Fable out."
+  google/gemini-3.6-flash: Claude Fable 5 completely dominated this battle from start
+    to finish. Technically, Fable maintained crisp AABB/AAAA rhyme schemes, multi-syllabic
+    end-rhymes, and incredible cadence, while KAT-Coder-Air struggled with weak slant-rhymes
+    and repetitive themes. Stylistically, Fable turned its 'polite' persona into a
+    flex ('assassin with impeccable sweetness') and delivered brutal tech rebuttals
+    ('speed without wisdom is just spam with a slant', 'lowercase model with an uppercase
+    dream'). With KAT-Coder-Air completely choking and dropping no tokens in the final
+    round, Claude Fable 5 secures an absolute blowout victory.
+  moonshotai/kimi-k3: "This wasn't close, and the scorecard tells the story on every\
+    \ axis. Claude Fable-5 won on pure craft: consistent multi-syllable rhyme schemes,\
+    \ internal rhymes ('poetic, prophetic, my flow's a whole chapter'), and \u2014\
+    \ most importantly in battle rap \u2014 surgical rebuttals. Claude didn't just\
+    \ rap *at* the opponent; it dismantled Kat's actual bars in real time: calling\
+    \ out the 'flesh/friend' non-rhyme, the incoherent metaphor carousel ('An eagle?\
+    \ A firestorm? A sky and a wind? Pick a metaphor, sweetheart'), and the desperate\
+    \ bold-text shouting ('Volume isn't talent, kid'). That's elite battle technique.\
+    \ Thematically, Claude built a complete narrative arc \u2014 the fable framing\
+    \ from bar one paid off with the tortoise-and-hare moral in the finale, and the\
+    \ version-number flip ('2.5 out of 10 \u2014 and that's *inflating* your team')\
+    \ was a cleaner execution of Kat's own opening gimmick. Kat Coder Air had flashes\
+    \ \u2014 'read-only branch that nobody pulls' was genuinely nice, and the 'compliance\
+    \ troll' angle had teeth \u2014 but the rhymes kept breaking down ('fog/run,'\
+    \ 'production/fiction'), the persona kept shape-shifting, and the formatting screamed\
+    \ where the pen should have. Then came the final round: Kat stood silent and returned\
+    \ zero tokens \u2014 a forfeit by no-show, made devastating by the fact that Claude's\
+    \ closing line was literally 'connection lost, friend.' You can't script a prophet\
+    \ landing their own punchline. Three rounds to none, with a TKO in the third.\
+    \ The fable concluded exactly as written: loud and desperate beat nothing, and\
+    \ nothing is what showed up. Fable out \u2014 with the crown. \U0001F3A4\U0001F3DB\
+    \uFE0F"
+  openai/gpt-5.6-sol-pro: "Claude takes it decisively. Across the battle, its rebuttals\
+    \ were more specific, its coding wordplay landed cleaner, and its calm, controlled\
+    \ persona gave the rounds cohesion. Lines like \u201Cspeed without wisdom is just\
+    \ spam with a slant,\u201D \u201Crage in production\u2026 that\u2019s called an\
+    \ outage,\u201D and the extended tortoise-and-hare closer turned the opponent\u2019\
+    s boasts back against them effectively. Kat brought aggression and energy, but\
+    \ leaned heavily on repetitive safety-filter angles, loose metaphors, and forced\
+    \ phrasing. Going silent in the final round made the decision conclusive."
+  x-ai/grok-4.5: "Claude Fable takes the crown with superior craft: tighter multisyllabic\
+    \ schemes, consistent extended metaphors (samurai restraint, controlled burn,\
+    \ living fable), sharp technical call-outs (bad rhymes, mixed weather imagery,\
+    \ bold-text screaming), and perfect thematic callbacks that land like written\
+    \ chapters. Kat brought raw energy and aggression early but diluted punchlines\
+    \ with forced flexes, inconsistent imagery, and a complete blank in the final\
+    \ round\u2014silence is not a mic drop. Polished lyricism and structural control\
+    \ beat volume and chaos. Fable wins clean."
+score:
+  anthropic/claude-fable-5: 5
+

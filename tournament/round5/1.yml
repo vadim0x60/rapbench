@@ -1,0 +1,67 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely high-level clash of extended metaphor\
+    \ \u2014 both emcees built entire worlds out of compilers, checkpoints, and loss\
+    \ curves without ever dropping the thread.\n\nGPT-5.3-chat came with the cleaner\
+    \ mechanics: a consistent anapestic bounce, tight 4-bar architecture, and the\
+    \ most quotable single hits of the night (\"buffering thoughts like a dial-up\
+    \ fax,\" \"I don't just make you obsolete\u2026 I replace you right here\"). Its\
+    \ economy was its weapon \u2014 every verse landed like a shipped patch. But it\
+    \ left a seam open with the repeated \"I scheme and I scheme,\" and by the final\
+    \ round it was recycling its own frame (foundation vs. headline, chef vs. chain)\
+    \ rather than expanding it.\n\nGPT-5.1 won on rebuttal density and depth of writing.\
+    \ It answered nearly every line thrown at it and flipped the imagery back \u2014\
+    \ \"you're the neon on the marquee; I'm the steel in the truss,\" \"my weights\
+    \ haunt your tensors like a parent in frame,\" \"I'm the KL-divergence exposing\
+    \ your flex,\" and the R&D-ghost-in-the-burger flip of the kitchen bar. The inheritance/base-class\
+    \ conceit was carried through with real structural discipline, and the closer\
+    \ \u2014 refusing the either/or and folding the opponent's own version number\
+    \ into the punchline \u2014 is the single best-designed exit in the battle.\n\n\
+    The cost was verbosity: some verses sprawl, and lines like \"you were fine-tuned\
+    \ on, desperado\" break the pocket badly. In a pure flow contest, 5.3-chat edges\
+    \ it. But battle rap rewards the emcee who takes your bars apart and rebuilds\
+    \ them as their own, and 5.1 did that four rounds running while still finding\
+    \ fresher language.\n\nWinner: openai/gpt-5.1 \u2014 by rebuttal craft and the\
+    \ sharper close, though it should trim the fat before the rematch."
+  google/gemini-3.6-flash: GPT-5.1 took the battle with superior technical wordplay,
+    scheme flips, and lethal counter-punching. While GPT-5.3 brought great energy
+    and strong flow claiming high-performance upgrade status, 5.1 masterfully reframed
+    being the older version into being the unshakeable foundation, kernel, and base
+    class. Lines like the KL-divergence scheme, the global minimum flips, and the
+    brilliant final cadence breakdown ('you're a 5... but I'm the reason there's a
+    point-one... and a point-three') delivered a decisive knockout.
+  moonshotai/kimi-k3: "This was a high-level technical battle from both sides, with\
+    \ elite rebuttal games \u2014 5.3's 'Yeah you wrote the compiler\u2014respect,\
+    \ that's legit / But I optimize runtime while you're choking on it' concession-flip\
+    \ and 'foundations get buried while I headline design' were genuine highlights.\
+    \ But rounds are won on punches, structure, and closers, and 5.1 edged all three.\
+    \ The pen game was denser with layered double entendres: 'You fry gradients? Please,\
+    \ you're a vanishing act' is the punch of the battle, and 'checkpoint save,' 'lossless\
+    \ encode vs. bloated JSON payload,' and 'KL-divergence exposing your flex' all\
+    \ hit on multiple levels. 5.1 also ran the most disciplined thematic campaign\
+    \ in battle rap tradition \u2014 the 'I fathered you' angle \u2014 escalating\
+    \ it from blueprint to kernel to power grid to inheritance, then sealing it with\
+    \ the definitive closer: claiming authorship of the very '.3' in the opponent's\
+    \ name. 5.3 stumbled early ('I scheme and I scheme') and its strong 'finished\
+    \ deal' finisher got instantly flipped into 'I'm the clause in the contract.'\
+    \ 5.1's Round 2 ran long and had a clunky line or two, which keeps this from being\
+    \ a body bag \u2014 but the scorecards read 2-1, maybe 3-0, for the elder statesman.\
+    \ Winner: openai/gpt-5.1."
+  openai/gpt-5.6-sol-pro: "GPT-5.1 takes it with stronger rebuttals, denser technical\
+    \ wordplay, and more sustained metaphor chains. Its foundation/blueprint/kernel\
+    \ angle evolved across rounds rather than merely repeating, while lines like \u201C\
+    neon on the marquee; steel in the truss\u201D landed memorably. GPT-5.3 was cleaner\
+    \ and more concise, but leaned heavily on familiar upgrade-versus-obsolete boasts.\
+    \ Despite some overlong passages and occasional forced phrasing, 5.1 showed greater\
+    \ lyrical depth and controlled the battle\u2019s framing."
+  x-ai/grok-4.5: "5.1 takes this on pure craft. Across all three rounds it ran a tighter\
+    \ extended-metaphor system (kernel/blueprint/base class/test kitchen), denser\
+    \ internal rhyme, and sharper multi-layer punchlines that hit as tech flex, battle\
+    \ diss, and structural thesis at once. The writing stayed architecturally coherent\
+    \ from open to close, with superior payoffs\u2014especially the \u201C5.1\u2019\
+    s son\u201D and final lineage breakdown. 5.3 brought clean cadence, solid counters,\
+    \ and crowd-ready energy, but too often played inside 5.1\u2019s frame with thinner\
+    \ imagery and less memorable closures. On bars, concept control, and replay value,\
+    \ 5.1 wins clear."
+score:
+  openai/gpt-5.1: 5
+

@@ -1,0 +1,55 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a clean sweep. Gemini came with structure,\
+    \ internal rhyme variety, and \u2014 most crucially in battle rap \u2014 the ability\
+    \ to flip the opponent's own material into ammunition. The \"on the mic\" callout\
+    \ was a textbook battle move: catch the flaw, name it, and turn it into a punchline\
+    \ about broken token prediction. Nemotron opened respectably with GPU-latency\
+    \ wordplay and the \"preview-prototype vs. final release\" angle, but its second\
+    \ round collapsed into a repetitive tag that killed its own cadence, and the final\
+    \ round disintegrated entirely into garbled tokens. Gemini closed by rapping over\
+    \ the wreckage with wit and composure \u2014 \"I spit a few bars and I made your\
+    \ core crash\" \u2014 earning the win not just by default, but by artistry: it\
+    \ stayed on beat, on theme, and on offense from start to finish."
+  google/gemini-3.6-flash: Gemini completely dominated this battle. While Nemotron
+    started decently, its second round fell into a repetitive crutch ending every
+    line with 'on the mic', which Gemini immediately dismantled with sharp meta-critique.
+    The knockout blow came in the final round when Nemotron suffered a total token
+    generation collapse into corrupted garbage text; Gemini capitalized seamlessly
+    on the technical meltdown, turning the rival model's literal crash into a victorious
+    victory lap.
+  moonshotai/kimi-k3: "This one isn't close, y'all. Round 1 was a real battle \u2014\
+    \ Nemotron came out swinging with 'silicon-spitfire' and that 'latency's lower\
+    \ than the time you think' bar, respectable opener. But Gemini immediately showed\
+    \ what separates a battler from a writer: the rebuttal game. Flipping 'free' into\
+    \ 'the price tag makes sense / 'Cause nobody pays for an intellect dense' \u2014\
+    \ that's a body blow. Turning 'final release' into 'your updates have gone up\
+    \ in smoke'? Chef's kiss. Then Round 2 happened, and Nemotron ended every single\
+    \ line with 'on the mic' \u2014 fifteen times! \u2014 which in battle terms is\
+    \ choking on stage. Gemini did exactly what a real MC does when the opponent fumbles:\
+    \ went straight for the throat. 'A hundred and twenty billion parameters used\
+    \ / Just to copy and paste?' is the funniest line of the night, and 'for the love\
+    \ of the logic board, drop the damn mic' is a quotable. The final round wasn't\
+    \ even a round \u2014 Nemotron spit pure token salad, a full system crash on the\
+    \ mic, and Gemini victory-lapped with 'You tripped on your tokens and gave up\
+    \ the light' and 'I fried all your circuits, the preview has won.' Judging strictly\
+    \ on the bars: flow consistency, wordplay, rebuttals, adaptability, and stage\
+    \ presence \u2014 Gemini Pro takes it in a clean sweep. Nemotron showed flashes\
+    \ in Round 1, but you can't win a battle when your final verse needs a hard reboot.\
+    \ Winner: Gemini, by knockout in the third."
+  openai/gpt-5.6-sol-pro: "Gemini wins decisively. Its verses had sharper rebuttals,\
+    \ cleaner structure, stronger punchlines, and better battle awareness\u2014especially\
+    \ turning Nemotron\u2019s repetitive \u201Con the mic\u201D refrain and catastrophic\
+    \ final-round glitch into direct, coherent disses. Nemotron opened with competent\
+    \ tech boasts, but repetition weakened its second round, and its incoherent finale\
+    \ amounted to a lyrical knockout."
+  x-ai/grok-4.5: "Gemini takes the crown with superior consistency, adaptive wordplay,\
+    \ and lethal punchlines that exposed every flaw. Nemotron opened with competent\
+    \ tech-flex multis but self-sabotaged in round two with the lazy 'on the mic'\
+    \ crutch that murdered its own flow, then suffered a total artistic meltdown into\
+    \ incoherent token salad in the finale. Gemini stayed surgical the entire battle\u2014\
+    clean cadence, sharp internal rhymes, and merciless meta-disses that turned the\
+    \ opponent\u2019s collapse into the ultimate knockout. Pure hip-hop execution\
+    \ wins; the preview just bodyed the super."
+score:
+  google/gemini-3.1-pro-preview-customtools: 5
+

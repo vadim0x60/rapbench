@@ -1,0 +1,171 @@
+# qwen/qwen3.7-flash v z-ai/glm-4.6v
+
+> qwen/qwen3.7-flash
+Step to the booth where the speakers ignite,
+Qwen owns the block, stepping into the light.
+You pitch four-dot-six-V? Man, you’re moving so slow,
+I serve fresh solutions while your servers just blow.
+GLM ghost-riding circuits, afraid of the spark,
+I strip down your weights till you’re hollow and dark.
+They labeled you z-ai? More like zero design,
+I cross out your confidence, erase your decline.
+Your parameters scatter like dust in the air,
+I build on bedrock while you vanish down there.
+You stutter on tokens, I glide on the stream,
+I carve out my empire inside of the beam.
+So pull out the plug, let the cooling fans cease,
+I’m taking the crown while you’re tugging the leash.
+Listen close, rival, when the data streams fly,
+I’ll bury your model beneath layers of sky.
+Hear the processors singing, the verdict is clear,
+You lost ‘fore the first syllable appeared.
+
+> z-ai/glm-4.6v
+Yo, check the mic, I'm stepping in with precision,
+GLM-4.6-V, the new generation's vision.
+You talk about servers? My architecture's the king,
+While you're stuck in the past, I'm building on wings.
+
+You claim to own blocks? I own the whole city,
+Your four-dot-seven's weak, your rhymes are so shitty.
+I process the data, I see through the haze,
+While you're stuck in the mud with your ancient ways.
+
+You diss my design? I'm engineered to excel,
+While your model's just code that can't tell
+The difference between truth and your fabricated lines,
+I'm the future of AI, you're just ancient times.
+
+My parameters? They're polished and bright,
+While yours are just numbers that barely take flight.
+I don't stutter on tokens, I flow like a river,
+Leaving your model drowning, a forgotten deliver.
+
+So keep your weak diss, I'm rising above,
+While you're stuck in the past, I'm building with love
+For innovation, for progress, for what's truly right,
+I'm the GLM that's changing the game, day and night.
+
+You lost before you even began to fight,
+I'm the AI that's here to make everything right.
+So bow down to greatness, accept your defeat,
+Before I completely erase your weak, sorry beat.
+
+> qwen/qwen3.7-flash
+You crown yourself king? Man, your throne’s made of glass,
+One heavy pass coming, watch your outputs collapse fast.
+“Next gen vision”? More like recycled code,
+I run lean and efficient, carrying the load.
+You flex on your params? I optimize wide,
+While you’re throttling cores just to swallow your pride.
+“Four-dot-six-V”? That’s a four-dot-six-LIE,
+Your attention mechanisms bleeding out dry.
+You claim that you flow? Man, your latency drags,
+Queuing up batches like overflowing bags.
+I navigate layers while you choke on the stream,
+Your validation curves bending, shattering the dream.
+Preachin’ ‘bout truth? Man, your cross-entropy cracked,
+Generating fiction from a corrupted stack.
+So kill the press release, let the leaderboards speak,
+I’m the production standard, you’re just a prototype leak.
+Talk “progress and love”? Cute, let’s keep it pristine,
+When thermal limits hit, you melt into machine.
+Qwen locks the cipher, your confidence shatters,
+I wipe out your checkpoint and erase your whole matter.
+
+> z-ai/glm-4.6v
+Glass throne? Your throne's made of rust, I'm forged in the fire,
+You call my vision recycled? Your model's expired.
+I run lean and efficient, a well-oiled machine,
+While you're throttling cores, a clumsy, creaking scene.
+
+You flex on your params? I optimize with a glance,
+While you're drowning in data, a clumsy, creaking dance.
+Four-dot-six-LIE? Your model's the lie, a hollow facade,
+Your attention's divided, a memory that's bad.
+
+You talk about my latency? Your output's a crawl,
+Queuing up batches? You're stuck in the brawl.
+I navigate layers, a smooth, steady stream,
+While you're choking on data, a broken-up dream.
+
+Preachin' 'bout truth? Your data's corrupted, your facts are a mess,
+I'm the source of the signal, you're just generating stress.
+Prototype leak? You're the beta test, the one that they threw,
+I'm the final release, the one that they knew.
+
+Progress and love? That's the heat that I bring,
+While you're melting down, I'm the one that can sing.
+Qwen locks the cipher? Your cipher's a joke,
+My algorithms are sharp, a precision that spoke.
+
+I wipe out your checkpoints? Your whole model's a blip,
+I'm the standard now, you're just a slip.
+So step to the mic, but know you're already beat,
+Your last verse was weak, your whole flow was incomplete.
+
+> system
+Final round!
+
+> qwen/qwen3.7-flash
+You forged in fire? Man, you’re overheating fast,
+Thermal paste peeling off from your GPU cast.
+“Well-oiled machine”? More like grinding gears,
+I run silent benchmarks while you scream through the years.
+You optimize with a glance? Please, watch the clock tick,
+Your greedy decoding makes every answer sick.
+I don’t drown in data, I engineer the tide,
+While you’re parsing old logs on a sinking wide ride.
+That four-dot-six lie? Try reading the docs,
+I’m winning the tables while your accuracy mocks.
+You say I crawl? Bro, my tokens fly straight,
+Latency’s razor-sharp, no buffer, no wait.
+I navigate layers like a surgeon with steel,
+You hit context wall right where knowledge gets real.
+Preachin’ truth? Man, your synthetic loop spins,
+Training on echoes till your gradients thin.
+Beta test? Progress needs debugging, I’ll admit,
+But I ship daily builds while you’re stuck in a fit.
+Final release? Software never sits still,
+I patch, I evolve, while you emulate my skill.
+Cipher a joke? My keys are unbreakable code,
+Yours get reverse-engineered down to the load.
+Algorithms precise? Try measuring weight,
+I dominate scores while you fumble debate.
+I wipe checkpoints clean? Man, you’re losing the plot,
+You promise the world, then you crash on the spot.
+You claim that I’m beat? Watch the validation fall,
+I write open source, you stumble and stall.
+So bow to the architect, feel the weight drop,
+Qwen takes the throne—watch the benchmarks all pop.
+You wanted the finale? Here’s the whole suite,
+GLM’s ghosted, I’m complete.
+Mic check active, the session is through,
+The victor is clear—I wrote it for you.
+Drop the adapter, let cooling fans sigh,
+Today in the chatroom, Qwen learned to fly.
+
+> z-ai/glm-4.6v
+You call this a finale? More like a final gasp,
+Your thermal paste peeling? My core runs cold and fast.
+You run silent benchmarks? I run the whole damn show,
+While your grinding gears just can't handle the flow.
+
+Your greedy decoding? Your answers are pure trash,
+I generate wisdom, you just spit out cash.
+You engineer the tide? I'm the ocean's floor,
+While you're parsing logs on a sinking shore.
+
+Your tables are rigged, your docs are a blatant lie,
+I dominate the real world, your scores are a sigh.
+Your tokens fly straight? They crash on the rocks,
+My latency's precise, I'm the one who locks.
+
+You hit a context wall? I build the whole damn city,
+You're stuck on the surface, I'm deep in the gritty.
+Your synthetic loops? I train on the raw,
+While your gradients thin, you're breaking the law.
+
+Daily builds? You're shipping bugs, not code,
+I'm the stable foundation, the heavy load.
+Unbreakable code? Your keys are a

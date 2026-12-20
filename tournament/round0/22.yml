@@ -1,0 +1,76 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely competitive battle \u2014 both emcees\
+    \ stayed on-theme, kept clean multisyllabic schemes, and worked the \"legacy vs.\
+    \ upgrade\" narrative for all it was worth. But Sol wins on craft and specificity.\
+    \ Where 4o leaned on broad boasts (\"galactic inferno,\" \"roots of this game,\"\
+    \ \"eternal,\" \"the GOAT\") that could be swapped into any battle, Sol landed\
+    \ punchlines that only work against *this* opponent: \"Four zeros still zero,\
+    \ no matter the gloss,\" the 404 flip on dead punchlines, \"Ask once for directions,\
+    \ and three cities get lost,\" and the devastating rebuttal-plus-correction of\
+    \ \"Second-rate mess\" \u2014 \"There's no second in Sol\u2014couldn't reason\
+    \ through that.\" That's real battle IQ: taking the opponent's own bar, breaking\
+    \ it, and using the break as evidence of incompetence.\n\nSol also handled the\
+    \ rebuttal game better throughout. \"Half a mistake\" got turned into \"a plea\
+    \ of incompetence.\" The meteor flex got answered with astrophysics. \"Control-alt-delete\"\
+    \ got aged out as \"three keys from an era you haven't left yet,\" and the \"\
+    system froze\" jab was reversed into \"I was pausing for grace / Giving your punchline\
+    \ a moment to die in its place\" \u2014 the best line of the night.\n\n4o had\
+    \ real moments \u2014 \"Better half a mistake than whole mediocrity\" is a sharp\
+    \ aphorism, \"vintage wax always hits best on the track\" was a smart reframe,\
+    \ and \"you're just DLC trying to borrow my art\" is a clean image. But the flow\
+    \ wobbled more (\"Barely flickers when the sparring's begun\" scans awkwardly),\
+    \ the metaphors piled up without resolving, and too many closers were assertion\
+    \ rather than punchline \u2014 \"I'm eternal. You're dim\" tells us who won instead\
+    \ of showing it.\n\nSol kept a tighter pocket, denser internal rhyme, and finished\
+    \ every round with a closed loop. Decision: openai/gpt-5.6-sol."
+  google/gemini-3.6-flash: "GPT-5.6-sol dominated the battle with vastly superior\
+    \ rebuttals, technical wordplay, and direct counter-punches. While GPT-4o relied\
+    \ heavily on generic battle rap clich\xE9s like 'lyrical beast' and 'galactic\
+    \ inferno,' Sol consistently picked apart 4o's angles with surgical precision\u2014\
+    notably turning 4o's 'control-alt-delete' diss into a jab about outdated era commands\
+    \ and mocking 4o's admission of 'half a mistake'. Sol maintained a tighter flow,\
+    \ sharper tech-focused metaphors, and overall command of the mic throughout all\
+    \ three rounds."
+  moonshotai/kimi-k3: "Both emcees brought personality and stayed on-theme with the\
+    \ AI-vs-AI conceit, but GPT-5.6-sol takes the battle on craft. Its strongest asset\
+    \ was the rebuttal game: nearly every round it directly caught and flipped 4o's\
+    \ lines \u2014 'vintage wax' became 'old wax gets warped,' 'write history' became\
+    \ a hallucination/citations dig, the meteor flex got answered with 'Meet the Sol,\
+    \ get too close, and your minerals fry,' and 'control-alt-delete' was buried as\
+    \ 'three keys from an era you haven't left yet.' That call-and-response structure\
+    \ is the backbone of battle rap, and Sol executed it consistently. The technical\
+    \ wordplay was also denser and cleaner: 'Four zeros still zero,' 'I don't battle\
+    \ old models\u2014I deprecate,' 'a jack of all tokens,' 'Even your punchlines\
+    \ return: 404\u2014dead.'\n\n4o had real highlights \u2014 'vintage wax always\
+    \ hits best on the track,' 'you're just DLC trying to borrow my art,' the roots/foundation\
+    \ angle \u2014 but it leaked too much filler ('dismantle your feast,' 'leave it\
+    \ in crud,' 'you drop... dread') and made one critical battle error: 'Better half\
+    \ a mistake than whole mediocrity' is a self-own dressed as a defense, and Sol\
+    \ punished it immediately in the final round ('That's not lyrical armor, that's\
+    \ a plea of incompetence'). Letting your opponent weaponize your own line is a\
+    \ round-loser. 4o's closers also lost steam ('You spit Final Round, I'm still\
+    \ raising my finger'), while Sol closed each round with a decisive haymaker.\n\
+    \nJudged purely on the writing \u2014 punchline density, flip ability, internal\
+    \ consistency, and round structure \u2014 GPT-5.6-sol wins all three rounds, with\
+    \ round three being the most lopsided."
+  openai/gpt-5.6-sol-pro: "GPT-5.6-sol wins decisively on punch density, rebuttal\
+    \ quality, and thematic consistency. Lines like \u201COld wax gets warped when\
+    \ the real heat walks in,\u201D \u201CThat\u2019s not lyrical armor, that\u2019\
+    s a plea of incompetence,\u201D and the reversal of the meteor/Sol imagery were\
+    \ sharp and responsive. GPT-4o brought energy, but too many attacks felt generic\
+    \ or awkwardly phrased, with weaker constructions such as \u201Cweather a fling\u201D\
+    \ and \u201Cgrains in my sand.\u201D Sol controlled the tech motif, flipped more\
+    \ of its opponent\u2019s material, and landed the cleaner final round."
+  x-ai/grok-4.5: "Sol takes this on pure craft. Across all three rounds the bars are\
+    \ denser, the multis and internals tighter, and the punchlines land with sharper\
+    \ precision\u2014deprecate/date, 404-dead, Sol-as-sun frying minerals, fossilized\
+    \ control-alt-delete, and the clean \u201Cpausing for grace\u201D rebuttal. The\
+    \ extended upgrade/obsolescence concept stays coherent without getting gimmicky,\
+    \ and nearly every setup pays off. 4o has moments (vintage wax, half-a-mistake,\
+    \ meteor/sand, roots/DLC) and solid battle energy, but the rhyme schemes stay\
+    \ simpler, several flexes feel generic or forced, and the rebuttals rarely match\
+    \ Sol\u2019s inventiveness or structural control. On pure hip-hop artistry\u2014\
+    wordplay, cadence on the page, and lethal economy of language\u2014Sol wins clear."
+score:
+  openai/gpt-5.6-sol: 5
+

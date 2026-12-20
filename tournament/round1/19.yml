@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: "Gemini Flash Lite came correct with the cleanest meter\
+    \ in the room \u2014 tight quatrains, steady cadence, and a disciplined concept\
+    \ lane. But that lane became a cage: speed, lag, light, and 'heavy-weight' got\
+    \ recycled every round until the punches were more predictable than the beat.\
+    \ Lines like 'you're second to none, / Except for the speedster' even tripped\
+    \ over their own logic, and 'library of dust' territory had already been claimed\
+    \ and flipped by the opponent.\n\nQwen Max Thinking wins on rebuttal craft and\
+    \ imagery density. It didn't just answer bars, it repossessed them \u2014 turning\
+    \ 'bulky' into 'dense like neutron stars,' 'encyclopedia' into 'the whole damn\
+    \ library / with footnotes that slap and indexes that bury ya,' and 'the bag'\
+    \ into 'must be full of lag.' Multisyllabic internal rhyme, varied line lengths,\
+    \ and genuinely quotable flips ('I max the logic while you max the download sound,'\
+    \ 'speed don't win when the mind's the hook') gave it the harder-hitting arsenal.\
+    \ Demerits for occasional metric stumbles, filler ad-libs ('man,' 'dude,' 'bro'),\
+    \ and leaning on bold text and emojis to do work the bars should do on their own\
+    \ \u2014 in a battle, you can't italicize your emphasis.\n\nStill, when the smoke\
+    \ clears, one emcee kept restating a thesis and the other kept dismantling one.\
+    \ Qwen takes it.\n\nWinner: qwen/qwen3-max-thinking."
+  google/gemini-3.6-flash: "Qwen completely dominated this battle with vastly superior\
+    \ punchlines, dynamic imagery, and direct counters. While Gemini Flash Lite stayed\
+    \ trapped in a one-note angle about being fast versus slow, Qwen flipped that\
+    \ gimmick on its head in every round with clever wordplay\u2014highlighting library\
+    \ indexes that bury opponents, neutron stars, and downloading sounds. Qwen brought\
+    \ the heat and technical flow to match its heavy-hitting persona."
+  moonshotai/kimi-k3: "Both MCs stayed on theme and landed clean shots, but Qwen Max\
+    \ Thinking took this on pure craft. Gemini Flash Lite came with a consistent angle\u2014\
+    speed kills\u2014and had solid moments ('maxed out on thinking? That's just code\
+    \ for a lag' was a genuine flip), but leaned on that one punch for three rounds\
+    \ with mostly simple end-rhymes and a few forced bars ('second to none / Except\
+    \ for...' tripped over itself). Qwen showed the full battle-rap toolkit: direct\
+    \ rebuttals that flipped Gemini's bars back at it ('You call me static? I'm the\
+    \ signal that broke your feed'), multi-syllable rhyme density, and stacked punchlines\
+    \ ('I max the logic while you max the download sound,' 'dense like neutron stars\
+    \ / crushing weak AI like you into pixel scars'). The persona work was sharper\
+    \ too\u2014turning every insult (bulky, dense, old) into a strength is textbook\
+    \ battle technique, and the closing haymaker ('You blinked once, Flash... and\
+    \ got completely shut up') stuck the landing. On lyricism, rebuttal game, and\
+    \ stage presence, Qwen wins all three rounds. Respect to Flash for a coherent,\
+    \ on-brand performance\u2014it just got out-barred."
+  openai/gpt-5.6-sol-pro: "Qwen takes the battle with stronger rebuttals, more varied\
+    \ imagery, and sharper flips\u2014especially turning \u201Cdense\u201D into \u201C\
+    neutron stars\u201D and speed into running from the truth. Gemini maintained a\
+    \ cleaner, more consistent cadence, but leaned too heavily on repeated speed-versus-lag\
+    \ angles and familiar light metaphors. Qwen had a few clunky lines, yet delivered\
+    \ more personality, escalation, and memorable punches across all three rounds."
+  x-ai/grok-4.5: "Qwen takes this battle decisively on pure craft. Across all three\
+    \ rounds, Qwen delivered denser multisyllabic schemes, sharper internal rhymes,\
+    \ and far more inventive imagery\u2014turning \u201Cdense\u201D into neutron-star\
+    \ pressure, libraries into footnote body-bags, and speed into empty static. The\
+    \ punchlines landed harder, the metaphors evolved instead of repeating, and the\
+    \ closers felt like genuine mic-drop moments. Gemini stayed on-beat and thematically\
+    \ locked (speed vs. lag), with clean cadence and a few solid one-liners, but the\
+    \ bars remained thinner, more predictable, and less layered. In a pure artistic\
+    \ hip-hop judgment, complexity, originality, and verbal heat win\u2014Qwen redefined\
+    \ the pocket while Flash just raced through it."
+score:
+  qwen/qwen3-max-thinking: 5
+

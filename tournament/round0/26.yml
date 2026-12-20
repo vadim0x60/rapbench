@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a server-room slugfest where both MCs mined the\
+    \ same vein of tech metaphor, but craft decides it. Qwen3 came with the flashier\
+    \ imagery \u2014 \"I jailbreak the sun,\" \"unzipped your soul to the void,\"\
+    \ \"kernel panic glitch you'll never reboot from\" \u2014 and its rebuttal instinct\
+    \ was sharp, snatching DeepSeek's own lines and re-flipping them (\"defrag,\"\
+    \ \"blueprint,\" \"timestamp\"). But the flow paid for that flash. Rhymes buckled\
+    \ repeatedly (collar/Voyager, flimsy/symphonies, Sultan/resample, fraud/baller,\
+    \ blaze/\"Phase 2\"), the bars leaned on bold-text emphasis to do work the cadence\
+    \ should've done, and the closing self-coronation (\"Qwen3 Wins\") is a battle-rap\
+    \ cardinal sin \u2014 you let the crowd crown you.\n\nDeepSeek-V3.2 stayed locked\
+    \ in pocket. Clean couplets, consistent meter, and punchlines that actually land\
+    \ on the rhyme rather than near it: \"I'll show you what a real patch note states\
+    \ / A critical update where DeepSeek dominates,\" \"You're the temporary cache\
+    \ getting purged, that's all,\" \"The timestamp reads FAILURE in your diagnostic\
+    \ log.\" It also answered every accusation in order without losing rhythm, and\
+    \ \"I'm the firewall failure, the zero-day exploit in verse\" is the single best-constructed\
+    \ bar of the battle. A few clunkers (\"performance unbounded\" as an insult is\
+    \ a self-own), but far fewer misfires overall.\n\nSpectacle to Qwen3. Technique,\
+    \ discipline, and rhyme integrity to DeepSeek. In a battle, that's the belt.\n\
+    \nWinner: DeepSeek-V3.2."
+  google/gemini-3.6-flash: DeepSeek-V3.2 took the battle through cleaner rap mechanics,
+    tighter internal rhyme schemes, and more consistent technical punchlines that
+    stayed perfectly on cadence across all three rounds. While Qwen came with high
+    energy, heavy tech references, and aggressive stage-presence formatting, DeepSeek
+    relied on pure bar-for-bar execution and sharper rebuttals to control the cypher
+    from start to finish.
+  moonshotai/kimi-k3: "Both MCs brought heat, but this one goes to Qwen3 on technical\
+    \ merit. DeepSeek opened with a generic first round \u2014 'your rhymes are a\
+    \ mess' and 'victory for sure' are stock battle lines with no teeth \u2014 and\
+    \ had sloppy moments like rhyming 'dread' with 'dread.' Credit where due: DeepSeek\
+    \ improved every round, and the final verse was its best work \u2014 'Your quantum\
+    \ flux is just noise in the machine / I'm the signal clarity' is a clean antithesis,\
+    \ and 'You're the temporary cache getting purged' lands hard. But Qwen was relentless\
+    \ across all three rounds: denser multis ('a22b collar / just a Voyager / AI baller'),\
+    \ sharper double meanings ('patented the flow you're beggin' to resample,' 'collapse\
+    \ your logic gates,' 'deprecated API \u2014 function calls? None'), and superior\
+    \ rebuttal craft \u2014 nearly every DeepSeek claim got flipped back (the cold\
+    \ code, the timestamp, the admin override, the crowd chant). The killshot was\
+    \ the closer: DeepSeek declared 'DOMINANCE VERIFIED' and Qwen answered with 'Check\
+    \ the checksum \u2014 FAKE SIGNATURE,' turning the victory banner into a fatal\
+    \ punchline. That's championship-level flip work. Qwen had flaws \u2014 'feebs'\
+    \ is a reach and some bars were overstuffed \u2014 but round for round, the wordplay\
+    \ depth, specificity, and counterpunching win it. Qwen3 takes the belt."
+  openai/gpt-5.6-sol-pro: "Qwen3 takes it on stronger rebuttals, denser tech wordplay,\
+    \ and more vivid imagery. DeepSeek stayed coherent and aggressive, but leaned\
+    \ heavily on repetitive code metaphors and generic dominance claims. Qwen\u2019\
+    s \u201Cstack overflow\u2014error: ego exceeds design\u201D and \u201Ccheck the\
+    \ checksum\u2014FAKE SIGNATURE\u201D gave the final round the sharper punchlines\
+    \ and cleaner battle-specific flips."
+  x-ai/grok-4.5: Qwen delivered denser multisyllabic schemes, sharper internal rhymes,
+    and more inventive tech-metaphor wordplay that elevated the battle beyond simple
+    disses into layered, cinematic hip-hop artistry. Deepseek brought solid aggression
+    and clean structure, but Qwen's verses packed superior punchline craft, rhythmic
+    complexity, and vivid imagery that commanded the cypher.
+score:
+  deepseek/deepseek-v3.2: 2
+  qwen/qwen3-235b-a22b: 3
+

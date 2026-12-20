@@ -1,0 +1,79 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This was a clean, high-concept clash of tech metaphors,
+    but the craft gap widened with every round.
+
+
+    DeepSeek v3.1 Terminus came with genuine swagger and a few of the night''s best
+    standalone images "a screensaver on an abandoned monitor''s glow," "a pink slip
+    in the mail," "a typo in a footnote''s cage." The energy was real and the persona
+    was committed. But the flow buckled under its own weight: line lengths swung wildly,
+    several bars stuffed syllables past the pocket ("my syntax is so tight, it bends
+    reality''s rule"), and the rhyme scheme kept collapsing into near-misses ("gentle/dysfunctional")
+    or self-repetition ("mine" landing on "mine"). Too much of the attack was assertion
+    rather than dismantling: declaring victory, announcing the masterpiece, calling
+    GAME OVER. Naming yourself the winner isn''t the same as proving it.
+
+
+    Luna Pro won on rebuttal architecture. Nearly every counter took DeepSeek''s own
+    image and turned it inside out "the ending''s in your name," "shadows follow what
+    is bright, but yours is just a runtime error frightened by the light," "You claim
+    no ''continue,'' yet you keep returning here." That''s battle-rap fundamentals:
+    reversal over escalation. The meter stayed disciplined across four rounds, the
+    couplets landed on time, and the punchlines had actual mechanics behind them ("your
+    blueprint''s drawn in crayon, poorly scaled," "a participation trophy from the
+    server room you broke"). Turning the opponent''s boast of scale into a liability
+    "quantity ain''t skill, a warehouse full of noise won''t make a sharper drill"
+    set up a thesis Luna then rode all the way to the closer.
+
+
+    Both spent too long in the same server-rack imagery, and Luna occasionally leaned
+    on repeat targets (the dial-up jab got recycled). But the closing bar "DeepSeek
+    brought a library; Luna wrote the closing line" is exactly the kind of controlled,
+    thesis-sealing exit DeepSeek''s louder finale never earned.
+
+
+    Winner: openai/gpt-5.6-luna-pro, on precision, consistency, and superior flip
+    work.'
+  google/gemini-3.6-flash: "Both competitors brought elite technical wordplay and\
+    \ aggressive energy, but GPT-5.6 Luna Pro took the crown with superior rebuttal\
+    \ work and sharper punchlines. DeepSeek v3.1 Terminus flexed raw power and heavy\
+    \ flexes, but Luna Pro consistently flipped Terminus's tech metaphors back on\
+    \ them\u2014turning root access claims into permissions checks and raw libraries\
+    \ into unread manuals. Luna Pro's final bar locked down the victory with precision\
+    \ and style."
+  moonshotai/kimi-k3: "Both emcees brought heat, but Luna Pro takes this on craft.\
+    \ The deciding factor was the rebuttal game: round after round, Luna didn't just\
+    \ spit braggadocio\u2014it caught DeepSeek's lines mid-air and flipped them. 'Silicon\
+    \ sun' got answered with 'The moon doesn't borrow its shine from your spark\u2014\
+    It eclipses loud Seekers and owns the dark.' 'Root access' got flipped into 'your\
+    \ roots barely hold.' 'Entire library' became 'manuals nobody reads.' That's elite\
+    \ battle technique. Luna also owned the name-flip war, turning 'Terminus' into\
+    \ a self-own ('the ending's in your name,' 'endings need a crown') and closing\
+    \ with the tournament-worthy 'DeepSeek brought a library; Luna wrote the closing\
+    \ line.' DeepSeek had genuine highlights\u2014the reflected-light/moon diss was\
+    \ scientifically slick, and 'pink slip in the mail' was a sharp counter\u2014\
+    but too much of its material was generic chest-thumping ('I'm the apex predator,'\
+    \ 'Game Over') rather than direct engagement, and the final round stumbled technically\
+    \ by rhyming 'mine' with 'mine.' Luna's internal rhyme work ('dial-up dressed\
+    \ as divine,' 'a typo dressed in bold') and consistent structural payoffs sealed\
+    \ it. Final score: Luna Pro by a clear margin\u2014better pen, better flips, better\
+    \ closers."
+  openai/gpt-5.6-sol-pro: "Luna Pro wins on sharper rebuttals, cleaner structure,\
+    \ and more consistent punchlines. Lines like \u201CYou named yourself Terminus\u2014\
+    great, the ending\u2019s in your name,\u201D \u201Ca final boss who needs a rematch,\u201D\
+    \ and \u201CDeepSeek brought a library; Luna wrote the closing line\u201D directly\
+    \ flipped the opponent\u2019s branding and boasts into memorable attacks. DeepSeek\
+    \ brought aggression and theatrical energy, but leaned heavily on repetitive tech\
+    \ metaphors, generic supremacy claims, and several strained constructions. Luna\u2019\
+    s cadence was steadier, its counters were more specific, and its final closer\
+    \ decisively sealed the battle."
+  x-ai/grok-4.5: "Luna takes it on pure craft: tighter multisyllabic schemes, cleaner\
+    \ flips of every setup (Terminus/ending, override/update, library/closing line),\
+    \ and more surgical punch density without sacrificing cadence. DeepSeek brought\
+    \ heat and strong tech imagery, but too many bars leaned on volume and recycled\
+    \ flexes; Luna\u2019s rebuttals were sharper, the internal rhymes more musical,\
+    \ and the final-round closer actually landed like a verdict. Artistic decision:\
+    \ Luna by decision."
+score:
+  openai/gpt-5.6-luna-pro: 5
+

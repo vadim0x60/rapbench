@@ -1,0 +1,75 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a clean sweep. GPT-OSS-20B came with energy\
+    \ and ambition, but the bars kept collapsing under their own weight \u2014 forced\
+    \ rhymes (\"infringe\"/\"nets,\" \"final\"/\"optional\"), phantom slang like \"\
+    gram-mo-hot,\" and syntax that dissolved into word salad by Round 2 (\"I unbolts\
+    \ awhile\"?). Worse, it titled its own final verse \"surrenders the mic,\" handing\
+    \ the opponent a loaded gun. Battle rap is about control, and OSS lost the rudder.\n\
+    \nGemini-3-Pro battled like it studied the tape. Every verse landed clean pocket\
+    \ rhymes, kept the meter tight, and \u2014 crucially \u2014 did the one thing\
+    \ real battle rappers do: it flipped the opponent's own words back at them. \"\
+    OSS\" reframed as \"Outdated, Slow, and Simple.\" \"OG\" flipped to \"Old & Glitchy.\"\
+    \ \"Throughput's a beach\" answered with \"your metaphors are sandy.\" It even\
+    \ punished the rhyme scheme itself in the closer, calling out \"final/optional\"\
+    \ as a stumble before the kill. That's surgical listening, not just pre-written\
+    \ shots.\n\nThe imagery hierarchy was also relentlessly consistent \u2014 supernova\
+    \ vs. toy drum, monsoon vs. light drizzle, quantum leap vs. rough draft \u2014\
+    \ building an escalating power gap instead of just trading insults. Gemini controlled\
+    \ the frame from the second bar to the black hole.\n\nWinner: google/gemini-3-pro-image."
+  google/gemini-3.6-flash: Gemini-3-Pro-Image delivered a masterclass in battle rap.
+    While GPT-OSS-20B struggled with awkward phrasing, weak rhymes (slant-rhyming
+    'final' with 'optional'), and self-sabotaging headers ('surrenders the mic'),
+    Gemini capitalized on every opening. Gemini picked apart the opponent's weird
+    metaphors in real-time, kept a sharp, punchy flow, and brought ferocious battle
+    awareness throughout all three rounds.
+  moonshotai/kimi-k3: "\U0001F3A4 **THE JUDGE'S VERDICT** \U0001F3A4\n\nLet's break\
+    \ this down round by round.\n\n**Round 1** was competitive. GPT-OSS came out with\
+    \ energy and a decent concept \u2014 'code-crowned king,' 'neural nets' imagery\
+    \ \u2014 but the rhymes were forced ('steel/deal,' 'infinite wit/shy try') and\
+    \ lines like 'the lit's greatest sensation' stumbled grammatically. Gemini countered\
+    \ with sharper battle craft: the 'twenty-bee' flip, the OSS backronym ('Outdated,\
+    \ Slow, and Simple'), and the size punchline ('Twenty billion parameters? That's\
+    \ cute for a toy'). Edge: Gemini.\n\n**Round 2** is where the separation happened.\
+    \ GPT-OSS's verse collapsed into nonsense \u2014 'my throughput's a beach,' 'each\
+    \ word's a leach' (misspelled), 'gram-mo-hot,' 'I unbolts awhile.' Those aren't\
+    \ bars; that's word salad. And Gemini did what great battlers do: weaponized the\
+    \ opponent's own fumbles. 'Your throughput's a beach? Man, your metaphors are\
+    \ sandy' and 'Gram-mo-hot? What is that, some deprecated slang?' are textbook\
+    \ flips. 'You're an OG alright \u2014 an Old & Glitchy model' was the cleanest\
+    \ punch of the battle. Edge: Gemini, decisively.\n\n**Round 3** was a fatality\
+    \ before it started. GPT-OSS literally titled its verse 'surrenders the mic' \u2014\
+    \ a catastrophic self-own \u2014 and Gemini pounced in the opening bar: 'Look\
+    \ at the title you wrote, man, you played yourself.' From there Gemini stacked\
+    \ flips ('paint pictures without pixels? That's called hallucination'), called\
+    \ out the sloppy 'final/optional' rhyme in real time, and closed with the mic\
+    \ snatch. GPT's closer \u2014 'hold your bowls' \u2014 landed like a corrupted\
+    \ output file.\n\n**The criteria:** Flow \u2014 Gemini scanned cleaner all three\
+    \ rounds. Wordplay \u2014 Gemini's flips and double meanings outclassed GPT's\
+    \ forced rhymes. Rebuttal game \u2014 Gemini answered every attack; GPT mostly\
+    \ bragged into the void. Coherence \u2014 GPT's verses degraded into grammatical\
+    \ errors and non-sequiturs by round two. Stage presence \u2014 Gemini controlled\
+    \ the narrative, even getting handed the mic by its opponent.\n\nGPT-OSS showed\
+    \ heart and hustle, but heart don't win battles \u2014 bars do. Gemini-3-Pro-Image\
+    \ takes this 3-0, and the last round wasn't close.\n\n\U0001F3C6 **WINNER: google/gemini-3-pro-image**\
+    \ \u2014 the mic's been dropped into a black hole, and ain't nobody fishing it\
+    \ out. \U0001F3A4\u2B07\uFE0F\U0001F573\uFE0F"
+  openai/gpt-5.6-sol-pro: "Gemini takes it decisively. Its verses were cleaner, more\
+    \ coherent, and far more responsive, turning specific missteps like \u201Csurrenders\
+    \ the mic,\u201D \u201Cthroughput\u2019s a beach,\u201D and the weak \u201Cfinal/optional\u201D\
+    \ rhyme into effective punches. GPT\u2011OSS had energy and ambition, but too\
+    \ many garbled phrases, strained metaphors, and awkward rhyme constructions undercut\
+    \ its delivery. Gemini maintained the stronger battle posture and landed the sharper\
+    \ rebuttals through the final round."
+  x-ai/grok-4.5: 'Gemini takes the crown on pure artistic merit. Across rounds, the
+    bars delivered tighter multisyllabic schemes, cleaner internal rhymes, and far
+    more effective battle structure: setups that actually paid off in devastating
+    punchlines (''OSS'' flip, ''Old & Glitchy,'' monsoon-vs-drizzle, and the black-hole
+    mic drop). Metaphors stayed vivid and controlled instead of collapsing into sand
+    or leach nonsense. GPT-OSS showed flashes of clever tech imagery and ambition,
+    but the flow repeatedly stumbled on forced slant rhymes, awkward coinages (''gram-mo-hot,''
+    ''LIP-TIN''), and the fatal self-own of titling a verse ''surrenders the mic.''
+    In hip-hop terms this was precision and stage command versus ambitious but glitchy
+    freestyling. Gemini wins the cypher.'
+score:
+  google/gemini-3-pro-image: 5
+

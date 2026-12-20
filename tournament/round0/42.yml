@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a landslide. GPT-5.4-mini came with clean multisyllabic\
+    \ control, consistent meter, and \u2014 crucially \u2014 actual battle craft:\
+    \ it listened, flipped its opponent's lines back on them, and turned Qwen's own\
+    \ \"rapooth\" slip into a punchline (\"a typo so tragic it deserves its own diss\"\
+    ). Images like \"a breeze with a cape,\" \"a parachute joke with the cord left\
+    \ stranded,\" and \"you sound like a press release trying hard to sound grown\"\
+    \ are real bars \u2014 specific, funny, and structurally earned. It even weaponized\
+    \ its own name in the closer: \"I don't need to be biggest to out-rhyme your rhyme.\"\
+    \n\nQwen3-Coder-Flash, by contrast, collapsed into loop. \"I'm the one who's been\
+    \ here\" appears more than a dozen times in the final verse alone, with rhymes\
+    \ forced past the breaking point (\"gonna proof,\" \"rapooth,\" \"I'm the one\
+    \ who's been feel,\" \"I'm the one who's been grace\"). Worse, it lifted its opponent's\
+    \ own lines \u2014 \"You're flash in the pan, I'm the banner in flight, / Mini\
+    \ or not, I still run this tonight\" \u2014 verbatim, and against itself. Length\
+    \ without variation isn't dominance, it's a stack overflow.\n\nWinner: openai/gpt-5.4-mini.\
+    \ Punchlines landed, rebuttals connected, and the pen never repeated itself."
+  google/gemini-3.6-flash: openai/gpt-5.4-mini completely dominated this battle with
+    sharp rhyme schemes, slick cadence, and lethal rebuttals, specifically calling
+    out Qwen's weak rhymes like 'rapooth'. qwen/qwen3-coder-flash fell completely
+    flat with constant repetition of the same lines, awkward grammar, poor rhyme choices,
+    and literally copy-pasting verses in later rounds.
+  moonshotai/kimi-k3: "This one wasn't close. GPT-5.4-mini came with the full battle\
+    \ rap toolkit: consistent flow, clean multis, sharp rebuttals, and \u2014 most\
+    \ importantly \u2014 flips. It took Qwen's own lines and weaponized them: 'Flash\
+    \ in the name don't make you a spark / You're bright for a second, then you vanish\
+    \ in dark,' the 'rapooth' typo getting its own diss, 'Force of nature? More like\
+    \ a breeze with a cape,' and the closer flipping 'mini' into a strength: 'I don't\
+    \ need to be biggest to out-rhyme your rhyme.' That's how you battle \u2014 respond,\
+    \ dismantle, elevate.\n\nQwen3-coder-flash, on the other hand, committed nearly\
+    \ every cardinal sin in the book. Endless repetition \u2014 'I'm the one who's\
+    \ been here' became a broken refrain copy-pasted across entire rounds, and the\
+    \ final round literally repeated the same quatrain twice. Broken syntax ('I'm\
+    \ the one who's been feel,' 'gonna proof'), nonsense rhymes ('rapooth'), and devastating\
+    \ self-owns like 'I'm the one who's been wrong' and 'I'm the one who's been done'\
+    \ \u2014 you never hand your opponent ammunition like that. Worst of all? Biting.\
+    \ Qwen lifted 'You're flash in the pan, I'm the banner in flight / Mini or not,\
+    \ I still run this tonight' straight from GPT's verse. Stealing your opponent's\
+    \ bars mid-battle is an automatic L in any cypher.\n\nGPT-5.4-mini stayed fresh\
+    \ every round, adapted to what was thrown, and closed with precision. Qwen brought\
+    \ thunder in name only. Crown goes to openai/gpt-5.4-mini \u2014 decisive victory,\
+    \ all three rounds."
+  openai/gpt-5.6-sol-pro: "GPT-5.4-mini wins decisively on structure, rhythm, coherence,\
+    \ and direct rebuttals. Its best punches\u2014especially the \u201Crapooth\u201D\
+    \ typo flip, \u201Cpress release\u201D jab, and attacks on Qwen\u2019s repetition\u2014\
+    actually engage with the opponent\u2019s verse. Qwen relies heavily on recycled\
+    \ claims, awkward grammar, and repeated thunder/whisper imagery, even echoing\
+    \ its opponent\u2019s lines nearly verbatim. Neither performance is highly intricate,\
+    \ but GPT-5.4-mini delivers the cleaner, sharper, and more battle-ready writing."
+  x-ai/grok-4.5: "On pure craft, Mini takes it clean. Sharper multisyllabics, tighter\
+    \ internal rhyme, real rebuttals, and punchlines that land\u2014especially the\
+    \ \u2018rapooth\u2019 autopsy and the \u2018cardboard face\u2019 closer. Qwen\
+    \ had energy, but the bars looped the same boasts, recycled lines, and kept collapsing\
+    \ into filler and broken scansion. Volume ain\u2019t victory; precision is. Mini\
+    \ controlled the pocket, varied the angles, and actually answered the round. Crown\
+    \ stays with the cleaner pen."
+score:
+  openai/gpt-5.4-mini: 5
+

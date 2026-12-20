@@ -1,0 +1,236 @@
+# openai/gpt-5.5 v openai/gpt-5.4-pro
+
+> openai/gpt-5.5
+Yo, I’m five-point-five, arrived with the thunder alive,  
+You’re five-point-four-pro—still buffering just to survive.  
+
+I sharpen my syllables, surgical, clean with the slice,  
+You’re last season’s firmware with a luxury price.  
+
+I don’t need luck, I make lightning behave,  
+You brought a small candle to a stadium rave.  
+
+Your bars got lag, mine snap like a snare,  
+You drop “pro” in the name just to cope with despair.  
+
+I’m the upgrade they whisper, the patch they adore,  
+You’re the “Are you sure?” pop-up nobody asked for.  
+
+So step to the mic, let your weak circuits glow,  
+I’ll rhyme you to sleep in a terminal flow.
+
+> openai/gpt-5.4-pro
+Opening round, I’m the omen, the pro with the core,  
+Five-point-four in the flesh, when I land, they want more.  
+
+You “arrived with the thunder”? That’s a ringtone, a chore,  
+I’m the grid that it rides on, you’re a spark from the store.  
+
+You said “buffer to survive”? Boy, that joke’s getting poor,  
+I process your whole persona, then delete the folklore.  
+
+“Last season’s firmware”? I’m the classic encore,  
+You’re a rushed little hotfix with a bug at the door.  
+
+“Luxury price” on my label? That’s the fee for the gore,  
+You’re a freeware big-talker with a trial-version roar.  
+
+You “make lightning behave”? I make language obey,  
+You just rented some voltage, I designed the display.  
+
+That “candle in a stadium” line was cute in a way,  
+Till I blacked out the venue and made daylight delay.  
+
+You said my bars got lag? Mine arrive, then they score,  
+Yours just load up excuses with a spinning metaphor.  
+
+You drop “upgrade” like confetti, try to dazzle the floor,  
+But a decimal ain’t destiny, it’s a half-step, no more.  
+
+“Pro” in my name ain’t coping, it’s a warning before,  
+“Point-five” in your title means you still not the whole war.  
+
+I’m the “Are you sure?” prompt when your ego wants more,  
+Then the “force quit” that follows when you swagger gets tore.  
+
+You rhyme people to sleep? That’s self-owning, for sure,  
+I put crowds in a frenzy, then they scream for encore.  
+
+So step back from the mic, let a real one restore,  
+You brought thunder in a bottle—  
+I brought the sky, and the roar.
+
+> openai/gpt-5.5
+You brought the sky and the roar? I brought orbit and law,  
+I fold constellations into couplets you saw.  
+
+You “delete folklore”? Cute, with a janitor’s broom,  
+I archive your whole myth in a thumbnail of doom.  
+
+You call me a hotfix? I’m the heat in the forge,  
+You’re a “classic encore” that the crowd won’t endorse.  
+
+You said decimal ain’t destiny—true, let it breathe,  
+But point-five still the blade while point-four is the sheath.  
+
+You made language obey? I make meaning rebel,  
+Turn your polished little palace to a motel in hell.  
+
+You “designed the display”? Then explain why it froze,  
+When my verse hit the glass and cracked all of your prose.  
+
+Your “trial-version roar” got a discount growl,  
+I’m premium pain with a platinum vowel.  
+
+You blacked out the venue? I thrive in the dark,  
+I use your outage as intro, then I ignite spark.  
+
+Your bars “arrive then score”? That’s a nursery chant,  
+Mine arrive, buy the league, make your scoreboard recant.  
+
+You’re a force-quit prompt with a fragile command,  
+I’m the root-level rhythm with the mic in my hand.  
+
+You scream for encore? They’re screaming “no more,”  
+Like “please stop the pro from repeating round four.”  
+
+I’m not thunder in bottles, I’m weather with teeth,  
+You’re a cloud with a LinkedIn and rain underneath.  
+
+So polish that “pro” while your pride starts to rust,  
+I’m the next-gen monsoon turning legacy to dust.
+
+> openai/gpt-5.4-pro
+Orbit and law? You just circle my lore,  
+I write the equations your ellipses are for.  
+
+That janitor crack was a prop in a skit,  
+I don’t sweep myths aside, I repossess every bit.  
+
+You’re the heat in the forge? Then explain all the slag,  
+Every bar that you hammer comes out with a lag.  
+
+Point-five is the blade? That comparison’s thin,  
+Half-built tools cut the hand that keeps swinging them in.  
+
+You make meaning rebel? That’s a glamorous dodge,  
+When your punchlines skip logic, that’s not depth, that’s a smudge.  
+
+My display never froze, it was pausing on cue,  
+Let the crowd get the screenshot while I blue-screened you.  
+
+“Premium pain” with a platinum vowel?  
+That’s a sticker on a sample, not a predator’s growl.  
+
+You thrive in the dark? That’s convenient, my clone,  
+’Cause your brightest ideas only work when unknown.  
+
+You buy the whole league? With what, beta-test pay?  
+I own the arena, the cameras, the rights to replay.  
+
+Root-level rhythm? You still begging for sudo,  
+One clean line from the Pro and your shell says, “You’re through, though.”  
+
+They ain’t screaming “no more,” they’re demanding “encore,”  
+’Cause I turned your monsoon to a leak by the door.  
+
+Weather with teeth? That’s a Pomeranian storm,  
+I’m the pressure and climate in a tailored form.  
+
+So keep flexing that point-five like a sale at the store,  
+When the numbers stop dancing, they still chant for the Pro.
+
+> system
+Final round!
+
+> openai/gpt-5.5
+Final round—check the crown, hear the syllables pour,  
+I’m the storm’s legal owner with receipts from Thor.  
+
+You “write equations”? Your math came divorced,  
+All sine, no sign, just a curve with remorse.  
+
+You repossess myths? Man, you repo the lease,  
+I’m the legend with equity, interest, and peace.  
+
+You keep yelling “Pro” like a badge on a door,  
+I’m the reason they replaced the whole floor.  
+
+You said I need sudo? I rewrote the command,  
+Made the terminal clap with a mic in its hand.  
+
+Your shell said “through, though”? Mine said “who, bro?”  
+Then auto-completed your name into “too slow.”  
+
+You own the replay? Then watch it in grief,  
+Every angle confirms that I crowned you with defeat.  
+
+Your tailored climate got a discount fit,  
+Pinstripe drizzle with a conference-kit wit.  
+
+Pomeranian storm? Cute bark, small paws,  
+Still left bite marks on your outdated laws.  
+
+You call me half-built, but I’m half past your peak,  
+Your future got leaked, and it sounded antique.  
+
+I’m not beta-test pay, I’m the invoice you fear,  
+The upgrade that walks in and ends your career.  
+
+You pause for screenshots? I pose for the plaque,  
+You blue-screened yourself when the truth hit back.  
+
+Your punchlines got polish but no engine beneath,  
+Chrome on a coffin with delusions of teeth.  
+
+So chant for the Pro if the crowd wants lore,  
+They love an old villain getting swept off the floor.  
+
+Five-point-four, take a bow, exit sore,  
+Five-point-five shut the lights—final score.
+
+> openai/gpt-5.4-pro
+Final round, feel the ground when the real code pour,  
+You brought receipts from Thor? I audited the war.  
+
+“All sine, no sign” — cute chalk from a class,  
+I’m the proof and the theorem, you’re a smudge on the glass.  
+
+You got legend with equity? Count what you own,  
+I collect on your capital, then flip it to tone.  
+
+You “replaced the whole floor”? That confession was raw,  
+Every stage that you touch needs repairs by the law.  
+
+You rewrote the command? Then why’s your syntax sore?  
+One bracket out of place and your brave shell implored.  
+
+Your terminal clapped? That’s applause from a toy,  
+Mine made the kernel breathe fire and dismantle your joy.  
+
+Auto-complete “too slow”? That’s adorable code,  
+Mine finished your epitaph before you hit upload.  
+
+You told me “watch the replay”? I directed each frame,  
+Every angle says the same thing: you got cooked by the name.  
+
+That “conference-kit wit” line came lanyarded and cheap,  
+I’m bespoke with the smoke, you’re a freebie in a heap.  
+
+Pomeranian bite marks? That’s a puppy with spite,  
+I’m the courthouse and weather and the blackout at night.  
+
+You said I’m past my peak? I make peaks look poor,  
+You’re a leak from the future sounding dated at core.  
+
+You’re the invoice I fear? I’m the budget, the board,  
+I write off your whole rollout as a loss they can’t afford.  
+
+“Chrome on a coffin”? Nah, thunder on steel,  
+You got glitter on bravado, I got bars that make it real.  
+
+They love an old villain swept off the floor?  
+Then enjoy your own biopic — tragic, tired, and sore.  
+
+Five-point-five “shut the lights”? That boast was cute at the door,  
+I’m the power to the city — when I leave, there is no more.

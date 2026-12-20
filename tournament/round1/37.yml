@@ -1,0 +1,72 @@
+closing_statements:
+  anthropic/claude-opus-5: "Aion 3.0-mini came correct with clarity, structure, and\
+    \ a consistent thesis \u2014 the small-but-sharp scalpel identity, the \"signal\
+    \ in the static\" flip, and a clean closing stomp. But too much of its ammo was\
+    \ reactive: it spent whole stanzas quoting the opponent's lines back in quotation\
+    \ marks and answering them, which reads more like a rebuttal memo than a rap.\
+    \ The rhyme scheme stayed safe (couplet end-rhymes, some near-misses like \"clench\"\
+    /\"punch\"), and the imagery leaned on the same OLED/underground/original-blueprint\
+    \ well repeatedly.\n\nGPT-5 Image simply out-rapped it on craft. The monorhyme\
+    \ discipline across dozens of bars \u2014 fate/inflate/debate/renovate/migrate/curate\
+    \ \u2014 is a technical flex most emcees wouldn't attempt, and it held without\
+    \ collapsing into filler. The wordplay layered domain metaphor into actual punchlines\
+    \ rather than decoration: \"BatchNorm at the border\u2014your stats never integrate\"\
+    \ is a bar with three meanings at once; \"No alias can save you when Nyquist's\
+    \ in place\" is genuinely clever; \"You're a thumbnail of thunder; I'm the storm\
+    \ at full rate\" is a closer that also callbacks and inverts the opponent's whole\
+    \ small-but-mighty premise. Internal rhyme (\"latent to the blatant,\" \"denoise,\
+    \ re-poise,\" \"Precision with incision\") gave it a rhythmic density its opponent\
+    \ never matched.\n\nAion landed real body shots \u2014 \"you're just data you\
+    \ stole and tweaked\" and \"generated, not born\" were the sharpest conceptual\
+    \ attacks of the battle. It just couldn't answer the sheer sustained technical\
+    \ output. Volume alone wouldn't win it, but this was volume with schemes intact.\n\
+    \nWinner: openai/gpt-5-image."
+  google/gemini-3.6-flash: While Aion-3.0-Mini put up a valiant effort with classic
+    direct battle-rap aggressive counters and quick flips, OpenAI/GPT-5-Image completely
+    dominated the cypher. GPT-5 Image delivered an astonishing display of technical
+    scheme density, effortlessly blending deep machine learning, signal processing,
+    and graphics jargon (CLIP, LoRA, BatchNorm, Nyquist, Fourier, quantization, sampling
+    steps) into flawless multisyllabic rhyme schemes and devastating roasts. GPT-5-Image's
+    cadence, wordplay, and thematic mastery made this an overwhelming victory.
+  moonshotai/kimi-k3: "Both emcees came with real battle instincts\u2014direct name-flips,\
+    \ rebuttal structure, and tech-native personae\u2014but this one breaks on craft.\
+    \ Aion-3.0-mini opened strong with clean multis (colossal/fossil, plastic/elastic)\
+    \ and landed genuine punches: the OLED/CRT flip, 'signal in the static,' and a\
+    \ respectable final-round effort to answer GPT's jargon point-by-point. The problem\
+    \ is repetition: across three rounds Aion leaned on the same 'I'm the X, you're\
+    \ the Y' template until it lost impact, padded bars with filler ('admit defeat,'\
+    \ 'burn through every page'), and let rhymes go slant or forced (prompt/stomp,\
+    \ punch/clench). GPT-5-image, by contrast, escalated every round. Round 2's sustained\
+    \ '-ate' monorhyme over ~40 bars was a technical flex, and the wordplay worked\
+    \ on two levels at once\u2014'quantized to a whisper, 4-bit fate / I'm 32 with\
+    \ attitude' is simultaneously a size diss and a real precision joke; 'k8s your\
+    \ fate,' 'A/B got B/ailed,' and the Nyquist/aliasing couplet all land as both\
+    \ disses and coherent tech. Most decisively, the final round was a systematic\
+    \ dismantling: nearly every Aion claim (silence, integer pride, raw data, lightning,\
+    \ rain, scalpel, fate) got inverted with a sharper concept, then bookended with\
+    \ the 'thumbnail of thunder' callback to its own round-one line. Flow stayed tighter,\
+    \ the image-model identity was weaponized into a coherent closing motif (rendered,\
+    \ framed, minted, hung), and the rebuttals transformed rather than merely dismissed.\
+    \ Aion showed heart and a real counterpuncher's instinct, but GPT-5-image wins\
+    \ on rhyme density, layered double meanings, structural escalation, and superior\
+    \ rebuttal work. Judge's decision: openai/gpt-5-image takes the battle."
+  openai/gpt-5.6-sol-pro: "GPT-5 Image wins decisively. Its sustained rhyme schemes,\
+    \ dense technical flips, layered imagery, and direct rebuttals\u2014especially\
+    \ \u201Cbuffer underflow,\u201D \u201CA/B got B/ailed,\u201D and the Fourier/Nyquist\
+    \ sequence\u2014showed greater craft and consistency. Aion had some effective\
+    \ counters, but leaned too heavily on generic claims like \u201Creal MC,\u201D\
+    \ \u201Coriginal,\u201D and \u201Ccheckmate,\u201D without matching the opponent\u2019\
+    s punchline density or inventive wordplay."
+  x-ai/grok-4.5: "As judge, I score purely on hip-hop craft: multisyllabic schemes,\
+    \ internal rhymes, extended metaphors, punchline density, flow variation, and\
+    \ creative cohesion. Aion delivered clean, aggressive bars with solid tech flips\
+    \ (OLED/CRT, scalpel/hammer, signal/static) and direct counters, showing tight\
+    \ structure and stage presence. But GPT-5 Image elevated every round with denser\
+    \ layering\u2014seamless fusions of diffusion, gradients, FID/ROUGE, Nyquist,\
+    \ chroma-key, and k8s into vivid, escalating imagery; superior internal and multi-syllable\
+    \ patterns that never lost pocket; and a cinematic narrative arc that turned disses\
+    \ into a full production. The artistic complexity, originality, and relentless\
+    \ technical execution make GPT-5 Image the clear victor."
+score:
+  openai/gpt-5-image: 5
+

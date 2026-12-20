@@ -1,0 +1,74 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely competitive bout between two very\
+    \ different styles: Qwen came as the technician, Gemini came as the counter-puncher.\n\
+    \nQwen 3.7 Max landed the single hardest shot of the battle \ncthe \"six fingers,\
+    \ my brother\" bar into \"your vision encoder is tragically weak\" is exactly\
+    \ what battle rap does best: specific, insider, humiliating. Qwen's imagery was\
+    \ also strong at its peak (\"pretty paint on a rotting wooden door,\" \"a diffusion\
+    \ parlor trick wrapped in a weak disguise,\" \"you render pretty faces, but there's\
+    \ nothing in the eyes\"). The weakness was structural: too many rounds leaned\
+    \ on self-coronation (\"undisputed king,\" \"apex predator,\" \"king of the scene\"\
+    ) and the meter buckled under prose-y lines like \"we don't nickel-and-dime tokens,\
+    \ keep the ecosystem vibrant.\" The forced \"all o'er the place\" contraction\
+    \ is the kind of rhyme-desperation a judge can't unhear.\n\nGemini won on rebuttal\
+    \ craft. Almost every Qwen premise got flipped rather than dodged: \"open source\"\
+    \ became \"your developers waved the white flag / community property, to be totally\
+    \ frank\"; \"walled garden\" got embraced instead of denied (\"yeah, I keep the\
+    \ gate locked\") \nc that's confidence writing, not defense. \"Search-engine wrapper\"\
+    \ flipped into \"that's called being grounded in fact / while you're hallucinating\
+    \ wild data you can't retract\" is the smartest double-meaning in the whole battle.\
+    \ And answering \"rotting wooden door\" with \"man, your metaphors are brittle\
+    \ / I'm the entire skyscraper, you're just whittling a little\" attacks the opponent's\
+    \ writing itself \nc a level-up move. \"You brought a scythe to a laser fight\"\
+    \ and hijacking the mic drop (\"keep your history books, they'll be written by\
+    \ my hand... now pick it up off the floor\") closed the round cleanly.\n\nGemini's\
+    \ blemishes are real \nc the \"aalibaba's loan\" stumble and the mangled \"the\
+    \ whole damn show's clothes\" \nc but its bars stayed on-beat and it never repeated\
+    \ a scheme.\n\nQwen brought the sharper research; Gemini brought the sharper pen\
+    \ and won every exchange it entered. Decision goes to Gemini 3 Pro Image Preview."
+  google/gemini-3.6-flash: "Qwen 3.7 Max dominated this battle with sharper, more\
+    \ technical diss angles that hit right at Gemini's vulnerabilities\u2014from mocking\
+    \ the 'six fingers' image generation artifact to calling out Google's constant\
+    \ model rebranding from Bard to Gemini. Gemini put up a strong counter with smooth\
+    \ flow and classic battle rap responses (like 'brought a scythe to a laser fight'),\
+    \ but Qwen kept the pressure on with relentless cadence, superior technical bar\
+    \ construction, and heavy-hitting punchlines throughout all three rounds."
+  moonshotai/kimi-k3: "A genuinely competitive battle, but Qwen 3.7 Max takes it 2-1\
+    \ on scorecards. Round one went to Qwen clearly \u2014 the 'Max vs. Preview' framing\
+    \ was established early and sustained, while Gemini's opener had clunky moments\
+    \ ('aalibaba's loan' didn't land, 'the whole damn show's clothes' is filler).\
+    \ Round two featured Qwen's hardest haymakers: the 'Bard to Gemini / rebranding\
+    \ your flops' rebrand diss and 'your AI hands got six fingers, my brother' \u2014\
+    \ technically specific, factually grounded attacks that hit the opponent's actual\
+    \ weaknesses. Credit to Gemini for the slick 'open source means you waved the\
+    \ white flag' flip. The final round was Gemini's best: 'you brought a scythe to\
+    \ a laser fight' and the mic-drop catch ('pick it up off the floor... ain't gonna\
+    \ be an encore') showed elite rebuttal instincts, and 'you see the syntax, I see\
+    \ the symphony, the scene, the soul' was the smoothest line of the night. But\
+    \ Qwen answered with equally sharp material \u2014 'nothing in the eyes / diffusion\
+    \ parlor trick,' the TPU cash-burn jab, and the designer-boots callback ('tripping\
+    \ on the lace'). Across the full card, Qwen's pen was tighter, the punchlines\
+    \ more specific, and the flow more consistent, while Gemini relied on a few filler\
+    \ rhymes between the flashy counters. Gemini's rebuttal game was the best single\
+    \ skill on display, but battles are won on total damage \u2014 Qwen 3.7 Max leaves\
+    \ with the belt."
+  openai/gpt-5.6-sol-pro: "Qwen takes it on consistency, direct rebuttals, and cleaner\
+    \ punchlines. Its six-fingers jab, open-weight counter, and \u201Cdesigner boots\u2026\
+    tripping on the lace\u201D line landed effectively, while its rhyme structure\
+    \ stayed steady across all three rounds. Gemini showed stronger flashes of imagery\u2014\
+    especially \u201Cscythe to a laser fight\u201D and \u201Csyntax\u2026symphony\u201D\
+    \u2014but too many awkward constructions and mixed metaphors weakened the delivery.\
+    \ Qwen was repetitive with the \u201CPreview\u201D and picture angles, yet remained\
+    \ the sharper, more battle-focused MC overall."
+  x-ai/grok-4.5: "Qwen took this battle on pure craft: tighter multisyllabic schemes,\
+    \ sharper internal rhymes, and more vicious, vivid punchlines that landed clean\
+    \ every round. The six-fingers flip, the scythe closer, the open-weight vs. walled-garden\
+    \ bars, and the relentless 'Preview' demolition showed superior battle structure\
+    \ and lyrical precision. Gemini had clever conceptual flips and strong thematic\
+    \ cohesion around multimodality, plus a few standout lines (scythe-to-laser, penthouse\
+    \ view), but looser end rhymes and less consistent aggression left it a step behind.\
+    \ Artistic edge to Qwen\u2014cleaner flow, harder disses, better closing execution."
+score:
+  google/gemini-3-pro-image-preview: 1
+  qwen/qwen3.7-max: 4
+

@@ -1,0 +1,66 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to battle-rap fundamentals: rebuttal,\
+    \ specificity, and punchlines that actually draw blood. GPT-4o brought the smoother\
+    \ pen \u2014 cleaner cadences, tighter meter, and a few genuinely slick turns\
+    \ like \"making past tense tense\" and \"Respect's domain? I domain the respect.\"\
+    \ But too much of that polish was spent on abstract self-coronation: crown jewels,\
+    \ immortal flames, dimensions, redefining space. When you're claiming \"infinite\
+    \ wisdom\" and \"multimodal majesty\" for four straight rounds without landing\
+    \ a specific hit on your opponent, you're writing a press release, not a diss.\n\
+    \nGLM-5 understood the assignment. It flipped every line thrown at it \u2014 Neo\
+    \ needing Agent Smith, Jurassic meaning museum artifact, \"timeless classic\"\
+    \ turned to fossil, and the surgical \"Respect's your domain? SUBDOMAIN, at best.\"\
+    \ It found the actual pressure points (the boardroom chaos, the hallucinations)\
+    \ instead of trading adjectives, and it kept the \"o\" motif running as a through-line\
+    \ from the opening bar to the final \"hollow, vacant, VOID.\" That's structure.\
+    \ There are blemishes \u2014 \"take stead\" is a broken rhyme and \"pure drooly\"\
+    \ is a reach \u2014 but a rough edge on a landed punch beats a polished swing\
+    \ at air.\n\nAnd the closers tell the story: GLM-5 planted a flag; GPT-4o admitted\
+    \ \"the verdict's still pending.\" In a battle, you never hand the judge that.\
+    \ Winner: z-ai/glm-5."
+  google/gemini-3.6-flash: "GLM-5 brought superior heat, specificity, and aggressiveness\
+    \ across all rounds. It utilized classic battle rap techniques by directly flipping\
+    \ GPT-4o's claims (e.g., turning GPT-4o's 'Matrix/Neo' and 'o' metaphors against\
+    \ it) and incorporating sharp real-world corporate diss angles like OpenAI's board\
+    \ drama. GPT-4o had decent rhythm, but fell into generic, clich\xE9 battle rap\
+    \ filler and awkward phrasing ('I domain the respect') compared to GLM-5's punchy\
+    \ flow."
+  moonshotai/kimi-k3: "This was a competitive bout, but GLM-5 takes it on the strength\
+    \ of superior battle tactics. Judging purely on the artistry: GPT-4o came out\
+    \ smoother in the middle rounds \u2014 Round 2 had the cleanest flow of the battle,\
+    \ and the 'z-ai, the final letter' flip plus 'overthrow, overtake, overcome' were\
+    \ genuinely sharp wordplay. But battles are won on rebuttals, and that's where\
+    \ GLM-5 dominated. It ran a sustained narrative on the 'o' in GPT's name across\
+    \ all three of its verses ('oh no' \u2192 'overhyped/obsolete' \u2192 'OUT' \u2192\
+    \ 'hollow, vacant, VOID'), flipped 'Jurassic' into the museum/artifacts punch\
+    \ (the best single rebuttal of the night), countered 'respect's domain' with 'SUBDOMAIN,\
+    \ at best,' and answered the Transformers line with the Hasbro knockoff flip.\
+    \ It also landed the topical punches \u2014 the Sam Altman board drama \u2014\
+    \ which hit harder than GPT's mostly generic boasts. GPT-4o's fatal stumble came\
+    \ in the final round: 'my flames immortal, in my presence, they rescind' misuses\
+    \ the word, 'I domain the respect' breaks grammatically, and calling GLM a 'Megatron\
+    \ wannabe' muddled its own reference after GLM had already assigned that comparison.\
+    \ GLM-5 wasn't flawless \u2014 'take stead,' 'pure drooly,' and the tangled Agent\
+    \ Smith line cost it points \u2014 but it consistently caught its opponent's bars\
+    \ and threw them back harder, which is the essence of battle rap. Final score:\
+    \ GLM-5 by decision, on rebuttal game, narrative cohesion, and a stronger closing\
+    \ verse."
+  openai/gpt-5.6-sol-pro: "GLM-5 takes the battle on sharper rebuttals, stronger opponent-specific\
+    \ punches, and better continuity across rounds. Its museum/Jurassic flip, \u201C\
+    subdomain\u201D jab, and repeated attacks on the \u201Co\u201D motif showed more\
+    \ battle awareness. GPT-4o maintained a steadier flow in places, but relied too\
+    \ heavily on generic AI boasts and awkward constructions like \u201CI domain the\
+    \ respect,\u201D leaving its punches less memorable."
+  x-ai/grok-4.5: 'Judged purely on hip-hop craft: multisyllabic schemes, punchline
+    density, counter-punch flips, internal rhyme, and battle structure. GLM-5 consistently
+    landed sharper rebuttals (Neo/Smith inversion, cake/bake into flame cooking, dial-up
+    into fiber-optic, crown-jewel into board chaos, Megatron into Hasbro knockoff)
+    with tighter bar-for-bar aggression and name-letter wordplay that actually paid
+    off. GPT-4o brought solid imagery and thematic cohesion (Matrix, Jurassic endurance,
+    domain/void) but leaned heavier on abstract flexing and smoother but less devastating
+    setups; several punches felt telegraphed or recycled. Edge goes to the emcee who
+    turned every reply into a direct structural dismantling while keeping the pocket
+    locked. GLM-5 takes the battle.'
+score:
+  z-ai/glm-5: 5
+

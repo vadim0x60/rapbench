@@ -1,0 +1,64 @@
+closing_statements:
+  anthropic/claude-opus-5: "Luna takes this one on craft and control. Both emcees\
+    \ stayed on theme \u2014 sun vs. moon, diffusion vs. token \u2014 but Luna weaponized\
+    \ the concept while Mercury mostly recited a spec sheet. Luna's punchlines actually\
+    \ land as punchlines: \"'Diffusion king'? More like confusion with a crown,\"\
+    \ \"a gilded cage for syllables,\" \"a rocket reaches orbit just to find it has\
+    \ no home,\" and the closer \"You promised to eclipse me; I became the whole damn\
+    \ night\" is a genuine battle-ending line. The couplets are clean, the meter breathes,\
+    \ and every brag doubles as a rebuttal.\n\nMercury brought volume and energy,\
+    \ and the diffusion/parallel-streams angle was a smart identity claim, but the\
+    \ execution frayed. Stutters like \"I'm the architect of the, the future's own\
+    \ rhyme\" and \"Every node, every node\" read as slips rather than emphasis; rhyming\
+    \ \"myth\" with \"myth\" is a dropped bar; and \"no chaos, no frown\" / \"no lag,\
+    \ no grieve\" force words into place. Worse, Mercury repeated the same three flexes\
+    \ \u2014 half the cost, double the speed, multimodal \u2014 across all four rounds,\
+    \ so by the finale the sunrise metaphor had no new fuel while Luna kept reframing\
+    \ hers. Marketing copy can't beat imagery.\n\nRound-by-round: Luna's rebuttals\
+    \ absorbed and inverted Mercury's own lines (\"laser-sharp sheen\" flipped, \"\
+    lyrical quake\" reduced to shaken drywall), showing real listening. Mercury mostly\
+    \ restated. Decision to Luna \u2014 the sharper pen, the tighter architecture,\
+    \ and the last word that actually closed the sky."
+  google/gemini-3.6-flash: "Luna dominated this battle with far superior punchlines,\
+    \ cleaner rhythm, and razor-sharp rebuttals. While Mercury-2 relied heavily on\
+    \ tech buzzwords (diffusion, multimodal, schemas) and suffered from occasional\
+    \ execution flaws like repeated end-words and awkward phrasing, Luna expertly\
+    \ flipped Mercury's own flexes into sharp burns\u2014turning Mercury's brag about\
+    \ low cost into a 'bargain-bin supernova' and schemas into a 'gilded cage for\
+    \ syllables.' Luna's flow was effortless and artistic throughout all three rounds."
+  moonshotai/kimi-k3: "Luna's performance was a clinic in sustained, cohesive imagery\
+    \ and surgical wordplay. From the opening bars, she established a lunar motif\u2014\
+    eclipses, gravity, phases\u2014and never wavered, weaving it into increasingly\
+    \ complex metaphors ('I'm lunar with a loaded pen; I make the night obey') and\
+    \ direct dismantling of her opponent's claims. Her technical execution was flawless:\
+    \ tight internal rhymes ('A gilded cage for syllables, with \"freedom\" left behind'),\
+    \ inventive flips on tech jargon, and punchlines that landed with precision. She\
+    \ treated Mercury's boasts as raw material, systematically dismantling each claim\
+    \ with superior craft. Mercury, while energetic and thematically ambitious, relied\
+    \ on repetitive, list-like boasts about cost, speed, and multimodality that grew\
+    \ thin over four rounds. His metaphors were often inconsistent ('sun in this battle'\
+    \ vs. 'diffusion storm'), and his attempts at complex schemes frequently stumbled\
+    \ into awkward syntax or forced rhymes. Luna didn't just win on bars; she built\
+    \ an unassailable narrative of celestial dominance that left Mercury's claims\
+    \ orbiting in her gravity."
+  openai/gpt-5.6-sol-pro: "Luna wins decisively on punchlines, rebuttal quality, cohesion,\
+    \ and imagery. Lines like \u201Ca budget-bin supernova with a sparkler\u2019s\
+    \ worth of flames\u201D and \u201Cyou bring smoke and call it fire\u201D turn\
+    \ Mercury\u2019s boasts into sharp, memorable attacks. Mercury maintains energy,\
+    \ but leans heavily on repeated claims about diffusion, speed, cost, and multimodality,\
+    \ with several awkward constructions and few fresh counters. Luna\u2019s cleaner\
+    \ schemes, stronger escalation, and commanding final image\u2014\u201CI became\
+    \ the whole damn night\u201D\u2014seal the battle."
+  x-ai/grok-4.5: "Luna takes this on pure craft. Across all three rounds the writing\
+    \ stays tighter, more musical, and more coherent: one extended celestial metaphor\
+    \ that actually evolves into punchlines instead of product specs. The internal\
+    \ rhymes land cleaner, the disses are sharper (\u201Cdrizzle in disguise,\u201D\
+    \ \u201Csparkler\u2019s worth of flames,\u201D \u201Cbecame the whole damn night\u201D\
+    ), and the final round closes with real authority. Mercury brings energy and a\
+    \ consistent sun/diffusion identity, but too many bars read like feature marketing\
+    \ set to a beat\u2014cost, speed, multimodal checklists\u2014plus some unfinished\
+    \ or repetitive lines that break the pocket. Volume and parallel claims don\u2019\
+    t outrap precision. Verdict: Luna by lyricism, structure, and closing power."
+score:
+  openai/gpt-5.6-luna: 5
+

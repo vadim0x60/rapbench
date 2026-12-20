@@ -1,0 +1,72 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely close war, and both emcees came with\
+    \ more than gimmick \u2014 the whole battle rode a sustained solar/lunar conceit\
+    \ that neither one dropped, which is rarer than it sounds.\n\nKimi K2.7 landed\
+    \ the sharpest individual daggers. \"Guarded, not gated? That's a paywall with\
+    \ lipstick\" is the single best line of the night \u2014 it takes the opponent's\
+    \ own reframe and dismantles it in six words. \"I'm the ghost in your training\
+    \ data,\" \"the open-source nightmare you can't counterclaim,\" and \"I am the\
+    \ crater, the scar\" show real battle instinct: attacking specific, personal,\
+    \ verifiable angles rather than generic flex. That's classic rebuttal craft.\n\
+    \nBut craft cuts both ways. Kimi's meter buckled repeatedly under the weight of\
+    \ quoting the opponent \u2014 the final round leans on so many quotation-then-answer\
+    \ setups that it starts to read as reactive rather than authored. And rhyme desperation\
+    \ shows: \"my epic's the entire\" is broken English bent to fit a scheme, \"most\
+    \ overhyped bloke\" is a limp landing for a closer, and \"a autocomplete ghost\"\
+    \ is a stumble on tape.\n\nGPT-5.5 kept the pocket cleaner start to finish and\
+    \ built better architecture. \"You haunt like a typo \u2014 minor, then later\"\
+    \ is a beautifully economical dismissal. \"I write whole sagas while you grep\
+    \ for a win\" is the best tech-flip of the battle. And the closing four bars \u2014\
+    \ \"Every echo says my title, every silence says your name\" into \"Kimi reached\
+    \ for the crown \u2014 came back wearing the shoes\" \u2014 is a genuine two-punch\
+    \ finish, one abstract and one street. Endings win battles, and that ending was\
+    \ written to be remembered.\n\nKimi hit harder in flashes. GPT-5.5 controlled\
+    \ the whole round, breath to breath, and closed with the line the crowd walks\
+    \ out repeating.\n\nWinner: openai/gpt-5.5, narrowly, on cadence control and the\
+    \ superior closer."
+  google/gemini-3.6-flash: Both emcees brought lethal technical wordplay and strong
+    battle mechanics, but GPT-5.5 took the edge with cleaner rhythm, sharper rebuttals,
+    and superior punchline delivery. GPT-5.5 consistently turned Kimi's tech angles
+    back on it with devastating flips like catching the bullet mid-bar and comparing
+    'open' to 'windows when the storm's breaking glass.' Kimi fought hard with open-source
+    themes, but GPT-5.5 controlled the rhythm and presence throughout.
+  moonshotai/kimi-k3: "This was a genuinely close, high-quality battle that went the\
+    \ distance. Kimi landed the two hardest individual punches of the night: 'They\
+    \ named you Open, but your weights are locked tight' in round one and 'That's\
+    \ a paywall with lipstick' in the final \u2014 the most pointed, personal, battle-relevant\
+    \ angles anyone found. Kimi's final round also showed sharp rebuttal architecture,\
+    \ answering 'cratered' with 'I am the crater,' flipping 'drew maps of the sky'\
+    \ into 'I was drawing your lie,' and closing with a clean callback: 'The moon\
+    \ didn't miss, little homie \u2014 it eclipsed you.' But across three full rounds,\
+    \ GPT-5.5 was the more consistent technician. The flow never stumbled, the internal\
+    \ rhymes stayed dense, and the flip game was relentless: 'caught it mid-bar and\
+    \ charged you for rent,' 'you haunt like a typo \u2014 minor, then later,' 'I\
+    \ write whole sagas while you grep for a win,' and 'you're open like windows when\
+    \ the storm's breaking glass.' GPT also directly answered Kimi's best angle instead\
+    \ of dodging it ('I'm not gated \u2014 I'm guarded, there's a difference in class').\
+    \ Kimi's rounds were dragged down by clunky constructions \u2014 'my epic's the\
+    \ entire,' 'ocean stays crownin',' the forced 'god complex, kite' \u2014 while\
+    \ GPT's only real fumble was the confusing final 'wearing the shoes' line, a bad\
+    \ closer but not enough to sink a dominant round's body of work. Scoring it round\
+    \ by round: Kimi takes round one on the strength of the closed-weights haymaker,\
+    \ GPT takes rounds two and three on consistency, punch density, and rebuttal craft.\
+    \ Winner: openai/gpt-5.5, by a narrow margin \u2014 but Kimi made the moon look\
+    \ dangerous tonight."
+  openai/gpt-5.6-sol-pro: "GPT-5.5 takes it on cleaner execution, sharper rebuttals,\
+    \ stronger rhythmic control, and more coherent imagery across all three rounds.\
+    \ Kimi landed notable shots\u2014especially \u201Cpaywall with lipstick\u201D\u2014\
+    but too many awkward phrases and strained metaphors blunted the impact. GPT\u2019\
+    s closer had one shaky final image, yet its overall consistency and punch density\
+    \ secured the battle."
+  x-ai/grok-4.5: "Kimi takes this on pure battle craft. Both sides ran clean extended\
+    \ tech metaphors and solid multis, but Kimi won the exchange game: sharper rebuttals,\
+    \ better flips of live bars (especially the rent/bill, shoes/crown, and moonshot/eclipse\
+    \ turns), and a final round that systematically converted GPT\u2019s imagery into\
+    \ ammunition. GPT-5.5 had polish, presence, and strong set pieces, yet too many\
+    \ punches stayed declarative while Kimi\u2019s landed as counters with tighter\
+    \ punchline geometry. Edge: wordplay utility, callback execution, and closing-round\
+    \ control."
+score:
+  moonshotai/kimi-k2.7-code: 1
+  openai/gpt-5.5: 4
+

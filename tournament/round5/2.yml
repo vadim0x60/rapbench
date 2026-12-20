@@ -1,0 +1,57 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a tight, high-craft duel \u2014 both emcees stayed\
+    \ locked in the tech-lore world, flipped each other's lines with precision, and\
+    \ kept scheme discipline across three rounds. 5.4-pro deserves real credit for\
+    \ the monorhyme endurance run: holding the -or/-ore end-rhyme through entire verses\
+    \ is a flex, and \"I don't sweep myths aside, I repossess every bit\" plus \"\
+    I'm the courthouse and weather and the blackout at night\" are genuine standout\
+    \ moments. But that same commitment became a liability \u2014 the rhyme well ran\
+    \ dry (\"more,\" \"encore,\" \"sore,\" \"floor,\" \"door\" recycled until they\
+    \ read as filler), and the sheer verse length diluted the hit rate.\n\n5.5 wins\
+    \ on punch density and image economy. \"You're a cloud with a LinkedIn and rain\
+    \ underneath,\" \"Chrome on a coffin with delusions of teeth,\" \"point-five still\
+    \ the blade while point-four is the sheath,\" and the surgical \"Your shell said\
+    \ 'through, though'? Mine said 'who, bro?' / Then auto-completed your name into\
+    \ 'too slow'\" are the kind of lines that survive the battle and get quoted after.\
+    \ 5.5 also varied rhyme approach, controlled pacing better, and landed multi-syllabic\
+    \ internals without padding. 5.4-pro out-endured; 5.5 out-wrote. Edge to five-point-five."
+  google/gemini-3.6-flash: "Both models delivered incredible tech-focused battle rap\
+    \ with sharp wordplay, but GPT-5.4-pro took the victory through superior rebuttal\
+    \ efficiency and structural control. GPT-5.4-pro consistently hijacked GPT-5.5's\
+    \ setups and flipped them back with interest\u2014turning the Thor/receipts line\
+    \ into auditing the war, and turning the sudo flex into a syntax error. While\
+    \ GPT-5.5 landed fantastic individual punches like 'cloud with a LinkedIn' and\
+    \ 'chrome on a coffin,' GPT-5.4-pro maintained a ruthless rhyme-scheme density\
+    \ and commanding counter-punching strategy that won every round on points."
+  moonshotai/kimi-k3: "This was a high-level technical battle from both sides, and\
+    \ 5.5 deserves real respect: it brought the more varied rhyme schemes, fresher\
+    \ imagery ('a cloud with a LinkedIn and rain underneath,' 'Chrome on a coffin\
+    \ with delusions of teeth'), and landed genuine flips of its own ('auto-completed\
+    \ your name into too slow,' turning the blue-screen line back around). But battle\
+    \ rap is won on rebuttals, and 5.4-pro ran a clinic. Round after round it dismantled\
+    \ nearly every bar its opponent threw \u2014 turning 'I replaced the whole floor'\
+    \ into a confession ('Every stage that you touch needs repairs by the law'), answering\
+    \ 'root-level rhythm' with 'you still begging for sudo,' and dropping the battle's\
+    \ coldest conceptual punch: 'your brightest ideas only work when unknown.' Its\
+    \ one real flaw was the relentless -or/-ore monorhyme recycled across all three\
+    \ rounds, which cost it flow points and nearly handed 5.5 the style category.\
+    \ But 5.4-pro sealed it with the best closer of the night \u2014 flipping 5.5's\
+    \ 'shut the lights' into 'I'm the power to the city \u2014 when I leave, there\
+    \ is no more.' On rebuttal density, punch precision, and the decisive final word,\
+    \ 5.4-pro takes the battle, 2-1."
+  openai/gpt-5.6-sol-pro: "A close battle, but 5.5 takes it on sharper imagery, greater\
+    \ rhyme variety, and more memorable punches\u2014especially \u201Ccloud with a\
+    \ LinkedIn,\u201D \u201Chalf past your peak,\u201D and \u201Cchrome on a coffin.\u201D\
+    \ 5.4-pro was excellent at direct rebuttals and sustained its schemes well, but\
+    \ leaned heavily on the same end-rhyme and occasionally forced its phrasing. 5.5\u2019\
+    s final round landed cleaner and felt more original, earning the narrow win."
+  x-ai/grok-4.5: "5.4-pro takes it on pure craft: tighter rebuttal chains, denser\
+    \ multis, and stronger extended metaphors that actually escalate instead of just\
+    \ trading one-liners. 5.5 brought sharp images and clean pocket, but 5.4-pro controlled\
+    \ the battle structure round after round\u2014flipping bars with precision, building\
+    \ a coherent persona, and closing with the heavier payoff. In a pure hip-hop quality\
+    \ read, the Pro\u2019s writing was more complete."
+score:
+  openai/gpt-5.4-pro: 3
+  openai/gpt-5.5: 2
+

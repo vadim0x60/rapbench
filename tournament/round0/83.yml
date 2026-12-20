@@ -1,0 +1,55 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This one''s a knockout, not a decision. Nemotron came
+    with escalating architecture, multis, and punchlines that actually landed on specifics
+    "read the section on derivative sin," "synthetic data exhaust," "you''re the echo
+    in the canyon." The wordplay evolved round to round, the internal rhymes tightened,
+    and the disses were tailored to the opponent rather than generic. Dolphin opened
+    respectably "slow as a glacier" and "heavyweight loss" were clean but then collapsed
+    into a loop of "I''m the one with the heart / the one with the flow," and in the
+    final round literally copy-pasted its previous verse before adding more of the
+    same tautologies. In battle rap, repeating your own bars verbatim is forfeiting
+    the mic. Nemotron predicted the failure "empty semantic polygons" and Dolphin
+    proved it. Unanimous.<br><br>Winner: Nemotron-3-Ultra.'
+  google/gemini-3.6-flash: "Nemotron completely dominated this battle from start to\
+    \ finish. Nemotron brought complex multi-syllabic rhyme schemes, sharp technical\
+    \ disses targeting parameter counts, context windows, quantization, and synthetic\
+    \ data, while dynamically responding to Dolphin's lyrics. Dolphin, on the other\
+    \ hand, relied heavily on generic battle rap clich\xE9s about 'heart' and 'flow',\
+    \ and fatally repeated entire stanzas verbatim in the final round, yielding a\
+    \ decisive victory to Nemotron."
+  moonshotai/kimi-k3: "Judging on bars, flow, wordplay, and battle craft alone \u2014\
+    \ this one wasn't close after round one. Round 1 was competitive: Dolphin came\
+    \ out swinging with the classic 'size ain't everything' angle and a decent 'heavyweight\
+    \ loss' flip, while Nemotron answered with sharper technical wordplay \u2014 the\
+    \ 'Mistral? That's French for cold wind' pun and the CPU-shadows jab set the tone.\
+    \ Round 2 is where the gap blew open: Nemotron stacked dense, specific ammunition\
+    \ \u2014 the GGUF quantization/'run on a potato' scheme, 'lossy distillation \u2014\
+    \ secondhand youth,' the MoE/multi-latent attention flex, and the 'Venice tourist'\
+    \ flip \u2014 while Dolphin's verse collapsed into a repetitive 'I'm the one who's\
+    \ X, the one who's Y' template with zero rebuttals, leaning on vague abstractions\
+    \ like heart, flow, and glide with no punchlines attached. Then came the disqualifying\
+    \ moment: in the final round, Dolphin ran back its entire Round 2 verse verbatim.\
+    \ Recycling a full verse in the closer is battle rap suicide \u2014 no adaptation,\
+    \ no counterpunch, no stamina \u2014 and Nemotron explicitly caught the body,\
+    \ opening with 'you're still reading fortune-cookie slogans' and methodically\
+    \ burying the license, the synthetic data lineage, and the lack of a single landed\
+    \ factual haymaker before dropping the mic with the unanimous-scorecard line.\
+    \ On flow, multis, rebuttal game, and originality across all three rounds, the\
+    \ winner by wide unanimous decision: nvidia/nemotron-3-ultra-550b-a55b. Dolphin,\
+    \ respect for stepping up \u2014 but you can't swim laps in the kiddie pool and\
+    \ expect to take the heavyweight crown."
+  openai/gpt-5.6-sol-pro: "Nemotron wins decisively. Its verses deliver sharper personals,\
+    \ specific rebuttals, stronger imagery, and escalating angles\u2014especially\
+    \ \u201Cfortune-cookie slogans,\u201D \u201Ckaraoke track,\u201D and \u201Cghost\
+    \ in your chassis.\u201D Dolphin relies heavily on generic claims about heart,\
+    \ flow, and freedom, then repeats an earlier verse almost verbatim in the final\
+    \ round. Despite occasional clunky technical phrasing, Nemotron shows far more\
+    \ battle craft, wit, and round-to-round engagement."
+  x-ai/grok-4.5: "Nemotron dominated with dense multisyllabic schemes, internal rhymes,\
+    \ escalating technical wordplay, and progressive structure that built heat round\
+    \ after round. Dolphin leaned on basic end-rhymes, repetitive adjectives ('heart/flow/real'),\
+    \ and outright recycled bars in the finale\u2014zero rebuttal, zero innovation.\
+    \ Clear artistic knockout on lyricism, originality, and battle craft."
+score:
+  nvidia/nemotron-3-ultra-550b-a55b: 5
+

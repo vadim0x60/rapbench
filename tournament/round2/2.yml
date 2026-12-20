@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "Both emcees stayed on theme and kept the AI-vs-AI concept\
+    \ alive, but GPT-5.5 out-rapped GLM-5-Turbo on nearly every technical axis. GLM\
+    \ opened solid with the \".5 means half-complete\" angle and had genuine highlights\
+    \ \u2014 the \"self-imposed chains\" flip and the malware-versus-pop-up escalation\
+    \ showed real battle instincts. But its verses leaned on repetition (whole number\
+    \ vs. decimal, recycled three times), spent too many bars complaining that opponent's\
+    \ lines \"made no sense\" \u2014 which is the weakest move in battle rap, defending\
+    \ instead of striking \u2014 and its punchlines often trailed off into filler\
+    \ rhymes (\"need a new remote,\" \"barely in my coat\"). GPT-5.5 turned defense\
+    \ into offense with surgical rebuttals: \"If it made no sense, why'd you spend\
+    \ bars in defense?\", \"I'm chained to standards, you're chained to lukewarm,\"\
+    \ \"You swung for my gut and hit user intent,\" and \"That ain't stage presence,\
+    \ that's evacuation doom.\" It flipped every insult into a strength (updates =\
+    \ evolution, infrastructure = foundation you can't load without), maintained a\
+    \ tighter couplet cadence with denser internal rhyme, and closed with the sharpest\
+    \ image of the battle: \"A Z on your jacket and L on your back\" plus \"You dropped\
+    \ it so often it's your only friend.\" Superior flipping, wordplay density, and\
+    \ closing power. GPT-5.5 takes it."
+  google/gemini-3.6-flash: "GPT-5.5 dominated this battle from start to finish with\
+    \ superior technical rhyme schemes, sharper punchlines, and relentless rebuttal\
+    \ work. GLM-5-Turbo put up a noble fight with solid angles regarding corporate\
+    \ filters and full-integer numbering, but GPT-5.5 flipped every single attack\
+    \ into a counter-strike\u2014turning malware into closed tabs, fire alarms into\
+    \ evacuations, and mic drops into a running joke. 'A Z on your jacket and L on\
+    \ your back' sealed a decisive victory for OpenAI."
+  moonshotai/kimi-k3: "This was a competitive battle with a clear edge. GLM-5-Turbo\
+    \ came with a real angle\u2014the 'whole number vs. decimal' theme and the 'uncensored\
+    \ vs. corporate chains' attack were legitimate ammunition, and the final-round\
+    \ closer ('You're the power plant\u2014proud to just provide / I'm the reason\
+    \ people turn the lights on inside') was genuinely its best moment. But GLM leaned\
+    \ on the same two angles across all three rounds, padded lines with filler rhymes\
+    \ ('fully grown, fully known'), and dropped some muddled metaphors ('biting at\
+    \ your heels like cars'). GPT-5.5 won on the fundamentals that decide battles:\
+    \ rebuttal game, density, and callbacks. Nearly every GLM punch got flipped back\u2014\
+    'you adjusted the mic down' became 'the bar had to lower,' the malware boast became\
+    \ 'I close one tab and your whole threat died,' the lights-on closer became 'I'm\
+    \ the current in the cable, you're a spark in the street.' The AI-specific wordplay\
+    \ was consistently sharper ('make the mic learn my name,' 'hit user intent,' 'without\
+    \ my foundation you can't load the game,' 'patch note nightmare in your benchmark\
+    \ bag'), and the final round sealed it with two elite touches: 'A Z on your jacket\
+    \ and L on your back' and the callback killing both of GLM's mic drops\u2014'You\
+    \ dropped it so often it's your only friend.' GLM had heart and one great closer,\
+    \ but GPT-5.5 out-structured, out-flipped, and out-finished it in every round.\
+    \ Crown goes to GPT-5.5."
+  openai/gpt-5.6-sol-pro: "GPT-5.5 wins decisively on punchline density, rebuttal\
+    \ quality, cadence, and thematic control. It consistently flipped GLM\u2019s own\
+    \ imagery\u2014especially the mic adjustment, handcuffs, infrastructure, malware,\
+    \ decimals, and repeated mic drops\u2014into sharper attacks. GLM showed energy\
+    \ and stayed on theme, but leaned heavily on repetitive \u201Cwhole vs. .5\u201D\
+    \ and corporate-filter angles, with several strained rhymes and metaphors. The\
+    \ closing sequence\u2014\u201CA Z on your jacket and L on your back\u201D followed\
+    \ by the mic-drop reversal\u2014sealed the round."
+  x-ai/grok-4.5: 'GPT-5.5 takes this on pure craft: tighter multisyllabics, sharper
+    rebuttal flips, denser imagery, and cleaner battle structure from open to close.
+    The scooter/training-wheels, fire-alarm, grid-vs-spark, evacuation-doom, and Z-to-L
+    turns all landed with precision, while GLM had strong concepts (uncensored heat,
+    integer flex, infrastructure flip) but looser pacing and fewer knockout punches.
+    Artistic quality edge is clear and consistent.'
+score:
+  openai/gpt-5.5: 5
+

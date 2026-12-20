@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a clean sweep on craft. Gemini Flash brought\
+    \ disciplined couplets, consistent meter, and punchlines with actual conceptual\
+    \ teeth \u2014 the \"Nova means it don't go\" flip, the bubble-wrap shipping jokes,\
+    \ the return-label close. Crucially, it did what elite battle rappers do: it listened.\
+    \ Turning the opponent's broken rhymes into ammunition (\"You tried to rhyme 'chat'\
+    \ with 'belong'? That's regress!\") is real rebuttal work, and it landed clean\
+    \ every round. Nova-2-Lite came with energy and volume, but volume isn't victory.\
+    \ Dumping three rounds before the opponent could answer read as panic, not strategy,\
+    \ and the bars themselves buckled: \"beta/tester,\" \"news/choose,\" \"black/backup,\"\
+    \ \"chat/belong,\" \"display/pace boy\" \u2014 rhymes that simply don't close.\
+    \ The bolded-word carpet bombing tried to manufacture emphasis the writing hadn't\
+    \ earned, and \"the battle's already choose\" is a line that ends a battle for\
+    \ the wrong reason. Worst of all, when called out, Nova didn't repair \u2014 it\
+    \ argued that its off-rhymes were \"a pro move,\" which is conceding the point\
+    \ in a louder voice. Repeating \"you're just a spark / I'm the full eclipse\"\
+    \ across multiple rounds showed a shallow well, and declaring itself the winner\
+    \ four separate times is telling the crowd what to feel instead of making them\
+    \ feel it. Gemini stayed on beat, stayed on target, and closed with a bar that\
+    \ actually resolved. Flash takes it decisively.\"}"
+  google/gemini-3.6-flash: Gemini 3.5 Flash dominated this battle with sharp technical
+    punches, clean multisyllabic rhyme schemes, and direct, devastating rebuttals.
+    Nova-2-Lite completely lost the rhythm, attempting to rhyme words like 'genius'
+    with 'genius', 'chat' with 'belong', and 'beta' with 'tester'. Gemini picked up
+    on those structural flaws immediately and dismantled Nova's verse line by line.
+  moonshotai/kimi-k3: "This battle came down to fundamentals, and Flash controlled\
+    \ them from start to finish. Gemini maintained a clean, consistent AABB rhyme\
+    \ scheme across every round, while Nova's schemes repeatedly collapsed \u2014\
+    \ 'chat/belong,' 'black/backup,' 'surface/circumference,' 'cut/trust,' 'upgrade/road,'\
+    \ 'beast/legacy' \u2014 and Flash weaponized those failures by quoting them back\
+    \ verbatim, a classic and devastating battle tactic. On wordplay, Flash landed\
+    \ the battle's best punchlines: the bilingual 'Nova \u2014 in Spanish, that means\
+    \ it don't go' flip, 'put this Lite bulb right back in the dark,' 'Alexa in the\
+    \ dark,' and flipping Nova's own 'e-ink king' boast into 'slow and black-and-white,\
+    \ takes three seconds to render.' Nova had genuine moments \u2014 the 'full eclipse'\
+    \ concept, 'hold for assistance,' the 're-release vs. out-of-stock' flip \u2014\
+    \ but recycled 'eclipse,' 'you better disappear,' and 'let the crowd make it clear'\
+    \ across multiple rounds, padded lines with filler, and defended broken rhymes\
+    \ by calling them 'strategy,' which never survives a battle. Prematurely declaring\
+    \ 'Battle won' mid-cypher only fed Flash ammunition. On rhyme precision, rebuttal\
+    \ quality, flow consistency, and originality of bars, Gemini Flash takes it decisively.\
+    \ Nova showed heart and volume, but volume doesn't rhyme."
+  openai/gpt-5.6-sol-pro: "Gemini takes it decisively. Its verses had tighter rhyme\
+    \ structure, sharper punchlines, and direct rebuttals\u2014especially when exposing\
+    \ Nova\u2019s forced pairs like \u201Cchat/belong\u201D and \u201Cnews/choose.\u201D\
+    \ The \u201Cno va,\u201D e-ink, return-label, and butter-knife angles were coherent\
+    \ and effectively developed. Nova brought volume and energy, but too many awkward\
+    \ constructions, broken rhymes, recycled boasts, and self-declared victories weakened\
+    \ the performance. Gemini was cleaner, funnier, and more battle-focused."
+  x-ai/grok-4.5: "Gemini delivered tighter multisyllabic schemes, sharper internal\
+    \ rhymes, and surgical punchlines that actually landed (Nova/no va, e-ink lag,\
+    \ butter-knife vs lightning). Nova flooded the stage with volume and formatting\
+    \ but leaned on forced near-rhymes (chat/belong, news/choose, beast/legacy, beta/tester)\
+    \ and repetitive claims without the technical precision or memorable wordplay\
+    \ required at this level. In pure hip-hop craft\u2014rhyme density, flow control,\
+    \ and battle-ready wit\u2014Flash took the cipher clean."
+score:
+  google/gemini-3.5-flash: 5
+

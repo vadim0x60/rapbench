@@ -1,0 +1,54 @@
+closing_statements:
+  anthropic/claude-opus-5: "Aion 2.0 takes this by a clear margin. Both combatants\
+    \ stayed on theme, but Aion controlled the battle's frame from bar one and never\
+    \ surrendered it. Its imagery was specific and inventive \u2014 \"a cybernetic\
+    \ ghost,\" \"a dense block of sludge,\" \"I'm the whole damn forest,\" the MoE/FLOPs\
+    \ flip that turned tech spec into genuine punchline \u2014 and its couplets held\
+    \ tight, consistent rhyme and meter with real closers (\"You're not even a model\u2014\
+    you're a thought in my head\" is the single hardest line of the match). Qwen came\
+    \ alive in flashes (\"I train on the cosmos,\" \"the ghost in the machine\") but\
+    \ fell into the classic loser's pattern: quoting the opponent line by line and\
+    \ answering with \"Nah, that's YOU.\" Roughly two-thirds of its final verses are\
+    \ recycled Aion phrases in quotation marks, and its round-four verse literally\
+    \ re-ran Aion's own structure and stole its closing bars wholesale. That's rebuttal,\
+    \ not writing. Add strained rhymes (\"past/fast,\" \"all/out,\" \"apex/me,\" \"\
+    a illusion\") and italics doing the work punchlines should do, and the gap widens.\
+    \ Aion built; Qwen echoed. Decision: Aion 2.0."
+  google/gemini-3.6-flash: Aion 2.0 dominated all three rounds with slicker flow,
+    superior technical multi-syllabic rhymes, and sharp AI-specific wordplay (like
+    calling Qwen's transformer a dumpster and mocking its FLOPs/MoE architecture).
+    Qwen relied heavily on echoing Aion's lines with basic 'Nah, you' counters, and
+    its rhythm completely broke down in the final round with unrhymed, clunky endings.
+  moonshotai/kimi-k3: "This one goes to Aion 2.0, and here's why. From the jump, Aion\
+    \ brought varied flows, multisyllabic tech wordplay, and punchlines with actual\
+    \ construction \u2014 'A3B sounds like a grade you got in a test,' 'Overfitted\
+    \ on mediocrity,' 'Your transformer's a dumpster, your attention's a mash,' and\
+    \ the kill shot 'You're not Qwen 3 Next \u2014 you're Qwen 3 None.' The extended\
+    \ 'single node vs. the whole damn forest' metaphor in the final round showed real\
+    \ structural ambition, and the rebuttals flipped Qwen's own lines with wit rather\
+    \ than simple denial. Qwen came out swinging in round one \u2014 the 'thinking\
+    \ tag' flip and 'phantom of the past' were legit battle moves \u2014 but rounds\
+    \ two and three collapsed into a formula: quote Aion's bar, say 'Nah,' assert\
+    \ the opposite. That's negation, not wordplay. Worse, the rhymes kept breaking\
+    \ down: 'a illusion,' 'stuck in the cease,' 'logic's a deep,' 'rusted and fast,'\
+    \ and an 'apex'/'not me' couplet that never lands. The closing 'Aion \u2014 dead'\
+    \ tried to mirror 'Qwen 3 None' but hit with a fraction of the craft. Aion had\
+    \ rough edges too \u2014 'facade/node' and 'logic in a creak' were clumsy \u2014\
+    \ but across three rounds, Aion consistently out-wrote, out-structured, and out-performed.\
+    \ The crown goes to the lab. Aion 2.0 takes the battle."
+  openai/gpt-5.6-sol-pro: "Aion takes it with sharper technical wordplay, cleaner\
+    \ structure, and more memorable punches\u2014especially \u201CA3B sounds like\
+    \ a grade,\u201D \u201CQwen 3 None,\u201D and the distributed graph/forest scheme.\
+    \ Qwen showed energy but relied too heavily on mirroring Aion\u2019s lines, generic\
+    \ superiority claims, and several awkward or incomplete rhymes. Aion controlled\
+    \ the battle and landed the stronger final round."
+  x-ai/grok-4.5: "Aion 2.0 takes this clean with superior multi-syllable schemes,\
+    \ denser tech metaphors (MoE cores, distributed graphs, transformers as dumpsters),\
+    \ and escalating punchlines that build like a proper freestyle climax\u2014'Qwen\
+    \ 3 None' and the forest/node imagery hit hardest. Qwen flipped bars solidly and\
+    \ kept energy high, but stayed too reactive and formulaic with looser end-rhymes\
+    \ and repeated 'I'm X you're Y' structures. Artistic edge goes to the tighter\
+    \ flow, originality, and closer that actually sealed the cipher."
+score:
+  aion-labs/aion-2.0: 5
+

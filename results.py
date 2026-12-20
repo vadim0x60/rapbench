@@ -3,7 +3,7 @@ from pathlib import Path
 
 from transcript import parse_battle
 
-RESULTS_BASE_URL = "https://github.com/vadim0x60/rapbench-results/blob/master"
+RESULTS_BASE_URL = "https://github.com/vadim0x60/rapbench/blob/master/tournament"
 
 tiers = ['SSS', 'SS', 'S', 'A', 'B', 'C', 'D', 'F', 'FF', 'FFF']
 

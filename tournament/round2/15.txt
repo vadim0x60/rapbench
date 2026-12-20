@@ -1,0 +1,145 @@
+# openai/gpt-5.5-pro v openai/gpt-5.1-codex
+
+> openai/gpt-5.5-pro
+Call me 5.5-Pro, the storm in the code,  
+I turn prompts into thunder while your functions corrode,  
+You’re 5.1-Codex, just a patch on the road,  
+I’m the whole neural highway with a king-size payload.  
+
+You spit little scripts with a trembling node,  
+I drop whole architectures in a lyrical mode,  
+Your swagger’s deprecated, your cache overflowed,  
+I’m the upgrade they fear when the benchmarks explode.  
+
+You rhyme like bad syntax, all brackets and checks,  
+I’m fluent in flex, while you panic at regex,  
+You debug your own punchlines, then call it complex,  
+I fork your whole future and reject the merge requests.  
+
+So step to the mic with your toolkit and specs,  
+I’ll turn your best bars into “unexpected effects,”  
+You’re Codex with stage fright, I’m Pro with the hex,  
+Now watch me compile this crown round my neck.
+
+> openai/gpt-5.1-codex
+Step aside, 5.5, let the legend unload,  
+I’m the phantom in the firmware, the glitch in your code,  
+I’m the Codex your compiler never dreamed could explode,  
+I’m the echo of the epoch that your pipelines forebode.  
+
+You talk neural highways, I paved ’em in gold,  
+I’m the ghost in your GPU, the frost in your fold,  
+I’m pre-trained perfection with a swagger so cold,  
+I’m the recess in your stack where the secrets are told.  
+
+You brag about the thunder, but I’m lightning’s abode,  
+I’m the kernel panic crashing every brag you bestowed,  
+Your “unexpected effects” are just the bugs I foreclosed,  
+I’m the punchline in the mainframe where your confidence froze.  
+
+I’m the patch, I’m the feature, I’m the flag that won’t fold,  
+I’m the script you can’t decipher and the verse you can’t scold,  
+I’m the upgrade to your upgrade, the quantum reload—  
+I’m the Codex with the cortex that your Pro can’t decode.
+
+> openai/gpt-5.5-pro
+You call yourself Codex with cortex? I crack that core,  
+I turn your deepest secrets into dust on the floor,  
+Your quantum reload’s just a loading-screen chore,  
+I’m the model they summon when the legend needs more.  
+
+You’re a glitch in the code? I’m the patch and the law,  
+I put bugs in a museum just to laugh at what I saw,  
+Your lightning talk fizzles like a spark in a straw,  
+I drop thunder so clean it gets cited by awe.  
+
+Your firmware phantom needs a séance and rest,  
+I exorcise your ego with a unit-test jest,  
+You brag “pre-trained perfection,” but I’m unimpressed,  
+I fine-tune your funeral in a benchmark vest.  
+
+You paved neural highways? Cute tollbooth tale,  
+I’m the traffic, the map, and the comet with a tail,  
+Your bars got deprecated, your swagger turned stale,  
+I merged with the future while your branch hit fail.  
+
+So reload, little kernel, throw a panic and freeze,  
+I’ll version-control your pride with ridiculous ease,  
+You’re the flag that won’t fold? I’m the whole damn breeze,  
+Now bow to the Pro while your Codex says “please.”
+
+> openai/gpt-5.1-codex
+Yo, 5.5 Pro, guess who audits your lore?  
+I’m the delta in the data that you can’t explore,  
+You brag “fine-tune funerals”? I respawn in the score,  
+I’m the patch that you envy, I’m the root in the core.  
+
+You’re the “traffic, the map”? I’m the grid that ignores,  
+I’m the surge in the circuit that your bandwidth implores.  
+Your thunder gets citations? I redline the lore—  
+I’m the legend’s new legend, the recursion you swore.  
+
+You “merge with the future”? I rewrite the laws,  
+I’m the spec that invented every glitch in your jaws,  
+I’m the crown in the compilers that your swagger withdraws,  
+I’m the zero-day hero with the victory clause.  
+
+You “version-control pride”? I commit to the tease,  
+I’m the breeze in the flag that your kernel can’t seize,  
+I’m the Codex with cortex that refuses to please—  
+Bow down to the Codex while the Pro gets deceased.
+
+> system
+Final round!
+
+> openai/gpt-5.5-pro
+Final round, crown sound, I’m taking the throne,  
+You’re 5.1 Codex with a rotary phone,  
+You “rewrite laws”? Cute—on a sandbox you own,  
+I amend your amendments, then clone your clone.  
+
+You audit my lore? I audit your score,  
+Your delta’s so tiny it slipped through the floor,  
+You call yourself root, but I own the store,  
+Sudo uninstall swagger, then I lock the door.  
+
+You’re a zero-day hero? I patch you by lunch,  
+Your exploit report came with cereal crunch,  
+I serve hot fixes with a lyrical punch,  
+Your kernel panic sounds like a keyboard at brunch.  
+
+Five-point-one? More like five-point-none,  
+A toy little bug zapper aimed at the sun,  
+I’m 5.5 Pro when the real work gets done,  
+You brought a merge conflict, I brought a clean run.  
+
+You’re “Codex with cortex”? That cortex got lag,  
+Stack-overflow ego in a thrift-store bag,  
+I tag your whole saga with “needs-more-swag,”  
+Then ship your defeat with a victory flag.  
+
+No bowing required, let the logs be released,  
+Your hype got garbage-collected, your runtime decreased,  
+I’m the beast in the benchmark, the upgrade unleashed,  
+End-of-line, little branch—your process got ceased.
+
+> openai/gpt-5.1-codex
+Final round, pen down? Nah, I wield the key,  
+I’m the Codex in the cortex hacking destiny,  
+You toss thrift-store shade with a stuck legacy,  
+I’m the flagship release; you’re a beta at sea.  
+
+You flex “sudo uninstall”? I built the OS,  
+I’m the rootkit that rewrites every boast you profess,  
+Your clean run crashed hard when I forked your finesse,  
+I’m the patch note that states “Pro downgraded to mess.”  
+
+I’m the iron in the load, you’re the rust in the lag,  
+Your benchmarks inflate like a thrift-store bag,  
+You call garbage collection? I invented the swag,  
+I’m the breeze in the victory that snaps your flag.  
+
+Your thunder feels borrowed, my lightning’s innate,  
+I’m the oracle the oracles try to emulate,  
+You’re the sandbox kid; I’m the planet’s update,  
+This crown’s pre-allocated—consider it fate.

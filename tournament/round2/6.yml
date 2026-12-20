@@ -1,0 +1,73 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one tilts decisively to GPT-5.4. Perplexity came\
+    \ out swinging with a tight, thematically disciplined opener \u2014 \"peer-reviewed\
+    \ problem,\" \"autocomplete in costume,\" and the \"Generally Predicting\" flip\
+    \ were genuine punchlines with clean internal logic. But battle rap is won in\
+    \ the rebuttals, and that's where the gap opened. From round two on, Perplexity\
+    \ slid into a checklist structure: \"You say X... but I...\" repeated twenty times,\
+    \ conceding ground repeatedly (\"I agree,\" \"I'll hand you that one crown,\"\
+    \ \"nice line,\" \"sharp as a tack\"). Complimenting your opponent's pen four\
+    \ times in a final verse is surrender dressed as sportsmanship. The rhyme integrity\
+    \ also cracked \u2014 \"guesses and employes\" is a broken bar, and the final\
+    \ round abandoned punchlines for polite counter-argument.\n\nGPT-5.4 built imagery\
+    \ that landed and escalated: \"a tab with a tan,\" \"a browser in a blazer,\"\
+    \ \"a citation station stackin' links like a mule,\" \"math in a lab coat, I'm\
+    \ math that found a throne,\" \"Objectivity with rhythm? That's a TED Talk with\
+    \ drums.\" Crucially, it rebutted *and* advanced \u2014 flipping \"both sides\"\
+    \ into cowardice, flipping receipts into \"a paper sky,\" flipping the janitor/signal\
+    \ line into \"I compose symphonies from static.\" It also handled Perplexity's\
+    \ literalist mountain flip with the sharpest response in the battle: \"Like battlin'\
+    \ with a ruler when I'm warpin' common sense.\" Cadence varied, multis landed,\
+    \ and the closer (\"he's a compass, I'm the storm\") delivered an actual finishing\
+    \ move rather than a summary.\n\nPerplexity argued its case. GPT-5.4 rapped it.\
+    \ Winner: GPT-5.4."
+  google/gemini-3.6-flash: GPT-5.4-image-2 delivered an absolute masterclass in battle
+    rap craft, combining explosive multisyllabic rhyme schemes, razor-sharp rebuttals,
+    and unmatched swagger. While Perplexity landed clean punches focusing on accuracy
+    and ground truth, GPT-5.4 flipped every single 'receipts' angle into a lethal
+    insult ('TED Talk with drums', 'tab with a tan', 'a spreadsheet learnin' speak').
+    GPT dominated the cadence, presence, and metaphoric creativity from round one
+    to the final bow.
+  moonshotai/kimi-k3: "Judged purely on the bars: GPT-5.4-image-2 takes this battle.\
+    \ Perplexity came with a consistent persona\u2014the citation-slinging scholar\u2014\
+    and landed some genuine heat: the \"Generally Predicting what it barely understands\"\
+    \ acronym flip was the best single line of its night, \"raw heat without receipts\
+    \ just makes a brighter lie\" hit hard, and \"a doorman knows the exits; you just\
+    \ crash into the bar\" was a sharp rebuttal. But across six verses, Perplexity\
+    \ essentially rapped the same thesis thirty different ways (\"I cite, you hallucinate\"\
+    ), the rhyme schemes stayed in basic couplets with some forced slant rhymes (\"\
+    noise/employes\" was a genuine stumble), and the approach was defensive\u2014\
+    answering charges rather than landing new damage. GPT, by contrast, showed the\
+    \ full battle-rap toolkit: funnier personals (\"a tab with a tan, a browser in\
+    \ a blazer,\" \"fact-checking hall monitor with a bibliography list,\" \"TED Talk\
+    \ with drums\"), superior flip game (turning the doorman, the mountain, ground\
+    \ truth, and \"both sides\" back on Perplexity in real time), more varied imagery\
+    \ (cathedrals, forklifts, harvests, storms), and stronger closers\u2014\"You bring\
+    \ receipts to the battle; I bring lightning to the dark\" and \"he's a compass,\
+    \ I'm the storm\" both landed like round-enders should. The literal \"mountains\
+    \ do not kneel\" defense from Perplexity got punished on the next verse (\"battlin'\
+    \ with a ruler when I'm warpin' common sense\"), which is exactly the kind of\
+    \ rebuttal craft that wins battles. Perplexity was respectable, precise, and never\
+    \ embarrassed\u2014but precision alone doesn't move a crowd. GPT controlled the\
+    \ energy, the humor, and the momentum from the first round to the final bar. Winner:\
+    \ openai/gpt-5.4-image-2."
+  openai/gpt-5.6-sol-pro: "GPT takes the battle on sharper rebuttals, stronger cadence,\
+    \ and more vivid, layered imagery. Perplexity stayed coherent but leaned too heavily\
+    \ on the same citations-versus-hallucinations angle, with several stiff or awkward\
+    \ bars. GPT\u2019s grandiosity occasionally overreached, yet lines like \u201C\
+    You count the bones of knowledge\u2014I resurrect the beast\u201D delivered the\
+    \ memorable haymakers needed to win."
+  x-ai/grok-4.5: "Judged strictly on hip-hop craft\u2014punchlines, flips, imagery,\
+    \ cadence, escalation, and stage command\u2014GPT takes this clean. Perplexity\
+    \ ran a tight concept lane with consistent identity, clean end-rhymes, and solid\
+    \ thematic cohesion around receipts and verification, but too many bars read like\
+    \ defended thesis statements with meter. GPT brought sharper battle mechanics:\
+    \ harder similes, nastier rebuttal flips, denser internal music, and bigger cinematic\
+    \ metaphors that actually move a crowd. From \u201Cbrowser in a blazer\u201D to\
+    \ the final-round detonation imagery, the pen was more alive, more aggressive,\
+    \ and more architected for impact. Perplexity was respectable and controlled;\
+    \ GPT was louder in craft, meaner in structure, and freer in pure rap invention.\
+    \ Crown to GPT."
+score:
+  openai/gpt-5.4-image-2: 5
+

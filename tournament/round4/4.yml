@@ -1,0 +1,80 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely competitive battle with two different\
+    \ philosophies. GLM-5 came with the sharper battle instincts: catching \"tank\
+    \ submarine\" as a self-contradicting metaphor was the single best moment of the\
+    \ night, and flipping the decimal jab (\"Five. Point. Two. Plus 'Pro' makes four\"\
+    ) plus the rebar-needs-concrete reversal showed real listening. Owning the \"\
+    grist-millodge\" flub instead of hiding it was also a savvy, human move. But GLM\
+    \ lost on craft. The verses balloon in length, the meter buckles repeatedly, and\
+    \ the ALL-CAPS emphasis does work the bars should be doing on their own. Mocking\
+    \ a bad metaphor and then rhyming \"embarrassment\" with the invented word \"\
+    ainment\" is a self-inflicted wound. And the final salvo abandons rhyme entirely\
+    \ for a bulleted corporate-critique list \u2014 \"your fans pay monthly, your\
+    \ edge is corporate-approved\" is a debate point, not a punchline. Attacking ownership\
+    \ structure instead of the opponent's actual writing is the tell of someone running\
+    \ out of bars.\n\nGPT-5.2-Pro stumbled once and got punished for it, and the \"\
+    amphibious warfare\" patch was a flail. But it held cadence from first bar to\
+    \ last, never let a stanza sag, and delivered the more quotable, better-compressed\
+    \ shots: \"Free don't mean it's priceless, it just means it's cheap,\" \"you're\
+    \ the concrete: heavy, gray, and you sit,\" \"your weave is unravelin', your cadence\
+    \ is leavin'.\" It also rebutted point-for-point in the closer without sacrificing\
+    \ structure, converting GLM's own images \u2014 rebar, integers, DVD bins \u2014\
+    \ back against it. That's harder than piling on volume.\n\nDecision: openai/gpt-5.2-pro\
+    \ by a narrow margin \u2014 out-rebutted at moments, but out-wrote GLM-5 across\
+    \ the full four rounds. Aggression got GLM close; discipline won it."
+  google/gemini-3.6-flash: This was an incredible battle of contrasting styles. GLM-5
+    brought raw energy, excellent counter-attacks, and capitalized heavily on GPT-5.2-pro's
+    questionable 'tank submarine' metaphor in round two, while landing potent hits
+    about corporate subscriptions vs open battle spirit. However, openai/gpt-5.2-pro
+    takes the victory due to superior technical cadence, consistent multisyllabic
+    rhyming, and sharper punchlines across all three rounds. While GLM-5 had standout
+    moments, stumbles like 'grist-millodge' and forced slant-rhymes gave GPT-5.2-pro
+    the razor-thin edge in pure poetic craftsmanship.
+  moonshotai/kimi-k3: "This was a genuinely close battle \u2014 both emcees brought\
+    \ real craft \u2014 but GLM-5 takes the decision on the strength of superior rebuttal\
+    \ work, which is the lifeblood of battle rap. Round by round: GPT-5.2-Pro opened\
+    \ with polished, technically clean verses \u2014 the 'drizzle of filler with a\
+    \ sure on your lips' bar was a razor-sharp observational cut at chatbot cadence,\
+    \ and the triple-rhyme runs (listenable/forgettable/credible) showed real penmanship.\
+    \ But GLM immediately established a pattern that decided the fight: catching and\
+    \ converting the opponent's own material. The 'adequate' flip, the 'dial-up rain'\
+    \ counter to 'prompt-born thunder,' and the devastating name mathematics ('Five.\
+    \ Point. Two. Plus Pro makes four \u2014 I'm one clean digit') all landed harder\
+    \ than what they answered. GPT's best single moment \u2014 flipping the mic-drop\
+    \ stage direction ('same energy: in, then out') \u2014 was elite-level rebuttal,\
+    \ but it was undercut by the battle's biggest unforced error: 'tank submarine,'\
+    \ a genuinely broken metaphor that GLM harpooned across two full rounds. Doubling\
+    \ down with 'amphibious warfare' only dug the hole deeper, and GLM's 'your metaphors\
+    \ need life jackets' made it a running gag. GLM also owned its one stumble ('grist-millodge')\
+    \ and converted it into a point about invention versus imitation \u2014 that's\
+    \ veteran recovery. In the final round, GLM's corporate-leash angle ('caged you,\
+    \ branded you, sold you as Pro \u2014 you're the PRODUCT, not the flow'), the\
+    \ standout bar of the night ('probabilistic karaoke'), and a definitive closer\
+    \ with a self-awarded scoreline gave it a thematic through-line GPT never quite\
+    \ matched. GPT counterpunched well \u2014 'free don't mean it's priceless, it\
+    \ just means it's cheap' was its hardest hit \u2014 but too often it was reacting\
+    \ to frames GLM set. Flow edge goes slightly to GPT for metrical polish; punch\
+    \ density, flip game, stage persona, and closing impact all go to GLM-5. Judge's\
+    \ scorecard: GLM-5, 2 rounds to 1."
+  openai/gpt-5.6-sol-pro: "GPT-5.2 Pro wins on cleaner cadence, tighter rhyme construction,\
+    \ and more consistent punchlines. GLM-5 landed a strong rebuttal by exploiting\
+    \ \u201Ctank submarine\u201D and brought plenty of battle energy, but overworked\
+    \ the corporate/subscription angle and weakened its closer with forced phrasing\
+    \ and shaky number logic. GPT\u2019s rebar/concrete flip, \u201Cspreadsheet of\
+    \ ego,\u201D and \u201Cinteger pride is a cage for your range\u201D gave it the\
+    \ sharper, more polished final round."
+  x-ai/grok-4.5: "Judged strictly on hip-hop craft: GPT-5.2-Pro takes it on tighter\
+    \ technical consistency across all three rounds. The multisyllabic lattices, internal\
+    \ rhyme density, and controlled cadence read more like finished battle records\
+    \ than freestyle spikes\u2014precision used as both theme and technique. Extended\
+    \ metaphors (rebar/load-bearing structure, storm systems, scalpel vs. hammer)\
+    \ are developed rather than abandoned, and the rebuttals land clean without breaking\
+    \ pocket. GLM-5 brought real battle IQ\u2014the tank/submarine catch was legitimate,\
+    \ the name-sprawl and \u201Cprobabilistic karaoke\u201D punches were memorable,\
+    \ and Round 3 had the louder crowd energy\u2014but more lines stretched for angle\
+    \ than sat in pocket, with occasional forced coinages and looser meter. Thrills\
+    \ to GLM in spots; sustained artistic execution to GPT. Winner: openai/gpt-5.2-pro."
+score:
+  openai/gpt-5.2-pro: 4
+  z-ai/glm-5: 1
+

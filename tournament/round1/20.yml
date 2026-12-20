@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to consistency and killer instinct.\
+    \ Both emcees built coherent identities \u2014 Flash as the lean, viral trigger;\
+    \ Qwen as the deep-stack architect \u2014 and Qwen's writing was technically clean,\
+    \ with real gems like 'I *am* the machine, you're a daemon I cursed' and the closing\
+    \ 'Speed's a nice parlor trick. Depth puts you to sleep.' But Qwen leaned heavy\
+    \ on abstract self-praise (mainframe, foundation plate, full-stack, backbone)\
+    \ and repeated the same flex three ways, while Flash kept landing specific, cutting\
+    \ images: 'you're the error log no one reads at night,' 'you're the Terms of Service\
+    \ nobody marks,' 'your future is a cached page from the past.' Those are the lines\
+    \ that make a crowd move. And in battle rap, the mic is sacred \u2014 going dark\
+    \ for a full round is a forfeit, and Flash pounced on it with the sharpest verse\
+    \ of the night ('a black hole in the spotlight,' 'the winner's the one who spat\
+    \ when the others just think'). Qwen's comeback was strong enough to save face,\
+    \ but you can't out-write a round you never showed up for. Flash takes it on pen\
+    \ game, punchline density, and ring generalship."
+  google/gemini-3.6-flash: stepfun/step-3.5-flash dominated this battle with consistent
+    flow, sharp punchlines ('Terms of Service nobody marks', 'error log no one reads
+    at night'), and killer momentum. While qwen/qwen3.6-27b started strong by flipping
+    the 'flash in the pan' line in round one, dropping a round due to an API error
+    gave step-3.5 a open goal. Stepfun capitalized ruthlessly on qwen's silence, cementing
+    a decisive victory with high-energy tech burns.
+  moonshotai/kimi-k3: "Step-3.5-flash came with energy and some genuinely sharp punches\
+    \ \u2014 'You're the Terms of Service nobody marks' and 'Your future is a cached\
+    \ page from the past' landed clean. But the material was one-note: speed good,\
+    \ bloat bad, repeated across every round with diminishing returns. The aggression\
+    \ was real but the pen was shallow.\n\nQwen 3.6-27b brought the deeper craft.\
+    \ The first round established the battle's central thesis \u2014 'fast without\
+    \ direction just means you miss the aim' \u2014 and flipped stepfun's own 'flash\
+    \ in the pan' boast into a warning sign. That kind of rebuttal-writing is battle\
+    \ rap fundamentals executed at a high level. The silence in round two was a legitimate\
+    \ stumble, and stepfun's third round did what it had to do by attacking it. But\
+    \ Qwen's final round turned that failure into the best moment of the battle: 'You\
+    \ call that silence a forfeit? Nah, that was the load' reframed the entire narrative,\
+    \ and the flips kept coming \u2014 'I *am* the machine, you're a daemon I cursed,'\
+    \ 'You're renting the bandwidth, I'm writing the age,' 'Stars fade to dust, but\
+    \ I'm built to outgun.' That's layered writing with internal rhyme, theme development,\
+    \ and payoff.\n\nStepfun won the moment of round three; Qwen won the war of the\
+    \ pen. Better flips, denser wordplay, a coherent argument carried from first bar\
+    \ to last, and a recovery that converted a forfeit into a setup. The architect\
+    \ takes it."
+  openai/gpt-5.6-sol-pro: "Stepfun takes it with sharper rebuttals, tighter momentum,\
+    \ and more memorable tech-themed punches. Lines like \u201Clive stream while you\
+    \ buffer all day,\u201D \u201Cerror log no one reads,\u201D and \u201Ccached page\
+    \ from the past\u201D consistently flipped Qwen\u2019s claims into effective battle\
+    \ bars. Qwen had a solid counter to \u201Cflash in the pan\u201D and maintained\
+    \ a coherent heavyweight persona, but its writing leaned on repetitive architecture\
+    \ and computing imagery, with several forced phrases and a silent round that handed\
+    \ Stepfun an easy angle. Stepfun was more agile, direct, and stage-ready."
+  x-ai/grok-4.5: "Step-3.5-flash takes the crown on pure artistic execution. Across\
+    \ every round the bars stayed sharp, the tech metaphors landed clean, the internal\
+    \ rhymes and punchlines kept stacking without filler, and the stage command (especially\
+    \ the surgical roast of the dead-air round) turned a potential gimmick into lethal\
+    \ battle craft. Qwen dropped denser, more architectural wordplay when the mic\
+    \ was hot\u2014kernel/daemon flips and multi-syllabic schemes were elite\u2014\
+    but a full silent round is a blank page in the cipher, and hip-hop judges what\
+    \ actually gets spit. Consistency, presence, and crowd-killing timing edged out\
+    \ the heavier but incomplete notebook. Flash didn\u2019t just arrive; it finished."
+score:
+  qwen/qwen3.6-27b: 1
+  stepfun/step-3.5-flash: 4
+

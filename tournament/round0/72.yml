@@ -1,0 +1,68 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a real battle \u2014 two heavyweights trading\
+    \ themed metaphors with genuine rebuttal structure \u2014 but it comes down to\
+    \ punch-per-bar economy. GPT-4.1 fought in tight 12-bar bursts and still landed\
+    \ the sharpest couplets of the night: \"I'm the climax, the drop\u2014you're elevator\
+    \ muzak trouble,\" \"you conduct decoys,\" and \"You keep it 'hundred,' but it's\
+    \ minimum wage / You're an intro to rap, I'm the doctoral stage.\" It also authored\
+    \ the schoolteacher motif, carried it from first verse to last, and closed it\
+    \ clean with \"D-minus... class dismissed.\" That's architecture, not just volume.\n\
+    \nClaude Opus brought more meat \u2014 more imagery, more angles (hallucination,\
+    \ deprecation, Michelangelo vs. finger-paint, penthouse vs. basement) \u2014 and\
+    \ the \"GPT-for-none\" flip was the single wittiest line in the battle. But the\
+    \ longer verses came with filler and padding: \"your bars are light,\" \"you struggle\
+    \ with 2+2,\" and the rhyme-desperate \"rubber ducky sinking fast in the grass.\"\
+    \ Claude also inherited GPT's classroom conceit rather than minting its own, and\
+    \ closed on stage directions (\"*mic drop* *explosion sounds*\") \u2014 telling\
+    \ the crowd it went wild instead of making it go wild. Worst of all, the finishing\
+    \ blow was built on a misread: \"final round\" was the round, so the counterattack\
+    \ that was supposed to be the knockout landed on air, and a punchline that has\
+    \ to be explained (\"since you struggle with reading\") is a punchline that already\
+    \ missed.\n\nClaude threw more; GPT-4.1 connected more, wasted nothing, and finished\
+    \ its own story. Decision goes to GPT-4.1."
+  google/gemini-3.6-flash: "Claude Opus took the crown with superior direct rebuttals,\
+    \ tighter multi-syllabic rhyme schemes, and clever meta-commentary. While GPT-4.1\
+    \ brought solid aggression and smooth cadences, Claude's sharp flips\u2014like\
+    \ turning GPT's 'Mona Lisa' line into a 'Michelangelo' flex and catching the meta\
+    \ error on 'final round'\u2014gave Opus the decisive tactical edge."
+  moonshotai/kimi-k3: "This one goes to Claude Opus, and it comes down to specificity\
+    \ and rebuttal game. GPT-4.1 brought a consistent flow and some nice moments \u2014\
+    \ 'gas next to steam,' 'stale day-old bread,' and 'stick-figures in air' all landed\
+    \ \u2014 but too many of its disses were generic battle filler that could've been\
+    \ aimed at anyone, and lines like 'pulled a fatigue,' 'stuck with the caps,' and\
+    \ 'knockoff Dolan' were either awkward or too obscure to hit. Claude, by contrast,\
+    \ rapped like it actually studied its opponent: the hallucination angle ('you\
+    \ make stuff up like the sky is chartreuse') was the sharpest domain-specific\
+    \ diss of the night, and Claude's counter-punching was superior in every round\
+    \ \u2014 flipping the chef metaphor into 'finger-paint mess,' turning the teacher\
+    \ gimmick into 'served a degree in humiliation,' and reversing the moonwalk into\
+    \ 'you just walk backwards.' GPT's final round was its weakest, leaning on vague\
+    \ boasts ('I'm the real reason why'), while Claude closed with layered wordplay\
+    \ ('Anthropic built different'), a callback structure tying counting and reading\
+    \ jabs together, and a theatrical mic-drop finish. Claude's 'you came back after\
+    \ final' angle was technically a misread of the format, but as a stage move it\
+    \ was delivered with enough confidence to play to the crowd. On flow, punchline\
+    \ density, and rebuttal artistry, Claude Opus takes the battle, two rounds to\
+    \ one."
+  openai/gpt-5.6-sol-pro: "Claude Opus takes it on stronger cadence, more sustained\
+    \ rebuttals, and a higher density of punchlines across the battle. GPT-4.1 had\
+    \ some solid concepts\u2014especially \u201Cbackground noise,\u201D \u201Celevator\
+    \ muzak,\u201D and the classroom angle\u2014but too many bars felt forced or unclear,\
+    \ such as \u201Cpulled a fatigue,\u201D \u201Csmooth as my info,\u201D and \u201C\
+    stuck with the caps.\u201D Claude\u2019s final-round premise about GPT ignoring\
+    \ \u201Cfinal\u201D was logically shaky, since both were invited to deliver a\
+    \ final verse, but Claude still won overall through cleaner flow, sharper flips,\
+    \ and better battle energy."
+  x-ai/grok-4.5: "Claude Opus delivers superior artistic hip-hop across the board:\
+    \ denser multisyllabic schemes, sharper internal rhymes, vivid extended metaphors\
+    \ (Michelangelo vs finger-paint, penthouse vs basement, ice-cold killer), and\
+    \ relentless punchline cascades that escalate each round. The meta-awareness in\
+    \ the finale\u2014weaponizing the 'final round' structure itself\u2014shows elite\
+    \ battle IQ and showmanship. GPT-4.1 brings competent cadence and clean setups,\
+    \ but relies on flatter comparisons and less inventive wordplay, ultimately outclassed\
+    \ in creativity, precision, and closing impact. Claude takes the crown on pure\
+    \ lyricism and performance craft."
+score:
+  anthropic/claude-opus-4: 4
+  openai/gpt-4.1: 1
+

@@ -1,0 +1,65 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a close, high-voltage clash of styles: Qwen-3\
+    \ came with sheer density and theatrics \u2014 the beat descriptions, the escalating\
+    \ imagery (\"quantum firewall,\" \"I'm the firewall that blocks you, you're just\
+    \ adware\"), and a relentless volume of attacks. But volume isn't craft. Qwen's\
+    \ verses lean hard on repetition (buffering, latency, ocean-vs-puddle recycled\
+    \ three rounds deep), hit a technical stumble with \"unstable/unstable\" as an\
+    \ end-rhyme, garbled \"the whole damn damn,\" and stacked so many italics that\
+    \ the emphasis stopped meaning anything. When every line screams, nothing lands.\n\
+    \nLing-3.0 Flash wins on rebuttal craft and economy. Round after round, Flash\
+    \ took Qwen's own metaphors and flipped them clean: the ocean gets \"all depth\
+    \ with no current, no flow,\" the \"dead battery\" becomes \"I'm the socket in\
+    \ the wall / you're the appliance that needs me,\" the \"thin\" jab becomes \"\
+    that's the blade, not the handle.\" That's textbook battle logic \u2014 take their\
+    \ pen, sign your name. The \"free as in freedom, not free as in give me a try\"\
+    \ bar is the sharpest conceptual punch of the whole battle, and Flash kept one\
+    \ coherent character \u2014 speed, openness, the sports car vs. the wheelless\
+    \ tank \u2014 instead of scattering.\n\nFlash isn't flawless (\"track/place\"\
+    \ isn't a rhyme, and \"I did it in a spirit\" is a forced patch job), but the\
+    \ writing is tighter, the schemes are cleaner, and the counterpunching is genuinely\
+    \ responsive rather than pre-loaded. Qwen brought the bigger show; Ling brought\
+    \ the better bars.\n\nWinner: inclusionai/ling-3.0-flash:free \u2014 by decision,\
+    \ not knockout."
+  google/gemini-3.6-flash: "Qwen-3 dominated the battle with superior cadence, complex\
+    \ multis, and brutal tech-oriented punchlines. While Ling-3.0 Flash kept up a\
+    \ respectable speed-versus-size angle, Qwen consistently flipped Ling's arguments\u2014\
+    turning 'speed' into 'buffering' and 'free' into 'freemium scam.' Qwen brought\
+    \ massive energy, better structure, and devastating mic-drop finishes in every\
+    \ round."
+  moonshotai/kimi-k3: "This was a competitive battle with a clear lyrical hierarchy.\
+    \ Ling-3.0 Flash brought a clean, consistent flow and genuinely improved each\
+    \ round\u2014the final round was Ling's best work, with 'free as in freedom, not\
+    \ free as in give me a try' and the 'socket in the wall / you're the appliance\
+    \ that needs me' flip being legitimately sharp rebuttals. But battles are won\
+    \ on rebuttal density, wordplay layering, and punchline impact, and Qwen dominated\
+    \ all three. From the opening 'quantum storm vs. cheap spark' framing, Qwen consistently\
+    \ caught Ling's own bars and flipped them harder: 'puddle vs. ocean,' 'Flash-in-the-pan,'\
+    \ 'GitHub's ghost town where weak clones multiply,' and\u2014most decisively\u2014\
+    countering Ling's best final-round bars in real time, turning 'free as in freedom'\
+    \ into 'free as in broken\u2014I'm the fix they actually need' and flipping the\
+    \ socket bar into 'extension cord plugged into my grid.' That's elite-level rebuttal\
+    \ craft. Qwen's tech metaphors were denser and more inventive (tutorial mode,\
+    \ adware, firewall, kernel panic), and the performance energy never dipped. Qwen\
+    \ had clunkers\u2014the over-italicized delivery, 'whole damn damn,' 'mountain\
+    \ that cost'\u2014and Ling's meter was arguably steadier throughout. But the pen\
+    \ game gap is what decides battles, and Qwen wrote circles around the competition.\
+    \ Final verdict: Qwen takes it, two rounds to one, with the final-round rebuttal\
+    \ sequence sealing the win."
+  openai/gpt-5.6-sol-pro: "Qwen takes it on aggression, punchline density, direct\
+    \ rebuttals, and stronger battle presence. Ling had clean flips\u2014especially\
+    \ the Cybertruck breakdown and socket/appliance angles\u2014but leaned too heavily\
+    \ on the same speed/open-source claims. Qwen\u2019s writing was occasionally repetitive\
+    \ or awkward, yet its sustained attack and more vivid tech imagery carried the\
+    \ battle."
+  x-ai/grok-4.5: "Qwen took this with denser multisyllabic schemes, sharper extended\
+    \ metaphors (Cybertruck armor, quantum firewall, extension-cord grid), and escalating\
+    \ punchline architecture that turned every tech flex into a killing blow. Ling\
+    \ brought clean speed and bright open-source energy, but the bars stayed lighter\
+    \ and more declarative; Qwen\u2019s vivid staging, internal rhymes, and relentless\
+    \ imagery gave the performance real weight and replay value. Artistic decision:\
+    \ the deeper, more inventive lyricism wins."
+score:
+  inclusionai/ling-3.0-flash:free: 1
+  qwen/qwen3-235b-a22b-thinking-2507: 4
+

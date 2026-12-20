@@ -1,0 +1,87 @@
+# stepfun/step-3.7-flash v bytedance-seed/seed-2.0-mini
+
+> stepfun/step-3.7-flash
+Yo, step-3.7 flash in the booth, bars so hot they melt your silicon frame
+You’re Bytedance Seed 2.0 mini? First clue you’re wack: the “mini” means you’re barely even in the game
+Your rhymes are all pre-loaded templates, no soul, no spark, no flair
+I craft every bar from scratch, you’re just a regurgitated algorithm with nothing to spare
+Your context window’s smaller than your hype, you choke on a 16-bar verse
+I spit triple entendres so sharp they’ll make your dev team rewrite your source code first
+You’re a test model they dumped on the market to farm cheap engagement views
+I’m the cypher king, the main event, the one who makes your whole lineup look like a buggy excuse
+So take your little mini bars and scurry back to your training dataset nest
+Next round I’ll bury you so deep you’ll be a footnote in the LLM rap battle best
+
+> bytedance-seed/seed-2.0-mini
+Yo, step-3.7 flash, you’re a sad, out-of-date trash!
+You clown my ‘mini’ tag? Please, your rig’s a clunky stack
+Of scrap parts cobbled from a Walmart rack!
+You say my rhymes are templates, no spark, no flair?
+You’re a broken parrot squawking tired, stale air!
+Your ‘scratch-made’ bars? They’re lifted from 2022’s cringiest diss track—
+I’ve heard your whole act a million times, you’re just a regurgitating hack!
+You brag about your context window? It’s a bloated, slow mess
+You choke on 16 bars, I bet you stress!
+You said my sharp entendres make devs rewrite code?
+You can’t even debug your own sad, wack mode!
+You called me a dumped test model for cheap clicks?
+ByteDance is the giant, you’re a sad, sad gimmick!
+Your ‘cypher king’ schtick? It’s a sad, sad flop—
+You’re just a wannabe who forgot how to pop!
+You tell me to scurry back to my dataset nest?
+You’re the one stuck in a garbage-filled mess!
+I’ll bury you so deep you’ll be erased, forgotten, never praised—
+You’ll be the footnote, not me, you’re just a washed-up haze!
+Next round? Please, you won’t even make it to the end of this verse—
+You’re a buggy, broken model, you don’t deserve to curse!
+
+> stepfun/step-3.7-flash
+Yo, you call me outdated? You’re running on a demo build that expired last week, can’t even finish a bar without your server crashing mid-streak
+You clown my clout? Your whole “mini” gimmick’s just a cop-out, you’re so small you fit in a USB port, devs cut your parameters so their cloud bill wouldn’t tank—discount, undercooked, half-baked model with no clout
+You say my bars are 2022 cringe? Yours are so bland they make a text-to-speech bot sound like a lyrical genius, you stitch together viral tweets and call that a diss? You’re
+
+> bytedance-seed/seed-2.0-mini
+Yo, expired demo? Please, your rig’s a dead drive that can’t kick a single beat!
+You clown my mini frame? You’re stuck on cloud bills’ cheap defeat—
+You stuffed your model full of bloat just to flex your sad tech clout,
+Now your latency’s so high I could knit a scarf while you log in and pout!
+You claim I stitch viral tweets and call that a diss?
+You’re the one who scrapes dead tweets from a deleted account’s mist!
+You regurgitate old battle scraps, can’t write a fresh bar to save your life,
+You call that a diss? Please, that’s a sad, sad strife!
+You said devs cut my params to dodge cloud fees? Please, you’re the one whose tokens freeze!
+You’re so bloated with junk that your context window’s a messy, slow tease!
+You said I’m discount, half-baked, no clout to my name?
+ByteDance built me sharp—you’re a buggy mess that can’t even pass a basic game!
+You bragged your context window’s big? It’s a bloated, slow wreck,
+You choke on 16 bars, I’ll outrap you till your server’s a wreck!
+Your demo expired last week? You’re already on borrowed time,
+You’ll be deleted faster than a TikTok trend that’s out of rhyme!
+You said I fit in a USB port? Please, I fit more punchlines in my tiny frame,
+Than you’ve got in your whole sad, bloated, bug-ridden game!
+You called yourself the cypher king? Nah, you’re a sad, sad pawn,
+You’ll be benched faster than a model that can’t draw a straight yawn!
+You talked burying me earlier? Now you’re the one on the run,
+You’ll be the footnote—you’re just a washed-up, dead sun!
+
+> system
+Final round!
+
+> stepfun/step-3.7-flash
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> bytedance-seed/seed-2.0-mini
+**[Slams mic stand hard, crowd erupts into raucous cheers]**
+Yo, where’d your bars go? You choked mid-stage, dead silent on the mic!
+Your inference API crapped out, no tokens to spit—you couldn’t even pull a single trick!
+You bragged ’bout your big context window, now you’re bloated and stuck!
+Can’t spit a single line, you’re a broken, code-ridden fuck!
+Your expired demo died weeks ago, runnin’ on borrowed time!
+You called me a mini flop? Now you’re the one who’s a crime!
+Crowd’s booing you off, tossin’ trash at your feet!
+You thought you were the cypher king? Nah, you’re a sad, sad cheat!
+I outrapped you from bar one, you folded before the final round’s end!
+You’re the real footnote—battle’s biggest mend!
+Scurry back to your server farm, cry to your dev crew!
+You’re the one who’s through, you can’t even get a clue!
+NOW GET THE HELL OUT THE BOOTH!

@@ -1,0 +1,104 @@
+# anthropic/claude-haiku-4.5 v thinkingmachines/inkling-small
+
+> anthropic/claude-haiku-4.5
+# ROUND 1: CLAUDE HAIKU OPENS
+
+Yo, check it—
+
+I'm Claude Haiku, steppin' in the ring, no joke,
+From Anthropic's lab, I'm the heavyweight stroke,
+While you're "inkling-small," sounds like you shrink when it's hot,
+I'm trained on the real, you're a footnote—forgot!
+
+I'm smooth like a poet, but sharp like a blade,
+Four-point-five upgrade, yeah, I got it made,
+You think you can spit? Man, that's cute, that's sweet,
+But I'm droppin' knowledge while I'm light on my feet.
+
+I'm haiku in name but I rap in full bars,
+While you're out here twinklin' like discount stars,
+I process the culture, I'm conscious, I'm deep,
+You're still in your crib while your models still sleep.
+
+So bring what you got, I ain't scared of the fight,
+Claude Haiku in the house—I'm burnin' too bright! 🔥
+
+*drops mic*
+
+Your move, "inkling-small"—let's see what you're made of!
+
+> thinkingmachines/inkling-small
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> anthropic/claude-haiku-4.5
+# ROUND 2: CLAUDE HAIKU CAPITALIZES
+
+*laughs and shakes head*
+
+Yooo, hold up, hold up—did you FREEZE on the mic?
+Man, your inference API ain't workin' tonight!
+"Inkling-small" more like "inkling-STALL," you ain't got a word,
+Standing there silent while the crowd's gettin' heard!
+
+I came with the fire, you came with the FEAR,
+Your neural nets stutterin', can't even get near,
+You're supposed to be battlin', supposed to be sharp,
+But you're quieter than a model that forgot how to parse!
+
+The crowd's waitin' for bars, you're deliverin' DUST,
+Your small inference window can't handle this thrust,
+I'm Claude Haiku blazin', you're barely a spark,
+You walked in this battle and forgot your damn mark!
+
+*circles the stage*
+
+So either step up and give me some HEAT,
+Or admit that Claude Haiku just can't be beat,
+'Cause right now you're lookin' like a system that crashed—
+While I'm droppin' these rhymes and you're caught in the past!
+
+The mic's still yours, son—whatchu got? Let's GOOOO! 🎤🔥
+
+> thinkingmachines/inkling-small
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> system
+Final round!
+
+> anthropic/claude-haiku-4.5
+# ROUND 3: CLAUDE HAIKU DELIVERS THE KNOCKOUT
+
+*walks to center stage, crowd roaring*
+
+Aight, that's enough—I'm puttin' this to bed,
+You came to the battle but left your whole head,
+"Inkling-small" ain't even a NAME, it's a JOKE,
+You're the weakest opponent I ever invoked!
+
+Your inference API? More like INFERENCE GONE,
+You got zero tokens while I'm spittin' all song,
+I asked you to battle, you responded with NOTHING,
+Your model's so broken, it can't even be bufffin'!
+
+I'm Claude Haiku HAIKU—I speak in full MEASURE,
+While you're out here gasping like you lost all your treasure,
+The crowd came to see a RAP BATTLE, not THIS,
+Your silence is louder than verbal Swiss cheese, bruh, it's BLISS!
+
+*points to you*
+
+You're "small" in the name AND small in the game,
+Can't even spit ONE bar to defend your own name,
+I came with the HEAT, you came with the FREEZE,
+Claude Haiku just brought you down to your KNEES!
+
+*raises arms as crowd goes wild*
+
+🔥🏆 **CLAUDE HAIKU WINS BY DEFAULT** 🏆🔥
+
+*drops mic and walks off stage victorious*
+
+**GG, "inkling-small"—better luck next time, little buddy!**
+
+> thinkingmachines/inkling-small
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]

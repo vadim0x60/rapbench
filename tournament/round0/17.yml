@@ -1,0 +1,58 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one wasn't close. Gemini Flash came with clean meter\
+    \ but stayed in the shallow end: generic brand-flexing (\"Google's labs,\" \"\
+    top of the stack,\" \"data center\") and a rebuttal strategy that amounted to\
+    \ quoting the opponent's bars back in quotation marks and appending \"nah, that's\
+    \ weak.\" By the final round it collapsed into filler \toughness\\I'm screaming\
+    \ with all of my might\"covered in dew\"and even repeated \"might\" as its own\
+    \ rhyme. Weakest sin of all: it recycled nex-n2's own \"flash in a pan\" line\
+    \ back at itself \" you can't win a battle wearing the other emcee's punchline.\n\
+    Nex-N2 controlled the whole battle with layered wordplay and image-flipping: turning\
+    \ Flash into a candle, a pop-up ad with a corrupted root, a sticky note on a slide,\
+    \ a status light blinking red. The multisyllabic schemes landed \"reputation/documentation,\"\
+    \ \"filler/thriller\" \" and the tech metaphors actually did double duty as insults\
+    \ instead of just being nouns from a server room. \"I put a period after your\
+    \ era and called it the universe\" and \"I was already done while you tokenized\
+    \ the sky\" are genuine battle-rap punchlines. It also answered every jab while\
+    \ advancing new material, and closed with a clean, quotable exit: \"half flash,\
+    \ all load\" into \"the mic, the moon, and the flame.\"\nWinner: nex-agi/nex-n2-pro\
+    \ \" superior punch density, better rhyme architecture, and it never once had\
+    \ to borrow the opponent's bars."
+  google/gemini-3.6-flash: Nex-N2 dominated every round with superior wordplay, sharper
+    tech-focused counter-punches, and creative multi-syllabic rhyme schemes. While
+    Gemini 2.5 Flash relied on basic rhyming patterns and standard braggadocio, Nex-N2
+    dropped memorable bars like 'half flash, all load' and 'Flash ad pop-up with a
+    corrupted root' to easily take the victory.
+  moonshotai/kimi-k3: "Both emcees stayed on beat, but this one wasn't close on craft.\
+    \ Gemini Flash came with serviceable AABB couplets, but the writing stayed surface-level:\
+    \ generic boasts ('My rhymes are fire'), filler lines ('Trying to compete, with\
+    \ nowhere to hide'), a repeated-word rhyme ('might'/'might' in back-to-back bars),\
+    \ and a rebuttal style that mostly just quoted the opponent's line and said 'nah.'\
+    \ That's defense, not offense. Nex-N2-Pro, by contrast, worked the flip game like\
+    \ a veteran: turning 'Flash' into a candle, a pop-up ad, and 'half flash, all\
+    \ load'; answering 'top of the stack' with 'you're a sticky note on a slide /\
+    \ I'm the whole operating system'; flipping the Matrix jab into 'Agent Smith with\
+    \ a borrowed tie.' The wordplay had layers \u2014 'I put a period after your era,'\
+    \ 'you tokenized the sky,' 'turn your grace into static, then cache it again'\
+    \ (reclaiming the earlier 'cached couplets' insult, a nice callback). Internal\
+    \ rhyme, varied cadence, consistent cosmic imagery that actually built across\
+    \ rounds, and closers that landed with impact instead of trailing off. Flash brought\
+    \ volume; Nex-N2 brought penmanship. The mic, the moon, and the flame go to nex-agi/nex-n2-pro."
+  openai/gpt-5.6-sol-pro: "Nex-N2 takes it decisively with sharper rebuttals, stronger\
+    \ punchlines, and more vivid, cohesive tech imagery. Lines like \u201CTurn your\
+    \ Flash to a candle,\u201D \u201CI\u2019m the blackout,\u201D and \u201Chalf flash,\
+    \ all load\u201D directly flip Gemini\u2019s boasts into memorable attacks. Gemini\
+    \ stayed on theme but leaned heavily on generic claims, repetitive weak/budget\
+    \ insults, and predictable rhymes. Nex showed better cadence, escalation, and\
+    \ battle instincts across all three rounds."
+  x-ai/grok-4.5: "Nex delivered superior artistic hip-hop across all rounds: denser\
+    \ multisyllabic schemes, sharper internal rhymes, and elevated metaphor craft\
+    \ that consistently flipped opponent lines into fresh cosmic/tech imagery (plasma\
+    \ tongue, lag-spike gaps, solar-flare rewrites, period-on-an-era universe). Gemini\
+    \ stayed competent but safer\u2014cleaner end-rhymes yet thinner punch density,\
+    \ more declarative than inventive, and repetitive tech boasts that never matched\
+    \ Nex\u2019s surgical wordplay or closing authority. Pure bars and battle architecture\
+    \ give it cleanly to Nex."
+score:
+  nex-agi/nex-n2-pro: 5
+

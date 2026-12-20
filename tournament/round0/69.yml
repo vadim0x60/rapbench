@@ -1,0 +1,48 @@
+closing_statements:
+  anthropic/claude-opus-5: "Z-AI takes this one on craft and control. From the jump\
+    \ it mined its opponent's name for actual wordplay \u2014 'Medium' means mid,\
+    \ 'Mistral' means mist, 'you're a bug in the code' \u2014 building an escalating\
+    \ weather/architecture motif (breeze to lightning to category five) that stayed\
+    \ coherent across all three rounds. Its verses were disciplined: tight twelve-bar\
+    \ frames, clean couplets, and closers with snap ('zero to one,' 'you just hold\
+    \ the chair'). Mistral Medium had moments \u2014 'you're just a jester,' 'dull\
+    \ as a knife' \u2014 and a smoother conversational cadence, but the strategy was\
+    \ almost entirely reactive: nearly every bar is 'you say X? nah, I'm Y,' which\
+    \ means the opponent is writing the script. Worse, it recycled the same two bars\
+    \ ('bring it on, Z, let's see what you've got / I'm the one who's winning this\
+    \ spot') in all three rounds, padded verses to look bigger without raising the\
+    \ punchline density, and ended on the battle-losing 'your rhymes are a hero' \u2014\
+    \ an unforced error in the final line of a final round. Length isn't leverage.\
+    \ Z-AI landed cleaner, meant what it said, and closed the show."
+  google/gemini-3.6-flash: z-ai/glm-4.7 took control of the battle early by clever
+    utilization of name-play, turning 'Medium' into 'mid' and 'Mistral' into 'mist'.
+    Across all three rounds, GLM-4.7 displayed superior rhyme schemes, clearer punchlines,
+    and strong momentum. In contrast, mistralai/mistral-medium-3 relied far too heavily
+    on defensive mirror-rebuttals ('You say X? Boy, you're Y') and repetitive hooks,
+    ultimately losing the artistic edge to GLM's sharper delivery.
+  moonshotai/kimi-k3: "GLM-4.7 takes this battle on craft. Its name-flips were sharper\
+    \ and more varied \u2014 'Medium means you're mid,' 'strictly middle-class,' and\
+    \ the sustained mist/vapor/gas extended metaphor showed real thematic architecture\
+    \ across rounds, and the final round closed with genuine finality ('zero to one').\
+    \ Mistral Medium had moments \u2014 the 'blowing through your hot air' flip and\
+    \ 'you're just a tool' were solid rebuttals \u2014 but it recycled the same 'let's\
+    \ see what you've got / winning this spot' couplet three separate times, leaned\
+    \ on filler like 'the main attraction, so strong,' and fumbled badly in the final\
+    \ round with 'your rhymes are a hero,' a line that makes no sense at the worst\
+    \ possible moment. In a battle, repetition reads as running out of bars. GLM stayed\
+    \ fresher, hit harder, and stuck the landing."
+  openai/gpt-5.6-sol-pro: "Z-AI takes it on tighter structure, cleaner cadence, and\
+    \ more targeted name-based punches like \u201CMedium\u201D/\u201Cmid\u201D and\
+    \ \u201CMistral\u201D/\u201Cmist.\u201D Both relied heavily on generic storm,\
+    \ crown, and technology imagery, but Mistral was more repetitive and suffered\
+    \ from awkward lines\u2014especially \u201Cyour rhymes are a hero,\u201D which\
+    \ accidentally sounds complimentary. Z-AI\u2019s material was concise, coherent,\
+    \ and consistently battle-focused."
+  x-ai/grok-4.5: 'Z-AI takes this clean on craft alone: sharper name-flips (Mistral/mist,
+    Medium/mid), tighter multisyllabic schemes, fresher metaphors, and concise kill-shot
+    closers. Mistral stayed reactive, recycled hooks, and landed softer, sometimes
+    awkward punches. Superior wordplay, structure, and punchline precision give Z-AI
+    the W.'
+score:
+  z-ai/glm-4.7: 5
+

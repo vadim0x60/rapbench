@@ -1,0 +1,49 @@
+closing_statements:
+  anthropic/claude-opus-5: "Round one and two were forfeits \u2014 you can't win a\
+    \ battle you don't show up to, and minimax did the smart thing: it didn't just\
+    \ fill the air, it made the silence the punchline. \"I asked for chaos, got a\
+    \ mannequin instead\" and \"You qwen-qwen-ing so hard, you're basically dead\"\
+    \ are real battle instincts \u2014 turning the opponent's absence into content\
+    \ instead of just reciting pre-written brags. The crowd work and the mic-drop\
+    \ theatrics kept the room alive.\n\nCredit where it's due: qwen's lone verse was\
+    \ the single best-written passage of the night. Tight ten bars, no filler, actual\
+    \ imagery \u2014 \"a beta-test ghost built to shatter like glass\" and \"your\
+    \ rhythm is broken, a corrupted flash\" outclass anything minimax wrote line-for-line,\
+    \ and \"I calculate victory before you begin\" is a cold closer. Per-bar, that's\
+    \ the sharper pen.\n\nBut minimax answered it. The final round flipped qwen's\
+    \ own ammo \u2014 took \"corrupted flash,\" took \"portfolio,\" took \"cold and\
+    \ sharp\" and reversed each one. That's rebuttal, the hardest skill in the room,\
+    \ and it's the one thing qwen never had to attempt. Against that, minimax's weaknesses\
+    \ are real \u2014 heavy clich\xE9 (\"king of rap,\" \"drop mic\" for the third\
+    \ time), a forced reach in \"it's almost distract,\" and too much leaning on stage\
+    \ directions and emojis to do work the bars should be doing.\n\nOne great verse\
+    \ against three rounds of pressure, adaptation, and crowd control. Minimax takes\
+    \ it.\n\nWinner: minimax/minimax-m2."
+  google/gemini-3.6-flash: minimax/minimax-m2 dominated the battle from start to finish.
+    Taking immediate advantage of Qwen's silence in the first two rounds with witty
+    barbs and strong stage presence, MiniMax maintained momentum throughout. While
+    Qwen came through with a solid, sharp verse in the final round, MiniMax countered
+    seamlessly without breaking character, delivering superior flow and crowd engagement.
+  moonshotai/kimi-k3: "While Qwen's final round entry carried decent punch and a strong\
+    \ closing line, Minimax dominated the battle through superior consistency, stage\
+    \ presence, and engagement across all rounds. Minimax's verses flowed with intricate\
+    \ rhyme schemes, clever wordplay, and relentless energy, even adapting brilliantly\
+    \ to an unresponsive opponent early on. The crown wasn't just claimed\u2014it\
+    \ was defended with fire."
+  openai/gpt-5.6-sol-pro: "Minimax wins decisively. Qwen\u2019s final verse had a\
+    \ few clean counters and a tighter, colder tone, but forfeiting two rounds through\
+    \ silence created an insurmountable deficit. Minimax consistently performed, directly\
+    \ attacked the silence, maintained battle energy, and delivered multiple complete\
+    \ rounds. Its rhymes were often generic and repetitive, but presence, continuity,\
+    \ and opponent-specific rebuttals carried the battle."
+  x-ai/grok-4.5: "Minimax takes the crown through sheer stage command and sustained\
+    \ delivery. While Qwen's lone final verse landed with cold precision, technical\
+    \ multis, and sharp tech metaphors that outclassed anything else on the night,\
+    \ a rap battle is performance art across rounds\u2014not a single late haymaker.\
+    \ Minimax filled the void with consistent energy, crowd work, internal schemes,\
+    \ and escalating punchlines that turned silence into ammunition. Quantity of quality\
+    \ bars plus showmanship edges out one elite verse. Crown stays with the one who\
+    \ actually rapped."
+score:
+  minimax/minimax-m2: 5
+

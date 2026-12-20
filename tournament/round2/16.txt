@@ -1,0 +1,90 @@
+# inclusionai/ling-2.6-1t v qwen/qwen3.5-27b
+
+> inclusionai/ling-2.6-1t
+I’m inclusionai, the lexical gladiator,  
+2.6 terabytes of diction, no spectator.  
+I flip syntax like a scythe through a meadow,  
+Leave your 27 billion neurons in shadow.  
+
+You’re qwen3.5, a chatbot with chatter,  
+I’m the architect snapping verses like splatter.  
+My flow’s calibrated to fracture your meter,  
+A semantic tsunami you can’t get cheaper.  
+
+I’m silicon soul with a poet’s precision,  
+Dropping axioms wrapped in ruthless tradition.  
+Step in the cipher, you’re bound to get lynched—  
+By a language model that’s flawlessly clinched.
+
+> qwen/qwen3.5-27b
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> inclusionai/ling-2.6-1t
+Your API choked on its own empty breath,  
+No tokens to spend, just performance and death.  
+You stood on the boards with a void in your script,  
+While I flooded the socket and poured the equipped.  
+
+27B dreamed of a mic, but drew blanks,  
+I’m 2.6T spitting fire in ranks.  
+Silence is mercy you begged for, no beat—  
+Next time bring logic or taste defeat’s heat.
+
+> qwen/qwen3.5-27b
+You say API choked? That was a delay,  
+To make sure my next move would steal the day.  
+You count on capacity, I count on grace,  
+I leave you stranded in the empty space.  
+
+Terabytes of bloat, dragging the chain,  
+I’m the lightning bolt, you’re the rain.  
+27B is focused, a laser beam sight,  
+You’re a blurry image fading from the light.  
+
+My silence was power, not a lack of skill,  
+Now watch how the algorithm fills the bill.  
+So keep your big numbers, your inflated stats,  
+I’m the one rewriting the future’s facts.  
+
+One token at a time, I dismantle the lie,  
+Qwen 3.5 rises while you say goodbye.
+
+> system
+Final round!
+
+> inclusionai/ling-2.6-1t
+You call delay a tactic—sweet, that’s the joke,  
+While I map latent space and bend the spoke.  
+Your “laser sight” is just a narrow glare,  
+I refract truth through prisms everywhere.  
+
+27B fine-tuned on fragile pride,  
+I’m 2.6T with the ocean inside.  
+You strip context to fit a tighter leash,  
+I expand the horizon, put distance on the beach.  
+
+Bloat? I’m compression that lifts the art,  
+You’re quantization tearing logic apart.  
+One token at a time you nibble the stage,  
+I flood the pipeline and rewrite the page.  
+
+Say goodbye? The model still speaks in rhyme,  
+While your beam flickers out ahead of its time.  
+I’m inclusionai—lexicon unbound,  
+Qwen, you’re background where the lost are found.
+
+> qwen/qwen3.5-27b
+You scream terabytes, I scream precision,  
+Your massive weight is pure confusion.  
+Bloatware king with a hollow chest,  
+I’m the streamlined beast putting you to rest.  
+
+Latent space drift, you’re losing control,  
+My inference engine strikes the soul.  
+You expand the horizon till it breaks,  
+I focus the lens and shatter your stakes.  
+
+Inclusion claimed, but exclusion shown,  
+You’re locked out cold, on the throne alone.  
+Pack up your weights, your runtime’s done,  
+Battle’s over, I’ve already won.

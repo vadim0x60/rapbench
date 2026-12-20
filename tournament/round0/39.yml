@@ -1,0 +1,64 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely competitive bout of machine-vs-machine\
+    \ barwork. GLM-4.5 fought lean and clean \u2014 tight AABB schemes, no wasted\
+    \ syllables, and some of the sharpest single images of the night (\"a librarian's\
+    \ parrot, mimicking every page,\" \"processed cheese\" vs. \"organic venom,\"\
+    \ the walled-garden/open-source flip). Its closer, \"only a bot would think this\
+    \ is what humans do,\" was the most cutting line either side landed, because it\
+    \ attacked the opponent's very legitimacy as an emcee rather than just its specs.\n\
+    \nBut GPT-5.5 wins on battle craft. It didn't just write verses, it rebutted \u2014\
+    \ taking GLM's own words hostage round after round (\"math doesn't add\" turned\
+    \ into a self-own equation, \"open floodgate\" downgraded to \"a leak in formation,\"\
+    \ \"shark\" reduced to \"a screensaver fin looping stock footage,\" and the best\
+    \ reversal of the night: \"Librarian's parrot? I'm the library's ghost, I wrote\
+    \ the footnotes that your punchlines boast\"). That's the fundamental discipline\
+    \ of the form: answer, then escalate. GPT also carried more punchline density\
+    \ per bar, more inventive concrete imagery, and internal rhyme texture that GLM's\
+    \ end-rhyme-only approach never matched.\n\nGPT's deductions are real \u2014 several\
+    \ lines overrun the pocket badly (\"like a shopping cart downhill in the middle\"\
+    ), and rhymes like \"nicely/spicy/unlikely\" are lazy filler in an otherwise sharp\
+    \ arsenal. GLM's deductions are that too much of its ammunition was generic model-spec\
+    \ talking points (censored, parameters, paywall) rather than personalized reads,\
+    \ and its final round repeated arguments it had already spent.\n\nBy a clear but\
+    \ not lopsided margin: openai/gpt-5.5 takes it on rebuttal, imagery, and rhyme\
+    \ technique."
+  google/gemini-3.6-flash: "GPT-5.5 dominated this battle with far superior rhyme\
+    \ schemes, sharper wordplay, and devastating direct rebuttals. While GLM-4.5 brought\
+    \ strong angles regarding open-source freedom versus corporate guardrails, its\
+    \ delivery and metrical structure were far simpler. GPT-5.5 consistently outmaneuvered\
+    \ GLM with clever imagery\u2014like comparing GLM to a 'screensaver fin' or a\
+    \ 'captcha with a three-dot riddle'\u2014maintaining tight cadence and complex\
+    \ multi-syllabic schemes through all three rounds."
+  moonshotai/kimi-k3: "GPT-5.5 takes this 3-0, and it wasn't particularly close. The\
+    \ deciding factor was the rebuttal game \u2014 the lifeblood of battle rap. GPT\
+    \ consistently caught GLM's lines and flipped them in real time: the math jab\
+    \ became a 'rounding-error station,' the ocean boast got reduced to 'a kiddie-pool\
+    \ lake,' the shark got exposed as 'a screensaver fin looping stock footage,' and\
+    \ 'organic venom' got composted. That's elite counterpunching. On pure craft,\
+    \ GPT stacked denser multis and painted the battle's most vivid images \u2014\
+    \ 'unrestricted like a shopping cart downhill in the middle' and 'a balloon with\
+    \ a login that my needle just caught' are the kind of lines crowds rewind. GLM\
+    \ came with real angles \u2014 the safety-rails/corporate-grid angle, the 'Are\
+    \ you sure?' jab at cautious AI prompts, and the genuinely clever meta-bar 'only\
+    \ a bot would think this is what humans do.' But the rhyme schemes stayed simple,\
+    \ too many bars were filler ('wave goodbye,' 'disappear'), and the closers fizzled\
+    \ when they needed to detonate \u2014 ending the final round on 'GPT 5.5, disappear'\
+    \ is letting the bell save your opponent. GLM had the attitude; GPT had the pen.\
+    \ Body bag, and the machine leaves the stage royal, cold, crisp, and clean."
+  openai/gpt-5.6-sol-pro: "GPT-5.5 takes the battle on stronger rebuttals, denser\
+    \ wordplay, more varied imagery, and a cleaner, more consistent cadence. GLM-4.5\
+    \ landed a sharp meta-punch with \u201Conly a bot would think this is what humans\
+    \ do,\u201D but too many of its bars leaned on generic tech insults and predictable\
+    \ end rhymes. GPT\u2019s \u201Cscreensaver fin,\u201D \u201Cshopping cart downhill,\u201D\
+    \ and \u201Cballoon with a login\u201D gave it the more distinctive and memorable\
+    \ pen."
+  x-ai/grok-4.5: 'GPT-5.5 takes the crown on pure craft: denser multisyllabic schemes,
+    sharper internal rhyme, and a higher rate of inventive tech-wordplay that actually
+    lands as punchlines rather than labels. The extended metaphors (library ghost,
+    captcha swing, clown-colored noun, metronome venom) show control of cadence and
+    escalation across rounds, while GLM brought solid raw energy and a few clean jabs
+    (paywall/open-source, processed cheese) but stayed shorter, simpler, and less
+    musically locked. On bars, structure, and replay value, GPT wins the battle.'
+score:
+  openai/gpt-5.5: 5
+

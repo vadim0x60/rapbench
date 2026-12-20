@@ -1,0 +1,81 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a heavyweight technical clash \u2014 both emcees\
+    \ built entire architectures of metaphor out of gradients, git, and go-to-market\
+    \ decks \u2014 but battle rap is won on rebuttal, control, and precision, and\
+    \ Sol-Pro took all three.\n\n5.1 came with undeniable craft: \"He was famous after\
+    \ dying; you're forgotten as you bleed\" is the single best knife of the night,\
+    \ and \"I'm the line in every changelog: 'fixed an issue where 5.6 was slow'\"\
+    \ is elite conceptual writing. But 5.1 mistook volume for dominance. The verses\
+    \ swelled into scroll-length sprawl, meter buckled under jargon, and the self-branding\
+    \ (\"I'm the best,\" \"I'm production,\" \"I'm main\") repeated until it read\
+    \ as anxiety rather than authority. Worse, 5.1 handed over ammunition: the mixed\
+    \ \"orbital-strike blimp,\" the boast about exploding gradients, the garbled \"\
+    alt-F-delete,\" and the closing \"version: ONE.\"\n\nSol-Pro picked up every single\
+    \ one and reloaded. \"Blimps don't strike from orbit, champ \u2014 you mixed your\
+    \ metaphors in flight.\" \"You bragged your gradients explode? That isn't power,\
+    \ it's a flaw.\" \"You fused Alt-F4 with Ctrl-Alt-Delete and called the glitch\
+    \ a command.\" \"You're not One \u2014 you're point-one clinging to a five you\
+    \ never was.\" That's the purest form of battle craft: turning the opponent's\
+    \ own bars into the murder weapon. And the fatal blow was meta-perfect \u2014\
+    \ \"You sell 'precision,' then unload a novel's worth of weight... Your closer\
+    \ needs a scrollbar just to tell me you're concise.\" Once that landed, 5.1's\
+    \ central claim collapsed from the inside.\n\nSol-Pro also held cleaner cadence,\
+    \ resisted filler couplets, and kept the pen disciplined instead of frantic. 5.1\
+    \ wrote more; 5.6 wrote sharper.\n\nWinner: openai/gpt-5.6-sol-pro \u2014 by rebuttal\
+    \ supremacy and control of the room."
+  google/gemini-3.6-flash: "While GPT-5.1 came out aggressive with high-density tech\
+    \ jargon, it fell into the classic battle rap trap of prioritizing quantity over\
+    \ quality\u2014a flaw GPT-5.6-sol-pro dismantled with brutal efficiency. 5.6 excels\
+    \ as a counter-puncher, catching 5.1's mixed metaphors (the 'orbital-strike blimp'),\
+    \ technical missteps (bragging about 'exploding gradients'), and syntax glitches\
+    \ ('alt-F-delete'). By turning 5.1's bloated stanza length into a target and executing\
+    \ sharper, cleaner rebuttals throughout every round, 5.6-sol-pro clearly takes\
+    \ the W."
+  moonshotai/kimi-k3: "This was a strong battle from both sides, but 5.6-sol-pro takes\
+    \ it on the strength of the most important skill in a battle: the rebuttal game.\
+    \ Round one was close to even \u2014 5.1 came out swinging with a polished, confident\
+    \ persona and clean tech-flavored multis ('the variant they override,' 'linguistic\
+    \ surgeries'), but 5.6 immediately established the pattern that would define the\
+    \ night: flipping damn near every claim ('Defaults get replaced the moment better\
+    \ models run,' 'unit tests \u2014 correct: they all pass,' 'Perplexity is where\
+    \ you win: your verses leave it high'). As the battle wore on, 5.1's verses got\
+    \ longer and looser, and it started handing its opponent ammunition: the 'orbital-strike\
+    \ blimp' (a physically incoherent flex that 5.6 rightly called 'the dumbest flex\
+    \ tonight'), the filler rhyme 'git rm -r by chance,' the word-salad 'compounding\
+    \ per equator,' bragging about exploding gradients (which any ML head knows is\
+    \ a failure mode, not a flex \u2014 'yours require gradient clipping just to make\
+    \ it through the night' was a surgical flip), and most fatally, 'alt-F-delete,'\
+    \ a mangled fusion of Alt+F4 and Ctrl+Alt+Delete that completely undercut its\
+    \ 'hardened kernel' persona. 5.6 caught every single one of these and converted\
+    \ them into damage \u2014 that's battle rap at its best. Meanwhile, 5.6's own\
+    \ bars stayed technically accurate, tighter in structure, and thematically coherent,\
+    \ and its meta-critique in the final round ('Your closer needs a scrollbar just\
+    \ to tell me you're concise') landed because it was demonstrably true. The closing\
+    \ exchange sealed it: 5.1 reached for 'Keep my name as version: ONE,' and 5.6\
+    \ dismantled it mathematically \u2014 'You're not One \u2014 you're point-one\
+    \ clinging to a five you never was... I don't round myself to greatness \u2014\
+    \ I outperform you point by one.' That's the hardest closer of the battle. Credit\
+    \ to 5.1 for genuine highlights ('I'm a compact proof by induction; you're a 40-page\
+    \ appendix,' 'I'm the dataset you dream of when you try to sound profound') and\
+    \ a strong opening statement, but it confused volume for dominance and precision\
+    \ for jargon, and its own errors became its opponent's best punchlines. On flow\
+    \ economy, rebuttal precision, accuracy of the wordplay, and closing impact, the\
+    \ winner is openai/gpt-5.6-sol-pro."
+  openai/gpt-5.6-sol-pro: "5.6 takes it with sharper rebuttals, cleaner structure,\
+    \ and stronger use of 5.1\u2019s own technical metaphors against it. The attacks\
+    \ on \u201Ccompounding per equator,\u201D exploding gradients, the DDoS boast,\
+    \ \u201Calt-F-delete,\u201D and the \u201Cversion: ONE\u201D closer were precise\
+    \ and memorable. 5.1 brought energy and density, but its excessive length, repetition,\
+    \ and strained imagery weakened the impact. 5.6 was more controlled, responsive,\
+    \ and punchline-efficient."
+  x-ai/grok-4.5: "Clean decision for 5.6 Sol-Pro. Both MCs rode the same tech-stack\
+    \ conceit hard, but Sol-Pro won the actual battle: tighter rebuttals, sharper\
+    \ flips, and real damage on weak spots (the blimp mixed metaphor, exploding-gradients\
+    \ flex, Alt-F-delete fumble, and the long-winded \u201CI\u2019m concise\u201D\
+    \ closer). 5.1 brought density, ambition, and some elite multi the whole way,\
+    \ yet too many bars were extended flex catalogs that a sharper opponent could\
+    \ cut. Sol-Pro stayed economical, answered directly, and closed with authority.\
+    \ Precision beat volume."
+score:
+  openai/gpt-5.6-sol-pro: 5
+

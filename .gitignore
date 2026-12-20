@@ -2,4 +2,4 @@
 .snakemake
 __pycache__
 .envrc
-tournament
+tournament/round*/*.suno/

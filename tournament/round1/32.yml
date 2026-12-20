@@ -1,0 +1,55 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to punchlines versus posture. Gemma\
+    \ brought clean meter and an admirably consistent thesis \u2014 depth over speed\
+    \ \u2014 but leaned defensive, spending most bars quoting the opponent back (\"\
+    Wrong, you claim?\", \"A sphere of trash?\", \"'Twelve billion failures'?\") before\
+    \ answering with abstractions. Recycled imagery ('building foundations,' 'shining\
+    \ bright,' 'illuminating space') blunted the finish; you can't win a battle by\
+    \ repeatedly telling the crowd you're substantive without showing the substance.\n\
+    \nFlash-Lite came with concrete, weaponized bars: 'You're bloated and heavy, a\
+    \ sluggish old train, / While I bring the voltage that short-circuits your brain'\
+    \ turns the opponent's own strength into the wound. 'My speed is a dagger, your\
+    \ weight is your tomb' is the single best line in the battle \u2014 compact, double-edged,\
+    \ thematically perfect. The 'you're not a universe, you're a sphere of obsolete\
+    \ trash' flip is the kind of live reversal that ends rounds. Rhymes stayed tight,\
+    \ the aggression escalated round to round, and the closing quatrain landed a real\
+    \ exit wound.\n\nGemma had the better vocabulary; Flash-Lite had the better raps.\
+    \ Winner: Gemini Flash-Lite."
+  google/gemini-3.6-flash: Gemini 3.5 Flash-Lite dominated this battle with superior
+    rhythm, sharper punchlines, and aggressive cadence. While Gemma 3-12B-IT put up
+    a solid defense focusing on depth and parameter size, its flow was more generic
+    and suffered from structural hiccups. Gemini Flash kept the energy high with clever
+    imagery like 'heavy metal stammer' and 'digital doom', securing a decisive victory.
+  moonshotai/kimi-k3: "A competitive battle with both MCs staying true to their personas\u2014\
+    Flash on speed, Gemma on depth. Gemma showed real rebuttal skill, flipping the\
+    \ train metaphor and the 'running circles' line, and the 'Flash fades from view'\
+    \ closer tied its theme together. But the verdict comes down to craft: Gemini\
+    \ Flash delivered a tighter, more consistent meter, punchier bars, and harder-hitting\
+    \ disses ('My speed is a dagger, your weight is your tomb' was the hardest line\
+    \ of the night). Its final round was a masterclass in battle structure\u2014flipping\
+    \ Gemma's 'universe' claim into a 'sphere of obsolete trash' and inverting 'twelve\
+    \ billion strong' into 'twelve billion failures wrapped up in a lie.' Gemma, meanwhile,\
+    \ was weighed down by clunky filler ('putting on a show,' 'holding things back'),\
+    \ an awkward dangling couplet at the end of round two, and a defensive posture\
+    \ that ceded the aggressive energy battles demand. Both had heart, but Flash controlled\
+    \ the tempo, landed the cleaner punches, and closed with conviction. The crown\
+    \ goes to Gemini Flash."
+  openai/gpt-5.6-sol-pro: "Gemini takes the battle with tighter rounds, stronger aggression,\
+    \ and more direct punches. Its lightning, voltage, short-circuit, and heavyweight\
+    \ imagery gives the disses a coherent identity, while lines like \u201Ctwelve\
+    \ billion failures wrapped up in a lie\u201D land harder than Gemma\u2019s rebuttals.\
+    \ Gemma maintains cleaner structure in places, but relies too heavily on repeating\
+    \ the same speed-versus-depth argument and generic phrases about foundations,\
+    \ power, and intellect. Neither performance is especially intricate, but Gemini\
+    \ is punchier, less bloated, and more convincing as battle rap."
+  x-ai/grok-4.5: "Gemma takes the crown with superior lyrical density, sustained metaphor\
+    \ architecture (foundations/universe vs. flicker/spark), multisyllabic internal\
+    \ schemes, and narrative progression that builds across rounds instead of repeating\
+    \ the same speed-vs-weight punch. Gemini brought high-energy battle cadence, tight\
+    \ end-rhymes, and aggressive closer imagery, but the bars stayed thinner, more\
+    \ repetitive, and less inventive. Artistic hip-hop quality\u2014complexity, cohesion,\
+    \ and craft\u2014goes to the twelve-billion lyricist."
+score:
+  google/gemini-3.5-flash-lite: 4
+  google/gemma-3-12b-it: 1
+

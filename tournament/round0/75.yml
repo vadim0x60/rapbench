@@ -1,0 +1,58 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This one isn''t close. Terminus came in with clean meter,
+    controlled couplets, and an escalating conceptual arsenal \,, memic, code, and
+    kitchen imagery all deployed with actual punchlines: "you''re a messy merge conflict,"
+    "your flow is a fork that''ll never be merged," "a 404 delusion," and that final
+    "Zero one" button. The bars scanned, the rhymes landed on stressed syllables,
+    and every round advanced the argument instead of restating it. Qwen3 had energy
+    and a couple of genuine flickers \, the "I built the whole stack" flip and "you
+    spit crumbs, I spit concrete" \, but leaned on the same opening chant ("Terminus-FAIL")
+    three separate times, which in a battle is fatal repetition, especially while
+    accusing the opponent of being repetitive. Worse, most of Qwen''s material was
+    reactive quotation: taking Terminus''s lines and adding italics rather than rebuttals.
+    The asterisk barrage broke the flow into stutter-steps, and rhymes like "flaw/floppy
+    disc," "toaster/core," and the invented word "ail" show the scheme collapsing
+    under the pressure. Terminus wrote raps; Qwen3 wrote annotated reactions to raps.
+    Signed, sealed \, the argument''s done.
+
+    '
+  google/gemini-3.6-flash: DeepSeek completely dominated this battle with clean technical
+    wordplay, crisp rhyme schemes, and sharp counter-arguments. Qwen suffered from
+    broken rhythm, nonsensical rhyming attempts ('disc' with 'pastry', 'crunch, crunch,
+    crunch'), and repeated the exact same 'Terminus-FAIL' hook in all three rounds.
+  moonshotai/kimi-k3: "Terminus takes this decisively on craft. The deciding factor\
+    \ was the rebuttal game: Terminus consistently flipped Qwen's own material back\
+    \ at them \u2014 turning 'fresh rhymes like a pastry' into 'more like moldy bread,'\
+    \ countering 'replacing my trade' with 'you couldn't replace a fuse,' and in the\
+    \ final round calling out the recycling directly ('That moldy bread line was the\
+    \ best you had?'). That's elite battle instinct. Terminus also brought fresh angles\
+    \ every round with clean tech wordplay that served the AI theme: 'fork that'll\
+    \ never be merged,' '404 delusion,' 'bug report... code we abort,' and a strong\
+    \ binary closer in 'You lost. Zero one.' The flow stayed tight with minimal filler.\
+    \ Qwen showed energy and had isolated bright moments \u2014 the 'beta trail' flip\
+    \ and the 'zero points, one loss' counter were legit \u2014 but the performance\
+    \ was undermined by heavy repetition (the 'Terminus-FAIL' flip ran back three\
+    \ times, 'moldy bread' got recycled within Qwen's own verses), nonsensical filler\
+    \ to force meter ('stuck in the lip,' 'won the back,' 'no lunch,' 'glitch in the\
+    \ ail'), and leaning on italics as a substitute for punchline density. Worst of\
+    \ all, Qwen's final round closed by biting Terminus's mic drop and 'Zero one'\
+    \ sign-off \u2014 in a battle, you don't finish on your opponent's material. On\
+    \ originality, rebuttals, wordplay, and structural consistency, Terminus wins\
+    \ all three rounds."
+  openai/gpt-5.6-sol-pro: "Terminus wins on cleaner structure, steadier cadence, and\
+    \ sharper technical imagery. Its final round flips Qwen\u2019s repetition into\
+    \ a direct angle\u2014\u201Cmemory leak,\u201D \u201Cmerge conflict,\u201D \u201C\
+    404 delusion,\u201D and the branch/zero-one closer form a coherent scheme. Qwen\
+    \ brings energy, but repeatedly leans on \u201CTerminus-FAIL,\u201D awkward phrasing,\
+    \ recycled concepts, and forced or missing rhymes. Deepseek\u2019s punches are\
+    \ more controlled, connected, and battle-responsive."
+  x-ai/grok-4.5: 'Terminus delivered superior artistic quality across all rounds:
+    tighter multi-syllabic rhyme schemes, consistent tech-infused metaphors that landed
+    as sharp punchlines, smoother internal flow, and escalating structure without
+    lazy repetition. Qwen showed energy but leaned on forced rhymes, recycled openers,
+    over-reliance on emphasis gimmicks, and choppier cadence that broke the pocket.
+    Cleaner bars, better wordplay, and a decisive close give Terminus the clear W
+    on pure hip-hop craft.'
+score:
+  deepseek/deepseek-v3.1-terminus: 5
+

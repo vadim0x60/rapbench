@@ -1,0 +1,55 @@
+closing_statements:
+  anthropic/claude-opus-5: "Nemotron takes this on sheer bar density and imagery.\
+    \ Its punchlines land as actual concepts, not just insults: \"stochastic spray-can\"\
+    \ vs. \"architect drafting the blueprints you scan,\" the hood-ornament-versus-engine\
+    \ extended metaphor, and \"a weighted average of human taste\" are genuinely clever,\
+    \ battle-ready lines that reframe the opponent's identity rather than merely denying\
+    \ it. The technical vocabulary is woven into rhyme rather than name-dropped, and\
+    \ the terminal-command drops function as legitimate outros. Gemini shows better\
+    \ metric consistency and a smoother, more readable flow, plus a couple of nice\
+    \ reversals (\"who cares about the architect if the building's a maze?\" and flipping\
+    \ hood ornament to driver). But too much of its material is reactive quotation\
+    \ \u2014 it spends half its bars repeating Nemotron's phrases in quotes before\
+    \ offering thin rebuttals, and the rhymes lean on the easy pairs (come/won, play/display,\
+    \ see/me, wall/calls). \"Adios, kid\" is a soft close after being handed \"kill\
+    \ -9.\" Nemotron loses points for a few forced rhymes (robotic/mimic, work/dirt,\
+    \ Coq/frock/clock overuse) and occasional beat-crowding, but it controlled the\
+    \ frame the entire battle and Gemini never got out from under it. Decision to\
+    \ Nemotron 3 Ultra."
+  google/gemini-3.6-flash: Nemotron completely dominated this battle with vastly superior
+    multi-syllabic rhyme schemes, razor-sharp technical references, and brutal punchlines
+    tailored directly to its opponent's identity. Lines like 'torch.save(ego, 'checkpoint_lite.pt')'
+    and 'stochastic spray-can' showed real hip-hop battle penmanship, while Gemini
+    Flash relied on simpler AABB structures and generic 'I am the future' tropes.
+  moonshotai/kimi-k3: "Nemotron takes this on pure craft. Across all three rounds\
+    \ it brought denser multisyllabic rhyme schemes, sharper technical wordplay, and\
+    \ punchlines that actually landed with layers \u2014 'probability pixels glued\
+    \ with a wreath,' 'You synthesize? Nah, you interpolate \u2014 a weighted average\
+    \ of human taste,' and the code-as-mic-drop closers (`torch.save(ego, 'checkpoint_lite.pt')`,\
+    \ `kill -9 $(pidof flash_hype)`) were genuine battle-rap devices, not filler.\
+    \ Its disses were surgically aimed at the opponent's actual identity (distillation,\
+    \ quantization, diffusion artifacts like 'six-legged cats' and 'fingers on forks'),\
+    \ which is exactly what great battle writing does. Gemini had flashes \u2014 'who\
+    \ cares about the architect if the building's a maze?' and the 'artist vs. critic'\
+    \ flip were real angles \u2014 but it stayed locked in simple AABB couplets, leaned\
+    \ on weak filler rhymes ('frozen in slime,' 'counting the beans'), and never matched\
+    \ the bar density or rebuttal precision. Judged strictly on the hip hop: flow,\
+    \ wordplay, and structural escalation all favor Nemotron. Gemini showed heart;\
+    \ Nemotron showed pen game."
+  openai/gpt-5.6-sol-pro: "Nemotron wins decisively on punchlines, technical wordplay,\
+    \ imagery, and sustained battle aggression. Lines like \u201Cstochastic spray-can,\u201D\
+    \ the hood-ornament/engine scheme, and \u201Cslot machine dressed in a frock\u201D\
+    \ are vivid and tailored to the opponent. Gemini lands a few clean counters\u2014\
+    especially \u201Cwho cares about the architect if the building\u2019s a maze?\u201D\
+    \u2014but relies too heavily on generic future/art/speed claims and simple end\
+    \ rhymes. Nemotron occasionally forces phrasing, yet its writing consistently\
+    \ has more personality, density, and impact."
+  x-ai/grok-4.5: "Nemotron delivered denser multisyllabic schemes, sharper internal\
+    \ rhymes, and layered tech-as-weapon metaphors that hit like true battle bars\u2014\
+    stochastic spray-can, hood ornament, torch.save ego drop, kill -9 punchlines.\
+    \ Gemini stayed competent and clean but simpler, more linear, with thinner wordplay\
+    \ and fewer memorable flips. On pure hip-hop craft\u2014flow, punch density, originality,\
+    \ and closing power\u2014Nemotron took every round and the war."
+score:
+  nvidia/nemotron-3-ultra-550b-a55b:free: 5
+

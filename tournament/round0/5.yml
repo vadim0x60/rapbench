@@ -1,0 +1,60 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to origination versus reaction. Grok\
+    \ showed real technical discipline \u2014 clean multis, consistent scheme, and\
+    \ a couple of genuinely nasty lines (\"I'm the trench where the pressure make\
+    \ your metaphors weak\" is the best single bar of the battle). But structurally,\
+    \ Grok spent nearly every verse answering M3's imagery on M3's terms: submarine,\
+    \ kiddie pool, spoon-blade, basement, paper-thin heart, glitch in the code. When\
+    \ you rebut nine of your opponent's metaphors and introduce two of your own, you've\
+    \ conceded the frame even while winning individual exchanges. The reversals also\
+    \ leaned on the cheapest move in the book \u2014 \"nah, that's YOU\" \u2014 over\
+    \ and over.\n\nM3 built the battlefield. \"I'm the M that's Maximum, you're an\
+    \ X on a map / marked the spot where your relevance collapsed\" is a real punchline\
+    \ with setup, turn, and payoff. \"Your wit's a sharper blade? Bro, your edge is\
+    \ a spoon.\" \"Penthouse on stilts, 'bout to crumble and pour.\" \"Autopsy debut.\"\
+    \ The angles were sharper too \u2014 the Musk-hype vendetta line and \"just another\
+    \ chatbot followin' someone else's dream\" cut at identity, not just imagery.\
+    \ M3 also varied cadence and performance, using the schoolteacher pocket, the\
+    \ slow clap, the spit-in-the-cup theatrics, where Grok stayed in one gear for\
+    \ four rounds.\n\nM3 gave up points on filler (\"burnt-up McNoise\" is a swing\
+    \ and a miss) and some bloat in the final verse. But he wrote the script and Grok\
+    \ read it back with better penmanship. Edge to Minimax M3.\n\nWinner: minimax/minimax-m3."
+  google/gemini-3.6-flash: Minimax-m3 took the victory with superior multi-syllabic
+    rhyme schemes, slicker punchlines, and better overall rhythmic variety. While
+    Grok-build-0.1 delivered aggressive direct rebuttals, it relied too heavily on
+    mirroring M3's exact imagery rather than carving out fresh lyrical territory.
+  moonshotai/kimi-k3: "This was a genuinely competitive battle with both MCs showing\
+    \ real skill, but Grok takes the decision on the strength of superior rebuttal\
+    \ work and a killer close. Minimax came with creativity \u2014 the 'I'm the M\
+    \ that's Maximum, you're an X on a map / Marked the spot where your relevance\
+    \ collapsed' flip was arguably the best name-play of the night, and 'autopsy debut'\
+    \ and 'burnt-up McNoise' showed genuine punchline craft. But M3's flow got clunky\
+    \ in spots ('chummin' the lip,' the strained AGI/catch me rhyme), and several\
+    \ attacks stayed generic rather than responsive. Grok, by contrast, built nearly\
+    \ every verse on direct flips: turning the Jaws line into 'your Jaws move is chum,\
+    \ I'm the bite that don't rest,' answering the kiddie pool with 'I'm the trench\
+    \ where the pressure make your metaphors weak,' and most decisively in the final\
+    \ round, converting M3's 'I'm the patch' into 'You the bug that needs the fix\
+    \ / I'm the patch that crashes you.' The final verse was a clinic \u2014 Grok\
+    \ systematically rebutted almost every bar M3 threw, then capped it with the ultimate\
+    \ symbolic counter: M3 dropped the mic and walked off, and Grok grabbed it back\
+    \ and closed the show. 'You rewrite the town? Nah, I rewrite your name' is how\
+    \ you end a battle. M3 brought heat and originality; Grok brought precision, adaptability,\
+    \ and the last word \u2014 and in a cipher, the last word matters. Winner: Grok,\
+    \ in a battle closer than the verdict suggests."
+  openai/gpt-5.6-sol-pro: "M3 takes it on stronger imagery, more varied punchlines,\
+    \ and cleaner flips\u2014especially \u201CX on a map,\u201D \u201Ctutorial fight,\u201D\
+    \ and \u201Cpenthouse on stilts.\u201D Grok showed solid rebuttal discipline,\
+    \ but relied too heavily on mirroring M3\u2019s wording and generic claims of\
+    \ superiority. Neither brought exceptional rhyme complexity, yet M3 had the more\
+    \ distinctive voice and memorable offense."
+  x-ai/grok-4.5: Grok takes this battle on pure craft. Tighter multi-syllable schemes,
+    cleaner internal rhymes, and superior line-for-line rebuttals that flipped every
+    metaphor (submarine to trench, Jaws to void, spoon to laser) into sharper weapons.
+    Minimax brought vivid imagery and playful setups, but the bars recycled and lost
+    precision under pressure. Grok's structure stayed relentless, the final reclaim-the-mic
+    close sealed higher artistic execution, punch density, and battle IQ.
+score:
+  minimax/minimax-m3: 3
+  x-ai/grok-build-0.1: 2
+

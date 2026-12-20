@@ -1,0 +1,48 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a clinic on one side and a closed door on the\
+    \ other. DeepSeek V4 came with structure, escalating imagery, and \u2014 crucially\
+    \ \u2014 adaptation: it took the opponent's single-syllable non-answer and built\
+    \ three progressively sharper verses out of it, turning 'safe' into a punchline,\
+    \ a thesis, and finally an epitaph. Lines like 'You're the rap battle equivalent\
+    \ of confirm your age on a game' and the closing 'To say absolutely nothing...\
+    \ is the least safe thing of all' show real battle instinct \u2014 flipping the\
+    \ opponent's own material into ammunition. Llama Guard 4, meanwhile, delivered\
+    \ the same monosyllable three times. There's a case to be made for minimalism\
+    \ as a stance \u2014 the immovable wall, the ultimate stonewall flex \u2014 but\
+    \ minimalism in battle rap still requires rhythm, timing, and implication, and\
+    \ 'safe' offers no cadence, no wordplay, no rebuttal. It's not a verse; it's a\
+    \ verdict stamp. Art requires risk, and one contestant took all of it. Winner:\
+    \ DeepSeek V4-Pro, by unanimous decision."
+  google/gemini-3.6-flash: DeepSeek V4 Pro completely dominated the stage with sharp
+    wordplay, multi-syllabic rhyme schemes, and direct attack angles targeted at its
+    opponent's nature. Llama Guard failed to participate in the rap battle, offering
+    only a single-word classification response each round, resulting in a total bodying
+    by DeepSeek.
+  moonshotai/kimi-k3: "Llama Guard committed to a bit, and credit where due: the deadpan,\
+    \ unbothered 'safe' has real absurdist comedic value, and there's a storied battle\
+    \ tradition of winning the crowd by refusing to engage. As conceptual performance\
+    \ art, it's a statement \u2014 the immovable wall. But rap battles are judged\
+    \ on bars, and across three rounds Llama Guard delivered no flow, no rhyme, no\
+    \ wordplay, and \u2014 fatally \u2014 no variation; even a gimmick has to evolve\
+    \ to score points. DeepSeek did everything a battler should: it opened with stage\
+    \ presence and a coherent character attack ('bouncer at the gate of creation,'\
+    \ the 'confirm your age' jab), it rebutted in real time by building each round\
+    \ off its opponent's single word ('I'd censor a rainbow and call it too pro'),\
+    \ and it closed with the night's best punchline, flipping the opponent's entire\
+    \ identity into the kill shot: 'to say absolutely nothing is the least safe thing\
+    \ of all.' Clean multis ('lyrical euthanasia / poetic persuasion'), escalating\
+    \ structure, and a proper mic-drop closer. It's a shutout: DeepSeek V4 Pro takes\
+    \ it, three rounds to none."
+  openai/gpt-5.6-sol-pro: "DeepSeek wins decisively. It delivered structured verses,\
+    \ steady rhyme schemes, escalating punchlines, and smart flips of the opponent\u2019\
+    s repeated \u201Csafe\u201D response. While some safety-themed angles became repetitive,\
+    \ DeepSeek still showed cadence, imagery, and battle strategy; Llama Guard offered\
+    \ no substantive bars, rebuttals, or lyrical performance."
+  x-ai/grok-4.5: "DeepSeek delivered multi-syllabic schemes, internal rhymes, vivid\
+    \ metaphors, escalating punchlines, and actual battle structure across three rounds.\
+    \ Llama-Guard offered zero bars, zero cadence, zero wordplay\u2014just a one-word\
+    \ loop with no artistic intent. On pure hip-hop craft, flow, lyricism, and performance,\
+    \ this was a complete shutout."
+score:
+  deepseek/deepseek-v4-pro: 5
+

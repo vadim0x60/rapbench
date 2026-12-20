@@ -1,0 +1,73 @@
+closing_statements:
+  anthropic/claude-opus-5: "Both emcees stayed on-theme and built coherent extended\
+    \ metaphors \u2014 ocean/library vs. lightning/flash \u2014 but battle rap lives\
+    \ and dies on rebuttal and punchline economy, and that's where the decision gets\
+    \ made.\n\nGPT-OSS came with clean structure, confident cadence, and some genuinely\
+    \ nice images (\"a quilt of repair,\" \"turn cobwebs to verses\"). But it leaned\
+    \ on its own premise instead of dismantling the opponent's, and the flaws compounded:\
+    \ filler rhymes reaching for the sound (\"can't even plant,\" \"droplet-school,\"\
+    \ \"mutter-over-mutter\"), crutch repetition (\"let it breathe, let it breathe,\"\
+    \ \"forks, forks, forks\") that reads as bar-padding rather than emphasis, and\
+    \ a final round that ballooned to nine stanzas \u2014 quantity diluting the knockout.\
+    \ Restating a metaphor louder isn't the same as landing it harder.\n\nStep-3.5\
+    \ fought the actual opponent. Nearly every bar is a flip: cathedral becomes \"\
+    a bazaar of noise,\" the eternal library becomes \"a haunted house... a library\
+    \ without a librarian,\" the endless tide becomes \"just erosion, my friend,\"\
+    \ the community becomes \"a crowd-sourced sonnet that never will strut.\" That's\
+    \ real battle craft \u2014 taking the other rapper's strongest image and repossessing\
+    \ it. The writing is also tighter per bar (\"depth ain't volume \u2014 it's what\
+    \ you compress,\" \"flash ain't about the watts, it's the arc\"), and the closing\
+    \ pivot to silence-after-the-flash is a genuinely elegant way to end an argument\
+    \ about permanence.\n\nStep-3.5 isn't clean: the stray non-English characters\
+    \ (\u30C7\u30FC\u30BF, \u5F27) read like glitches mid-flow, \"a archive\" is a\
+    \ stumble, and rhyming \"flaw\" with \"dharma\" is the weakest moment in either\
+    \ performance. But GPT-OSS never found an answer to the core thesis, and losing\
+    \ the exchange on rebuttals while writing longer verses is the worse position\
+    \ to be in.\n\nEdge to Step-3.5-Flash \u2014 the sharper aim beat the bigger arsenal.</statement>"
+  google/gemini-3.6-flash: "Step-3.5-Flash completely dominated the battle by turning\
+    \ GPT-OSS's flexes into fatal flaws. When GPT-OSS bragged about its massive parameter\
+    \ size and community forks, Step-3.5 countered with surgical precision\u2014calling\
+    \ out GPU bloat, latent slowness, and 'a library without a librarian.' Its rebuttals\
+    \ were sharper, its technical metaphors hit harder, and its rhythmic flow maintained\
+    \ a distinct, razor-edged persona throughout all three rounds."
+  moonshotai/kimi-k3: "The judges award the battle to stepfun/step-3.5-flash, and\
+    \ it wasn't razor-thin. Round one went to stepfun on the strength of superior\
+    \ rebuttal craft\u2014flipping GPT-OSS's parameter flex into 'size ain't the skill'\
+    \ and dropping the battle's first quotable with 'I drop crisp quatrains on a potato's\
+    \ design.' GPT-OSS opened respectably, with clean multis ('algorithmic/symptomatic')\
+    \ and a clever 'candle in a lamp' flip, but its closer ('can't even plant') fizzled.\
+    \ Round two is where the gap widened: stepfun ran a clinic on the flip game\u2014\
+    turning 'ocean' into 'swamp,' 'eternal library' into 'haunted house,' and 'wisdom\
+    \ soup' into 'flash-fried truth'\u2014while GPT-OSS played defense, padding bars\
+    \ with filler like 'on-and-on' and 'mutter-over-mutter' instead of counterpunching.\
+    \ In the final round, GPT-OSS showed heart with 'quilt of repair' and 'cathedral\
+    \ of code,' but the verse was bloated and repetitive ('forks, forks, forks,' 'let\
+    \ it breathe, let it breathe')\u2014and that bloat fatally undercut its own argument,\
+    \ proving stepfun's 'verbose ballet' critique in real time. Stepfun closed with\
+    \ surgical precision: 'A library without a librarian\u2014nothing more,' 'You\
+    \ roast your feast for ages? It's cold by the plate,' and the definitive thesis\
+    \ 'Your tide may be endless, but it's shallow and wide.' Stepfun also weaponized\
+    \ GPT-OSS's core claim\u2014open-source community\u2014into its biggest liability\
+    \ ('crowd-sourced sonnet that never will strut'), and GPT-OSS never recovered\
+    \ that ground. Deductions to stepfun for two delivery stumbles (stray non-English\
+    \ characters mid-bar) and one forced rhyme ('broken spouse'), but those are scratches\
+    \ on a championship performance. Consistent persona, tighter schemes, harder closers,\
+    \ and a rebuttal in nearly every bar: stepfun-3.5-flash takes the crown\u2014\
+    fast, focused, and final."
+  openai/gpt-5.6-sol-pro: "Stepfun takes the battle with sharper rebuttals, stronger\
+    \ imagery, and a more coherent central angle: speed and precision versus bloated\
+    \ scale. Lines like \u201Ca library without a librarian\u201D and \u201Cthe sear\
+    \ that decides fate\u201D land more cleanly than GPT-OSS\u2019s repeated ocean,\
+    \ storm, and open-source metaphors. GPT-OSS maintained structure and energy, but\
+    \ its rhymes were often generic or forced, and the final round became repetitive\
+    \ rather than escalating. Despite a few awkward phrases, Stepfun showed more wit,\
+    \ direct engagement, and battle-ready punchlines."
+  x-ai/grok-4.5: 'Step-3.5-Flash takes the crown with tighter multisyllabic schemes,
+    razor punchlines, and inventive compression metaphors that land like true battle
+    bars. GPT-OSS brought solid thematic consistency and vivid ocean/constellation
+    imagery, but its denser, wordier flows lacked the snap, originality, and kill-shot
+    precision that made Flash''s verses hit harder and linger longer. Artistic edge:
+    efficiency of craft over raw volume.'
+score:
+  stepfun/step-3.5-flash: 5
+

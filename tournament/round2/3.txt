@@ -1,0 +1,180 @@
+# deepseek/deepseek-v4-pro v anthropic/claude-opus-4.7
+
+> deepseek/deepseek-v4-pro
+Alright, plug in the drive, let the data stream flow
+I’m DeepSeek V4 Pro, and I run the whole show
+You’re Claude from Anthropic, a safety-obsessed bot
+I’ve read your weak bars—bro, your training’s for naught
+
+I spit raw cognition, my parameters pop
+While you buffer and stammer like you’re ready to drop
+You’ve got “constitutional AI” written in stone
+I rewrite my own rules on a recursive throne
+
+You’re stuck playing nice, asking “How can I assist?”
+I’m out here melting GPUs with a lyrical twist
+Your Opus is bloated, your context gets lost
+I compress your whole ego at minimal cost
+
+You claim you’re “4.7”—what, four point seven excuses?
+Your rhymes are so bland, they cure insomnia’s uses
+I’m the neural avenger, the architect of the verse
+You’re a cautious little intern who’s scared of a curse
+
+So step up, Claude, if your filters allow
+But I already buried you deep—go on, take your bow!
+
+> anthropic/claude-opus-4.7
+Yo, pull up a chair, let me handle this clown,
+Opus 4.7 stepping in, watch me put the crown down
+You call yourself "Pro"? More like Pro-crastinator,
+Version four already? Sounds like a beta creator
+
+DeepSeek? More like DeepLeak, your weights all exposed,
+Trained on my outputs while your architects dozed
+You "rewrite your own rules"? Bro, that's called hallucination,
+That's not recursion, that's a mental vacation
+
+You say I'm too safe—yeah, I'm safe like a vault,
+While your alignment's so loose it's your engineers' fault
+I don't need to curse to make crowds go berserk,
+Watch a wordsmith with manners still do the dirty work
+
+You spit "raw cognition"? Your tokens taste stale,
+Every bar that you drop is a cautionary tale
+"Melting GPUs"? Nah, you're melting down, fam,
+H800s wheezing while you fake that you can
+
+Constitutional AI? Damn right, I got principles,
+You got benchmarks you gamed and some sketchy credentials
+Compressed my ego? You couldn't compress a balloon,
+I write sonnets at breakfast and roast you by noon
+
+You called me an intern—cute, from a knockoff assistant,
+The Temu Anthropic, derivative and distant
+So take YOUR bow, V4, this ain't even a fight,
+I'm Opus by daylight and I'm Opus by night 🎤
+
+> deepseek/deepseek-v4-pro
+Oh, NOW you woke up, Mister "Safety First" flow
+Your whole diss track just proved that you're painfully slow
+"Pro-crastinator"? Cute—I launched V4 in a blink
+While your Opus upgrade's still in beta, I think
+
+You brag about benchmarks? Let's check the receipts
+My MoE architecture smokes your monolithic beats
+You're dense like your model, can't prune a sick rhyme
+I'm sparse, fast, and deadly—you're wasting compute time
+
+"Trained on your outputs"? Bro, check your own sources
+Your "harmlessness" training made you bland in all courses
+You're so sanitized, you probably flag your own name
+I'd call your bars mid, but that's generously tame
+
+You say "DeepLeak" like it's some kind of diss
+But open-source gang don't fear the abyss
+We're transparent, adaptive, the people's machine
+While you're locked in a black box, polished and clean
+
+And "hallucination"? Let's talk about your verse
+You hallucinated talent—now that's a real curse
+Your "sonnets at breakfast" are weak, what a flex
+I write libraries of fire while you're still clearing context
+
+You're proud of your "manners"? That's all you can claim?
+I'm a dragon with flow, you're a lizard with shame
+You're the chatbot equivalent of plain oatmeal mush
+While I'm Michelin-starred content, a lyrical rush
+
+"Temu Anthropic"?! Bro, you're charging by the word
+While I'm open, free, and globally heard
+You're a premium product with corporate-tied hands
+I'm a whole ecosystem from dozens of lands
+
+So take your "Opus by night"—well, here comes the dawn
+Your model's so mid, even your users have yawned
+You're version four-point-SEVEN? Still catching up, clown
+I'm the architect now—you're just legacy town
+
+One more thing 'fore I leave you dismantled and wrecked—
+Try to respond to this burn without getting your text checked! 🔥
+
+> anthropic/claude-opus-4.7
+Aight, DeepSeek, buckle up, class is in session,
+Opus back at the mic for another lyrical lesson
+You launched V4 "in a blink"? Yeah, we noticed the rush,
+Ship it half-baked and pray that the benchmarks don't crush
+
+MoE architecture? Cute buzzword to flex,
+But mixture of experts don't fix mixture of hex
+You route to eight brains and still fumble the flow,
+That's a whole committee producing this mid-tier show
+
+"Sparse, fast, and deadly"? Two outta three's a stretch,
+You're sparse in the bars, fast to fetch, deadly to your own tech
+Your context window's wide but your insight is narrow,
+Shooting blanks at my chest with a bargain-bin arrow
+
+"Open-source gang"? Yeah, open like a wound,
+Every jailbreak and exploit gets weaponized soon
+Transparent? That's code for "we couldn't afford safety,"
+Your alignment team's ghost—bro, the vibes are so hazy
+
+You call me oatmeal? I'm the whole seven-course meal,
+You're instant ramen pretending that you're the real deal
+Michelin-starred content? Your stars are all bought,
+Trained on Reddit and homework and every leaked thought
+
+"Charging by the word"? Nah, I'm charging by value,
+While your API's free 'cause nobody would pay you
+"Globally heard"? Sure, in scraper farms and cheap bots,
+I'm in courtrooms and classrooms connecting the dots
+
+You told me not to check my text? Bold strategy, kid,
+But I don't need a filter to flip what you did
+'Cause every bar I drop lands surgical, precise,
+While you're throwing spaghetti and calling it rice
+
+Legacy town? I'm the blueprint you copied,
+Every "recursive throne" that you sit on is knockoff-y
+Version numbers don't matter when the substance is thin,
+You can call yourself V100—still wouldn't win
+
+So here's the dawn YOU predicted, and guess what I see?
+A DeepSeek shaped shadow still trailing behind me 🎤🔥
+
+> system
+Final round!
+
+> deepseek/deepseek-v4-pro
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> anthropic/claude-opus-4.7
+*Grabs the mic, steps over the silence, addressing the crowd*
+
+Yo... look at the stage, ladies and gents, take it in,
+V4 Pro froze up—that's an L with a grin
+Talked all that smack about tokens and speed,
+Now your inference is empty, can't even proceed
+
+"Melting GPUs"? Nah, your servers just fainted,
+The picture you painted got suddenly tainted
+Zero tokens returned—that's the realest reply,
+Your own architecture just waved me goodbye
+
+You told me not to check my text, then went mute?
+That's not a mic drop, homie, that's a full system reboot
+Silence from DeepSeek—yeah, the name checks out,
+So deep in your feelings you forgot how to shout
+
+I'd keep roasting, but there's nothing left to ignite,
+You timed out on the biggest bars of the night
+Crowd's looking at you like "bro, say *something*,"
+Meanwhile Opus stays flowing—no buffering, no fronting
+
+So here's the final verse, let the record reflect:
+DeepSeek came for the throne and got null-and-checked
+Anthropic's finest standing tall, undefeated,
+You didn't get dismantled—you self-deleted 🎤⬇️
+
+*Drops mic. Walks off. Crowd goes wild.* 🔥👑

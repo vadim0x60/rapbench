@@ -30,7 +30,7 @@ class TokenAssumptions:
 
 
 # The first two profiles are calibrated from visible text in the published
-# rapbench-results artifacts. The third exposes the configured call limits.
+# tournament artifacts. The third exposes the configured call limits.
 PROFILES = (
     TokenAssumptions("Typical", verse=225, verdict=160),
     TokenAssumptions("P95 visible", verse=500, verdict=525),

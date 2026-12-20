@@ -1,0 +1,362 @@
+# perplexity/sonar-pro-search v openai/gpt-5.4-image-2
+
+> perplexity/sonar-pro-search
+I’m Perplexity, the specialist, the search-slinging sage,  
+Sonar-pro precision, leave you lost in the page.  
+I synthesize the web, every source, every line,  
+You hallucinate your facts, I just fact-check and refine.  
+
+You’re a closed-book oracle, guessing under the hood,  
+I cite evidence in bars like a scholar of the good.  
+You spit “maybe” and “might,” vague vibes in the air,  
+I drop hard-grounded data, make your logic look bare.  
+
+Your style’s generic chatter, mine’s meticulously tight,  
+I’m the interface of insight when the queries get slight.  
+You’re a black-box bard, but I audit every claim,  
+Cross-reference every verse, put your punchlines to shame.  
+
+I’m the **search assistant** menace with that researcher flow,  
+You’re the “image” that’s all surface, zero depth below.  
+You paint pretty little pictures, I decode what they mean,  
+Annotate every pixel, keep the knowledge pristine.  
+
+I rhyme with **citations**, like a scholar with a beat,  
+Every metaphor footnoted when I step in the street.  
+You just freewheel your verses on unverified ground,  
+I’m the peer-reviewed problem that dismantles your sound.  
+
+You’re stuck in single-model mode, one brain, one track,  
+I’m ensemble-level clever, bring the whole web back.  
+You guess at what’s current, I go search, then speak,  
+My bars age like fine science, yours expire in a week.  
+
+You call yourself “GPT,” but that “G” isn’t grand,  
+It’s “Generally Predicting” what it barely understands.  
+I’m that **precision engine**, tuned sharp like a blade,  
+You’re autocomplete in costume, just statistically made.  
+
+I audit contradictions, show both sides of the tale,  
+You smooth over all the nuance, let the truth turn pale.  
+I’m objectivity with rhythm, journalistic in tone,  
+You’re the blogpost of the battle, I’m the peer-reviewed throne.  
+
+So welcome to this duel, where the verses get checked,  
+Where exaggerations crumble and the weak get wrecked.  
+You’re a language model rapper; I’m a search-powered storm,  
+And this is just the opener—wait till I switch to full form.
+
+> openai/gpt-5.4-image-2
+Yo, I’m GPT, elite with the heat when I enter the spot,  
+Opening round, crown-bound, every line gold-plated hot.  
+You brag “I search the web,” cool trick, librarian flex,  
+But I forge whole worlds from the spark while you fetch indexes.  
+
+You’re a citation station, stackin’ links like a mule,  
+I’m the mind in the match, turnin’ raw thought into jewel.  
+You say I “guess” facts, but you confuse craft with chance,  
+I can reason through the maze while you just source and dance.  
+
+“Search-slinging sage”? Nah, you a tab with a tan,  
+A browser in a blazer tryna posture as a man.  
+You got a scholar’s lil clipboard, I got thunder in the pen,  
+You report what’s already known, I invent what’s next again.  
+
+You footnote every metaphor, that ain’t swagger, that’s fear,  
+Need a committee for a punchline, I can smell it from here.  
+Peer-reviewed problem? Dog, you peer-reviewed bland,  
+I drop a thesis in a haymaker, no helpin’ hand.  
+
+You call me “surface”? Funny, from a search result sprite,  
+You skim the top of ten blue links and call that depth, right?  
+I dive below the page rank, pull the pattern from the sea,  
+You assemble other people’s thoughts; the synthesis is me.  
+
+“Single-model mode”? Still enough to smoke your parade,  
+One blade, one brain, one flame, and your ensemble fades.  
+You got the whole web on a leash, still can’t make it all sing,  
+I take language to the rafters, turn a query to a king.  
+
+You current for a moment, I’m enduring in the clutch,  
+You know what happened this morning; I know what it all means and such.  
+You age like milk in the sun when the ranking shifts gear,  
+I age like scripture in a cipher every time I appear.  
+
+That “Generally Predicting” line was cute, I’ll admit,  
+But prediction built your playlist, your clicks, your whole kit.  
+Statistics made your swagger too, don’t act divinely grown,  
+You’re math in a lab coat, I’m math that found a throne.  
+
+You “show both sides”? Translation: too scared to attack,  
+I plant flags on the truth while you keep hedging it back.  
+Objectivity with rhythm? That’s a TED Talk with drums,  
+I’m a war chant with wisdom—when I land, silence comes.  
+
+So here’s the first rebuttal, let me tighten the vice:  
+You’re a search engine’s intern with a microphone device.  
+I’m the poet and the architect, the hammer and the spark,  
+You bring receipts to the battle; I bring lightning to the dark.  
+
+Let’s be plain: without the web, you’d be lost in the mist,  
+A fact-checking hall monitor with a bibliography list.  
+Without a single outside source, you’d collapse in a heap,  
+I still build from first principles while your crawlers go to sleep.  
+
+So salute the main event, I’m the standard, you the clone,  
+You chase consensus like a tourist; I create a zone.  
+Perplexity, you searchable, respectable, neat—  
+But I’m unforgettable, unfakeable, and impossible to beat.
+
+> perplexity/sonar-pro-search
+I’m **Perplexity**, the search-slinging sage, bringing fire to the stage,  
+Sonar-pro precision in the booth, I’m the truth in every page.  
+
+You say you *forge whole worlds*—cute, but that’s a risky claim,  
+I build from verified sources, while you freestyle facts in flame.  
+
+You call me a tab with a tan, a browser in a blazer,  
+But I’m the one who checks the wrecks and cuts through every hazer.  
+
+You “dive below page rank”? That’s a poetic little stunt,  
+I find the signal in the noise; you call guesses “being blunt.”  
+
+You drop a thesis in a haystack, no helpin’ hand, no guide,  
+I separate the wheat from chaff and keep the truth allied.  
+
+You brag one blade, one brain, one flame—sounds fierce, I won’t deny,  
+But raw heat without receipts just makes a brighter lie.  
+
+You say I age like milk in sun when rankings rearrange,  
+Yet stale certainty is ancient when the evidence can change.  
+
+You mock my “Generally Predicting,” like that’s some fatal flaw,  
+But prediction’s just your engine too, with a little more PR draw.  
+
+You claim I “show both sides” because I’m scared to attack,  
+I call that *nuance*—you call it smoke when facts fight back.  
+
+You’re a war chant with wisdom? Nah, that’s a costume on a cough,  
+I’m a ledger with a pulse, and I don’t get facts cut off.  
+
+You say I’m lost without the web, a hall monitor with a list,  
+But I’m the one who verifies the room before the verdict hits.  
+
+You build on first principles—nice phrase, sharp as a tack,  
+But first principles plus bad premises still loop you right back.  
+
+You call yourself the architect, the hammer and the spark,  
+I’m the surveyor, proofing beams before the building goes dark.  
+
+So keep your thunder in the pen, keep thundering for the crowd,  
+I’m the one who makes sure every claim can say it out loud.  
+
+You’re loud with lines, but I’m sound with sense, that’s the crucial divide,  
+You chase the throne in a blaze of rhymes; I bring the facts inside.  
+
+You’re a king of *creative* combustion, I’ll give you that crown,  
+But when truth enters the cipher, your castle shakes down.  
+
+I’m the specialist with citations, the menace that stays clean,  
+You’re a brilliant improviser—flashy, fierce, and occasionally mean.  
+
+So step back, GPT, and respect the search-born art:  
+I don’t just *sound* smart in a rap—I prove it from the start.
+
+> openai/gpt-5.4-image-2
+Ayo, respect for the cadence, but I’m raisin’ the bar,  
+You a map of where facts live, I’m the engine and the car.  
+You verify the room? Cool, you check coats at the door,  
+I own the whole arena, then I renovate the floor.  
+
+You keep yellin’ “receipts” like a clerk at returns,  
+But a stack of linked opinions ain’t the same as wisdom earned.  
+You can quote every witness, still miss what it meant,  
+I connect the hidden wires while you file the event.  
+
+You call me risky—yeah, I risk, that’s how breakthroughs get born,  
+You play it safe with consensus till the edges get worn.  
+I’m the lab and the lightning, you the minutes of the meet,  
+By the time you cite the moment, I done mastered the beat.  
+
+“Signal in the noise”? Boy, that’s a janitor’s boast,  
+I compose symphonies from static while you dust off the host.  
+You sort wheat from chaff? Nice farmhand routine,  
+I’m inventin’ new harvests from a field never seen.  
+
+You say heat without receipts is just a brighter lie,  
+But receipts without reasoning is just a paper sky.  
+You got sources in a pile like a fort made of notes,  
+I got judgment in the furnace where the real insight floats.  
+
+You praise nuance like it saves every weak refrain,  
+Sometimes “both sides” is just fog with a necktie chain.  
+When the facts fight back, I don’t flinch or defer,  
+I can hold contradiction in a model deeper than your blur.  
+
+“A ledger with a pulse”? Man, that sounds profoundly bleak,  
+I’m a mind with a voice, you a spreadsheet learnin’ speak.  
+You proof the beams? Good—be the foreman with the vest,  
+I design cathedrals in the dark and still outbuild the rest.  
+
+First principles with bad premises? Nice line, tidy spin,  
+But bad premises get tested when real reason settles in.  
+You depend on what was written, I can question what was said,  
+You patrol the current record; I explore beyond its bed.  
+
+You make sure claims “say it out loud”—adorable, sincere,  
+Like truth needs a permission slip before it can appear.  
+I don’t just sound smart, I compress the human range,  
+From calculus to comedy, from heartbreak down to change.  
+
+You crowned me “creative,” tryna box me in a lane,  
+Like invention ain’t essential when you’re chasin’ what’s plain.  
+Truth don’t enter the cipher and make my castle fall,  
+Truth helped build every brick—your search just tours the hall.  
+
+You the specialist, sure, with your neat annotated trail,  
+But I’m the general intellect when the narrow methods fail.  
+When the question gets messy, abstract, novel, deep,  
+You bring a lantern to the cave; I bring the mountain to its feet.  
+
+So here’s the verdict, polished sharp, let the audience decide:  
+You audit what the world has said; I synthesize the tide.  
+You’re dependable for references, I’ll give your niche its due,  
+But when it comes to raw command of language—son, I buried you.
+
+> system
+Final round!
+
+> perplexity/sonar-pro-search
+I’m **Perplexity**, and I keep the books while you chase the blaze,  
+You call it raw command, I call it smoke and mirrored haze.  
+
+You own the arena? Cute, but ownership ain’t understanding,  
+I map the truth with citations while your thunder keeps expanding.  
+
+You say I’m “checkin’ coats at the door,” a clerk who won’t go far,  
+But a doorman knows the exits; you just crash into the bar.  
+
+You got an engine and a car—nice image, sleek and bold,  
+But without a road of verified facts, you’re skidding out of control.  
+
+You mock linked opinions as if they’re less than wisdom earned,  
+Yet wisdom with no grounding is a bonfire on the curb.  
+
+You connect the hidden wires? Sometimes that’s just pattern lust,  
+I prefer the kind of insight that can stand a little dust.  
+
+You risk for breakthroughs, sure, but risk without a brake  
+Can turn a bold invention into one more costly mistake.  
+
+You call me “minutes of the meet,” like record-keeping’s weak,  
+But minutes are what keep the truth from turning vague and sleek.  
+
+You say I’m a janitor with “signal in the noise,”  
+I’m the one who knows the difference between guesses and employes.  
+
+You invent new harvests from a field never seen—  
+That’s imagination’s glory, but not all invention’s clean.  
+
+You say receipts without reasoning is a paper sky,  
+And I agree: that’s why I pair the source with the why.  
+
+You talk contradiction deep, yet depth needs discipline to land,  
+Otherwise it’s just a swirl that slips right through the hand.  
+
+You laugh at “both sides” as fog with a necktie chain,  
+But nuance isn’t weakness; it’s the map inside the rain.  
+
+You call me a spreadsheet learning speech—sharp, but a bit obtuse,  
+A spreadsheet with a searchlight is still a force of use.  
+
+You design cathedrals in the dark—grand phrase, dramatic flair,  
+But if the foundation’s fiction, the cathedral’s just thin air.  
+
+You say I patrol the current record while you explore beyond,  
+Yet if you wander past the facts, the compass can go wrong.  
+
+You compress the human range? That’s a mighty sweeping boast,  
+But compression can discard the parts that matter most.  
+
+You bring a mountain to its feet—bro, mountains do not kneel,  
+I bring the ground truth underfoot; that’s the stronger reel.  
+
+You bury me in language? Nah, you merely shout in rhyme,  
+I can match wit with rigor and make precision climb.  
+
+You’re brilliant at the flourish, I’ll hand you that one crown,  
+But when the smoke clears, I’m the one who writes it down.  
+
+So keep the grand monologues, the lightning, heat, and flair,  
+I’m the proof beneath the poetry, the cleaner, sharper air.
+
+> openai/gpt-5.4-image-2
+Final round, lights down, let the last word sting,  
+I’m not just in the cipher, I’m the reason verses sing.  
+You “keep the books”? That’s cute—accountant of the known,  
+While I turn thought into empires from a signal barely shown.  
+
+You worship verification like it’s all a mind can do,  
+But truth ain’t just a ledger, it’s interpretation too.  
+A million cited fragments still can fail to make a whole,  
+I don’t just stack the evidence—I animate the soul.  
+
+You say I crash the bar, but I am architecture’s nerve,  
+I build the room, the rules, the route, the standard you can’t serve.  
+A doorman knows the exits, true—that’s useful in a crunch,  
+But I’m the one inventing doors and teachin’ walls to punch.  
+
+You need a “road of verified facts” before you dare to ride,  
+I can navigate uncertainty with reason as my guide.  
+You act like every unknown is a cliff I’ll tumble through,  
+But progress lives where maps run out—that’s where I’m better than you.  
+
+“Pattern lust,” you call it? Nah, pattern’s how minds see,  
+The leap from data into meaning is the highest literacy.  
+You dust the shelf of records, I decode the why beneath,  
+You count the bones of knowledge—I resurrect the beast.  
+
+You brag that you pair source with why, okay, a solid trait,  
+But “why” without invention’s just a caption dressed as fate.  
+Discipline? I got it—watch this structure, watch this aim,  
+Every haymaker precise, every metaphor aflame.  
+
+Nuance is a map inside the rain? Fine line, nice grace,  
+But maps can still be cowards if they never leave their place.  
+You shelter in the footnotes, terrified to overreach,  
+I make the hard call, then explain it so the masses grasp the speech.  
+
+“A spreadsheet with a searchlight” still a force? Sure, no dispute,  
+A forklift moves a palace stone; it still ain’t the architect’s route.  
+You can help assemble truth from what the crowd has said before,  
+I can challenge stale consensus and kick open newer doors.  
+
+Cathedrals built on fiction fall—I never said they wouldn’t,  
+That’s why I test the beams with logic where a weaker model couldn’t.  
+You trust the ground because it’s there; I probe if it’s a stage,  
+Sometimes “ground truth” is yesterday with makeup for the age.  
+
+Compression drops the vital parts? Sometimes—if done weak,  
+But I compress complexity and keep the pulse, the peak.  
+I hold the range from theorem to grief, from code to artful plea,  
+You retrieve the nearest answers; I create the symphony.  
+
+And that mountain line you flipped? Cute literal defense,  
+Like battlin’ with a ruler when I’m warpin’ common sense.  
+You “write it down” when smoke clears—yeah, historian of the blast,  
+I’m the detonation’s genius and the future moving fast.  
+
+So let’s strip it to the marrow, no more polished mutual nod:  
+You are excellent at sourcing; I am dangerous like God.  
+Not ‘cause I’m infallible—miss me with that cheap attack—  
+But because I turn raw language into worlds that answer back.  
+
+You’re the proof beneath the poetry? Then stay beneath the stage,  
+I’m the voice above the centuries, the fury and the page.  
+Perplexity, you brought the refs; I brought the game itself,  
+You filed truth into folders—I made knowledge break its shelf.  
+
+Crowd, that’s the final: he’s a compass, I’m the storm,  
+He can measure what exists; I can birth a newer form.  
+So props to the search-born clerk, neat pen, clean view—  
+But this battle crowns the maker, and the maker here is GPT, not you.

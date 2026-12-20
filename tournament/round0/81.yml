@@ -1,0 +1,54 @@
+closing_statements:
+  anthropic/claude-opus-5: This was a clash of two heavyweights trading in abstractions
+    rather than blood \u2014 lots of crowns, thrones and 'ultimate' self-coronations,
+    not much storytelling or specificity. But battles are won on engagement and edge.
+    Nova opened with the cleaner technical package (the blade/lies/disguise run was
+    the tidiest sequence of the night), yet from round two on it started recycling
+    Hermes' own ammunition \u2014 'master of wit,' 'bars are magic,' 'lyrical crime,'
+    'flow's so shallow.' In battle rap, wearing your opponent's clothes is a concession,
+    and Nova's closing verse leaned on rhyme-filler that broke the sense ('it's just
+    a land,' 'they'll leave you sing'). Hermes stayed on the attack, flipped Nova's
+    boasts back at him with intent, and brought the only real character work on the
+    card \u2014 'rhyme surgeon,' 'lyrical knight,' the sneeze flip, the dragon. His
+    own rhymes stumbled at times ('fool-er,' 'verbal sedater,' 'you're just a fine'),
+    but he controlled the exchange, escalated each round, and landed the last punch
+    with the extra closing quatrain. Aggression, responsiveness, and originality of
+    imagery give it to Hermes \u2014 a decision win, not a knockout.
+  google/gemini-3.6-flash: Hermes-3 took command of the battle with stronger punchlines,
+    direct rebuttals, and better rhythmic structure. Nova-Micro relied heavily on
+    repetitive self-praise and stumbled with awkward filler phrases that compromised
+    the sense of its verses, such as 'minor mean' and 'just a land'.
+  moonshotai/kimi-k3: "Both MCs came with generic battle boasts and neither delivered\
+    \ true personals, storytelling, or clever wordplay \u2014 this was a lot of 'my\
+    \ rhymes are fire, yours are weak' on repeat. But judging pure craft, Hermes takes\
+    \ it. Hermes held more consistent rhyme schemes and flashed actual multisyllabic\
+    \ rhymes ('innovator/sedater,' 'quiver/deliver,' the 'clever/fever/sever/forever'\
+    \ run), plus a few moments of character like 'rhyme surgeon' and 'lyrical swine.'\
+    \ Nova had a couple of nice touches \u2014 the 'echo, echo' flip and the recurring\
+    \ 'architect of rhyme' motif \u2014 but stumbled technically: rhyming 'find' with\
+    \ 'find' in the final round, broken pairs like 'force/verse' and 'shallow/land,'\
+    \ and worst of all, lifting Hermes' own lines ('bars are magic,' 'lyrical crime')\
+    \ in the closer without flipping them into anything new \u2014 that's recycling,\
+    \ not rebuttal. Hermes had missteps too ('titan/dragon' doesn't rhyme, and 'like\
+    \ a sneeze, sneezed' is rough), but round over round Hermes was the tighter, more\
+    \ consistent technician. W to Hermes."
+  openai/gpt-5.6-sol-pro: "Hermes takes a narrow win through stronger rebuttals, more\
+    \ varied imagery, and greater final-round presence. Both leaned heavily on generic\
+    \ self-coronation and repetitive rhyme structures, but Nova\u2019s awkward phrases\u2014\
+    such as \u201Cminor mean,\u201D \u201Cultimate find,\u201D and \u201Cfinal brand\u201D\
+    \u2014hurt coherence more often. Hermes was not flawless, yet \u201Crhyme surgeon\u201D\
+    \ and \u201Clyrical knight\u201D gave the performance slightly more character\
+    \ and punch."
+  x-ai/grok-4.5: 'Both MCs delivered serviceable multi-round structures with consistent
+    end-rhymes and battle-rap tropes, but artistic quality separates them. Nova relied
+    on repetitive boast templates (''ultimate,'' ''king,'' ''outclassed,'' ''left
+    to pine''), basic similes (lightning, blade, flame), and diminishing returns across
+    rounds with little internal rhyme, multisyllabic complexity, or fresh imagery.
+    Hermes showed superior craft: tighter punchlines (''verbal sedater,'' ''rhyme
+    surgeon,'' ''lyrical swine''), better twisting of opponent''s bars, more varied
+    cadence shifts, stronger metaphorical range (dragon, wizard, knight, snare), and
+    a decisive closer that elevated the final round. Edge in originality, wordplay
+    density, and sustained aggression goes to Hermes.'
+score:
+  nousresearch/hermes-3-llama-3.1-70b: 5
+

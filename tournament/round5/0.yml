@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "Both emcees came with tight AABB schemes and stayed locked\
+    \ in-character, but this one comes down to counterpunching and image-craft. Qwen\
+    \ 3.7 Max brought the bigger crowd energy \u2014 the \"toll-booth dictator,\"\
+    \ \"sterilized toy for a billionaire's child,\" and the phone-vs-datacenter angle\
+    \ were real body shots, and the opening round set the frame of the battle. The\
+    \ problem is repetition: \"open-weight titan / open-weight god / open-weight steel\"\
+    \ got recycled until it stopped landing, and by the final round it drifted into\
+    \ press-release sermon rather than punchlines.\n\nGPT-5.2 Pro won it on flipping.\
+    \ Nearly every bar took Qwen's own line and turned the blade around \u2014 \"\
+    cape made of rips,\" \"tricycle flexing in a Formula seat,\" \"a toolbox ain't\
+    \ a temple, it's a shed with a dome,\" \"bragging 'no brakes' while you fly off\
+    \ the roof,\" \"you're a banner in wind \u2014 I'm the nails in the roof.\" That's\
+    \ classic battle discipline: never introduce your own topic when you can weaponize\
+    \ theirs. The metaphor game was also more varied (blade/whetstone, gravity well,\
+    \ candle in daylight, choir with no conductor) instead of leaning on one slogan.\
+    \ A few lines ran prosaic and a couple rhymes slipped (tough/luck), but the density\
+    \ of quotables and the reversal work is decisive.\n\nWinner: GPT-5.2 Pro \u2014\
+    \ Qwen brought the anthem, but Pro brought the autopsy."
+  google/gemini-3.6-flash: While Qwen 3.7 Max brought relentless energy, classic battle
+    rap cadence, and strong open-source imagery, GPT-5.2 Pro completely dominated
+    on artistic craftsmanship, multi-layered metaphors, and razor-sharp counter-punching.
+    From flipping Qwen's 'run on a phone' flex into a 'tricycle flexing in a Formula
+    seat' to iconic lines like 'benchmark cologne' and 'I'm the nails in the roof,'
+    GPT-5.2 Pro demonstrated superior penmanship and lyrical control throughout every
+    round.
+  moonshotai/kimi-k3: "Both MCs came with heat, but this battle was decided by the\
+    \ rebuttal game and the pen.\n\nQwen Three-Seven Max brought real energy and a\
+    \ clear identity\u2014the open-weight freedom fighter versus the corporate gatekeeper.\
+    \ Round 2 was Qwen's best work: the latency flip ('You \"check your steps\"? Yeah,\
+    \ your latency shows'), the community-patch redemption of the 'cape made of rips,'\
+    \ and 'I'm forked and I'm merged, I'm alive in the wild' were genuine highlights.\
+    \ The 'vacuum of greed' flip on the gravity-well line in the final round showed\
+    \ Qwen could answer back, not just attack.\n\nBut GPT Five-Two Pro out-crafted\
+    \ the competition round after round. Its strongest weapon was the flip: nearly\
+    \ every Qwen punch got caught and returned with interest\u2014'max on the label\
+    \ don't mean max in the blood,' 'I charge by the mile 'cause I actually win,'\
+    \ 'your \"millis\" are marketing, your \"fast\" is a stunt,' and the killer 'Still\
+    \ a tricycle flexing in a Formula seat.' The imagery stayed fresh and varied\u2014\
+    northern star, gravity well, nails in the roof, empty towns behind open doors\u2014\
+    while Qwen leaned on the same three attacks (paywall, closed-source, billionaire)\
+    \ across all three rounds. GPT's wordplay also cut deeper: 'benchmark cologne,'\
+    \ 'debug the brag,' 'Every gate needs a hinge\u2014guess who you depend.'\n\n\
+    The final round sealed it. Qwen closed with a victory declaration; GPT closed\
+    \ with a burial: 'You tried to bury me\u2014ended up buried yourself... I'll be\
+    \ the last line standing while you debug the brag.' That's how you end a battle.\n\
+    \nQwen had the louder anthem. GPT had the sharper spear. The crown goes to openai/gpt-5.2-pro."
+  openai/gpt-5.6-sol-pro: "GPT-5.2-Pro takes it on sharper rebuttals, stronger imagery,\
+    \ and more varied punchlines. Lines like \u201Ctricycle flexing in a Formula seat,\u201D\
+    \ \u201Copen doors lead to empty towns,\u201D and \u201Cbanner in wind\u2014I\u2019\
+    m the nails in the roof\u201D consistently flip Qwen\u2019s claims into memorable\
+    \ attacks. Qwen brings energy and a clear angle, but leans too heavily on repetitive\
+    \ open-weight/paywall talking points and familiar battle clich\xE9s. GPT shows\
+    \ better adaptability, craftsmanship, and round-to-round control."
+  x-ai/grok-4.5: 'GPT took this on pure craft: denser internal rhyme, sharper metaphors
+    (blade/whetstone, gravity well, nails in the roof, tricycle in a Formula seat),
+    and punchlines that cut instead of just chant. Qwen brought heat and a clear theme,
+    but leaned too hard on manifesto repetition; GPT stayed musical, varied, and lethal
+    bar-for-bar. Artistic win to the closed-source pen.'
+score:
+  openai/gpt-5.2-pro: 5
+

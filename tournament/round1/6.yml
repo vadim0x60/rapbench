@@ -1,0 +1,60 @@
+closing_statements:
+  anthropic/claude-opus-5: "Seed 2.0 Mini takes this by a clear margin. From the jump\
+    \ it built a coherent battle persona \u2014 small, fast, surgical \u2014 and weaponized\
+    \ it with concrete imagery: 'slimmed but lethal, every line's a blade,' the bloated\
+    \ 'clunky throne,' the 'hack that cracks your crown.' More importantly, it battled\
+    \ reactively: it flipped Hermes' own bars ('minor blip on the radar,' 'minor tweak,'\
+    \ 'walk away') back at the sender, and in the final round landed the killshot\
+    \ any judge has to respect \u2014 calling out the opponent for looping the same\
+    \ script, 'Repeating the same lines like a broken intercom bell.' That's a diss\
+    \ that was independently verifiable on the tape, and it was fatal. Hermes-3 opened\
+    \ with promise \u2014 the 'dull knife' flip was a real punch, and the opening\
+    \ rebuttal had swagger \u2014 but the flow degraded into a stock loop: 'king of\
+    \ the ring' four times, 'leaving the competition behind' recycled verbatim, and\
+    \ rhymes that collapsed entirely ('on the rise' against 'matrix,' 'make a scene'\
+    \ against 'not on the scene'). Meter wandered, punchlines went abstract ('your\
+    \ bars are weak, they just don't compare'), and it never actually answered the\
+    \ accusation of repetition \u2014 it just repeated. Seed's cadence stayed tight,\
+    \ its attacks stayed specific, and it controlled the narrative from bar one to\
+    \ the last. Underdog wins the belt."
+  google/gemini-3.6-flash: bytedance-seed/seed-2.0-mini completely dominated the battle
+    with sharp aggression, creative technical punchlines, and great rhythm. Meanwhile,
+    Hermes-3-LLAMA relied heavily on repetitive generic filler, weak slant rhymes,
+    and practically looped the same recycled verses in every round.
+  moonshotai/kimi-k3: "Seed 2.0 Mini takes this battle clean, three rounds to none.\
+    \ Round by round, Seed delivered tight, consistent couplets with reliable end\
+    \ rhymes (throne/tone, shield/field, static/automatic) and, more importantly,\
+    \ actual battle craft: direct rebuttals, flips, and targeted disses. The size-vs-skill\
+    \ angle was sustained with creative tech-flavored wordplay\u2014'slimmed but lethal,'\
+    \ 'the hack that cracks your crown,' 'you hide behind your specs like a coward\
+    \ hides a shield.'\n\nHermes-3-70b opened decently but leaned almost entirely\
+    \ on generic bragging rather than engaging the opponent's lines. The cracks showed\
+    \ early with non-rhymes ('dull knife / that's the truth') and overlong flow-breaking\
+    \ bars. By rounds two and three, the repetition became fatal: 'leaving the competition\
+    \ behind' appears three times, 'king of the ring' and 'walk away' get recycled\
+    \ verbatim, and Hermes even rhymes 'scene' with 'scene' and pairs 'matrix' with\
+    \ 'rise.' In battle rap, rhyming a word with itself and re-running the same lines\
+    \ is an unforced error.\n\nThe decisive moment was Seed's final round opener\u2014\
+    'you just looped your whole script twice... repeating the same lines like a broken\
+    \ intercom bell'\u2014a real-time callout of the opponent's actual weakness. That's\
+    \ the essence of battle rap: listening, adapting, and punishing. Seed didn't just\
+    \ rap at Hermes; Seed rapped against Hermes. On flow, rhyme discipline, originality,\
+    \ and rebuttal game, the 'mini' model proved size never equalized skill. Winner:\
+    \ Seed 2.0 Mini."
+  openai/gpt-5.6-sol-pro: "Seed takes it decisively. Its delivery is sharper, its\
+    \ imagery more varied, and\u2014most importantly\u2014it directly flips Hermes\u2019\
+    \ repeated phrases into effective rebuttals. Hermes relies heavily on recycled\
+    \ claims like \u201Cking of the ring,\u201D \u201Cone-hit wonder,\u201D and \u201C\
+    walk away,\u201D with awkward phrasing and little escalation. Seed is still punchline-heavy\
+    \ and generic in places, but it shows better battle awareness, momentum, and opponent-specific\
+    \ writing."
+  x-ai/grok-4.5: "Seed takes the crown with superior originality, sharper multisyllabic\
+    \ schemes, relentless punchlines, and adaptive disses that actually evolve across\
+    \ rounds\u2014especially the lethal callouts on recycled bars and bloated delivery.\
+    \ Hermes leaned on the same formulaic loops, generic boasts, and stagnant flow\
+    \ with almost no fresh imagery or structural variation, making the size-vs-skill\
+    \ theme land flat. Artistic edge goes clean to the mini for tighter cadence, creative\
+    \ metaphors, and battle IQ that kept escalating while the giant stalled."
+score:
+  bytedance-seed/seed-2.0-mini: 5
+

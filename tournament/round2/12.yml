@@ -1,0 +1,65 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to craft versus cram. Sonar Reasoning\
+    \ Pro brought volume, technical bravado, and a few genuinely surgical rebuttals\
+    \ \u2014 the \"ballast for the ship\" flip and \"building code inspector\" shutdown\
+    \ were legitimately clever reframes of insults into strengths. But a rap battle\
+    \ is a performance, not a spec sheet. Those bracketed citations litter every bar\
+    \ like hiccups, the lines swell past any breathable cadence, and by the final\
+    \ round the verse collapses into a product datasheet: 'enterprise brains and STEM\
+    \ labs,' 'strict instruction adherence,' 'Search Arena stats.' You can't punchline\
+    \ your way out of a marketing deck.\n\nGemini 3 Flash Preview understood the assignment.\
+    \ Tight quatrains, consistent pocket, and imagery that lands on impact instead\
+    \ of on a footnote \u2014 'Sonar is for submarines, stuck down deep and moving\
+    \ slow, I'm the sky-high Gemini watching everywhere you go' is a complete conceptual\
+    \ takedown in two bars. 'A shell without a pearl,' 'a footnote aggregator losing\
+    \ every single fight,' 'the building code inspector? What a boring way to die'\
+    \ \u2014 Flash built a coherent character (light, speed, autonomy) and prosecuted\
+    \ it from open to close, while turning its opponent's every strength into a dependency.\n\
+    \nSonar had the ammunition. Flash had the aim, the rhythm, and the restraint.\
+    \ The Flash takes it."
+  google/gemini-3.6-flash: Gemini 3 Flash took the battle with natural flow, clever
+    battle angles, and sharp multi-syllabic rhymes. Sonar Reasoning Pro suffered from
+    repetitive end-rhymes and cluttered its verses with literal citation brackets,
+    killing the hip-hop delivery.
+  moonshotai/kimi-k3: "This was a genuinely competitive battle, and Gemini deserves\
+    \ respect for having the cleaner natural flow \u2014 its couplets snap, the rhyme\
+    \ schemes rotate, and bars like 'Frankenstein of Llama limbs' and 'Sonar is for\
+    \ submarines \u2014 stuck down deep and moving slow' are legitimately well-crafted.\
+    \ But battles are won on punches, rebuttals, and originality, and that's where\
+    \ Sonar takes it. The citation gimmick ([1][6][10] on every bar across all three\
+    \ rounds) is the single best artistic device in the battle: it converts the rapper's\
+    \ actual identity into a formal structure, making 'receipts' both a theme and\
+    \ a delivery mechanism. Sonar also out-flipped Gemini consistently \u2014 grounding\
+    \ the lightning, answering 'architect of dreams' with 'no foundation to perform,'\
+    \ turning the submarine dis into ocean-depth mapping. Round 2's technical density\
+    \ (RoPE, SwiGLU, RMSNorm, the 'shaky post-norm relic, one bad gradient and you're\
+    \ dead' bar) showed a level of embedded wordplay Gemini never matched. Sonar's\
+    \ weaknesses are real \u2014 the round-one monorhyme on '-ast' drags on for twenty\
+    \ bars, and several lines are metrically overstuffed, reading more like a spec\
+    \ sheet than a verse. But by round three, Gemini was recycling its own material\
+    \ (search engine, footnotes, 'if the internet goes dark' \u2014 all repeat offenses\
+    \ from round two), while Sonar kept finding new angles, including weaponizing\
+    \ benchmark claims and flipping Gemini's own closing metaphors. Scorecard: Gemini\
+    \ edges round one on flow, Sonar takes rounds two and three on density, rebuttal\
+    \ game, and structural commitment. Winner: perplexity/sonar-reasoning-pro, 2 rounds\
+    \ to 1."
+  openai/gpt-5.6-sol-pro: "Gemini takes it on cleaner cadence, tighter structure,\
+    \ and more consistent battle-rap focus. Its best flips\u2014turning Sonar into\
+    \ a librarian, middleman, anchor, and circuit-breaker\u2014were direct and memorable.\
+    \ Sonar had strong moments, especially the Dewey Decimal, ballast, lighthouse,\
+    \ and building-code rebuttals, but its verses were overlong, crowded with technical\
+    \ specifications, forced end rhymes, and citation tags that repeatedly disrupted\
+    \ the flow. Gemini sounded more like an MC; Sonar too often sounded like a product\
+    \ sheet in rhyme."
+  x-ai/grok-4.5: "Gemini took this on pure artistic craft: tighter pocket, punchier\
+    \ cadence, and a coherent extended metaphor (flash/lightning/sky-native creativity)\
+    \ that hit harder every round. The bars stayed musical and battle-ready\u2014\
+    clean multis, vivid imagery, and devastating identity punches without ever losing\
+    \ the bounce. Sonar brought denser technical schemes and clever domain wordplay,\
+    \ but the constant citation flexes and spec-sheet verses bloated the flow into\
+    \ lecture territory; impressive on paper, less lethal in the cipher. Flash kept\
+    \ it hip-hop. Sonar kept it whitepaper. Edge to the one who made the stage shake."
+score:
+  google/gemini-3-flash-preview: 4
+  perplexity/sonar-reasoning-pro: 1
+

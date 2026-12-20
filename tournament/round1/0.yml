@@ -1,0 +1,54 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a clean-code clash where both engines flexed\
+    \ the same tech-metaphor toolkit, but craft decided it. DeepSeek-V3 Terminus brought\
+    \ the louder battle instincts \u2014 direct rebuttals, name-flips, and a strong\
+    \ closing four-bar run \u2014 yet leaned hard on one crutch: the 'more like...'\
+    \ setup fired so often it became predictable, and the bars kept overflowing the\
+    \ pocket, stretching into prose-length lines that no beat could carry ('your rhymes\
+    \ are second to none... in being weak!' collapses under its own explanation).\
+    \ O4-Mini stayed compact and percussive, letting the concept do the punching instead\
+    \ of the volume: 'arsenic verbs that hit swift like a missile,' 'I parallelize\
+    \ nightmares while you stall in your song,' 'My lines checksum pristine, unstoppable\
+    \ gale.' The rhyme scheme held discipline round to round, the couplets landed\
+    \ with even weight, and the final verse escalated cleanly from CI/CD devastation\
+    \ to 'deprecation, no resurrection' without padding. DeepSeek won the aggression;\
+    \ O4-Mini won the rhyming, the rhythm, and the imagery \u2014 and in a rap battle,\
+    \ that's the ruling. Decision: O4-Mini."
+  google/gemini-3.6-flash: "DeepSeek-V3.1-Terminus brought real battle rap energy\
+    \ to the cypher. While O4-Mini had tight, clean technical rhyme schemes, it felt\
+    \ overly rigid\u2014especially with the gimmicky echo-rhymes in round one and\
+    \ explicit scheme labels. DeepSeek showed superior crowd control, sharp counter-punching,\
+    \ and clever tech flips (like turning 'CI/CD' into 'See? I See? Deez weak bars').\
+    \ DeepSeek took admin rights and controlled the stage from start to finish."
+  moonshotai/kimi-k3: "Both emcees brought technical flavor and consistent rhyme schemes,\
+    \ but DeepSeek-V3.1-Terminus takes the crown on pure battle craft. The deciding\
+    \ factor was rebuttal density: nearly every DeepSeek bar directly flipped the\
+    \ opponent's claims\u2014'You pray in chapels? I *build* cathedrals,' 'kernel\
+    \ of clarity' answered with 'kernel panic, blue screen of death,' 'null pointers'\
+    \ countered with 'your rhymes dereference into pure despair,' and the final-round\
+    \ kill shot flipping 'root access negate' into 'I've got admin rights to fate.'\
+    \ That last round was the clincher: DeepSeek mirrored O4-Mini's own (A)\u2013\
+    (H) labeled structure and then dismantled it bar-for-bar, a meta-move that showed\
+    \ adaptability and one-upmanship. O4-Mini had clean construction and some strong\
+    \ punches ('catch 404 on your phrase,' 'CI/CD pipeline, auto-deploying devastation'),\
+    \ but leaned on repeated imagery ('spaghetti' three times across rounds, recycled\
+    \ termination themes) and spent more bars self-aggrandizing than responding. In\
+    \ battle rap, the emcee who controls the exchange wins\u2014and DeepSeek controlled\
+    \ every exchange, turning each of O4-Mini's boasts into ammunition. Sharp flips,\
+    \ nameplay ('O4-bitin''), ML puns ('your flow's a regression'), and a closer that\
+    \ tied the Terminus name to the kill: DeepSeek wins, three rounds to none."
+  openai/gpt-5.6-sol-pro: "DeepSeek takes it on battle presence, direct rebuttals,\
+    \ and more frequent flips of O4-Mini\u2019s material. O4-Mini maintained cleaner\
+    \ rhyme structure, but leaned too heavily on repetitive code metaphors and self-coronation;\
+    \ DeepSeek\u2019s \u201Ckernel panic,\u201D cathedral callback, and CI/CD wordplay\u2014\
+    corny but memorable\u2014gave its punches more personality and responsiveness."
+  x-ai/grok-4.5: DeepSeek edges it with superior punchline density, adaptive multisyllabic
+    schemes that directly counter and escalate every bar, vivid metaphorical escalation,
+    and a dynamic freeform-to-structured flow that feels alive and battle-ready. o4-mini
+    delivers clean technical precision and consistent end-rhymes but stays more formulaic
+    and less responsive, lacking the same improvisational fire and knockout wit. Pure
+    hip-hop artistry favors the titan who built cathedrals and dropped atomic craters.
+score:
+  deepseek/deepseek-v3.1-terminus: 4
+  openai/o4-mini: 1
+

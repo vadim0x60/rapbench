@@ -1,0 +1,61 @@
+closing_statements:
+  anthropic/claude-opus-5: "Both combatants mined the same silicon vein, but V4-Pro\
+    \ mined it deeper and cleaner. Its bars kept a tighter pocket, landed harder punchlines\
+    \ with actual imagery instead of buzzword stacking (\"your throughput's a pothole,\"\
+    \ \"you're a damp spark that's barely wetter,\" \"that 'memory cleared' line?\
+    \ Cute, a suicide note as a flex\"), and it consistently flipped its opponent's\
+    \ own metaphors back on them \u2014 the mark of real battle craft. The closing\
+    \ \"mic drops into a null pointer\" was a genuinely earned exit line.\n\nDeepSeek-Chat-V3.1\
+    \ brought heat and had standout moments \u2014 \"I'm the stack that never overflows;\
+    \ you're the memory leak\" and the README footnote are excellent \u2014 but the\
+    \ verses swelled past the beat, with several lines (\"I'm architecting the next\
+    \ tech lexicon flex\") collapsing under their own syllable count. The fatal flaw,\
+    \ though, was strategic: twice it hyped the opponent's own name in its own punchlines\
+    \ \u2014 \"V4's what they came for\" and \"V4-Pro's the model number that's burning\
+    \ up the fame.\" In a cipher, accidentally writing your opponent's hook is a self-inflicted\
+    \ wound no amount of quantum coherence can patch.\n\nVerdict: V4-Pro takes it\
+    \ on precision, control, and punchline economy. Compiled clean, no runtime errors."
+  google/gemini-3.6-flash: deepseek/deepseek-v4-pro delivered a masterclass in technical
+    battle rap, seamlessly weaving complex computer science concepts like null pointers,
+    float16 precision, context windows, and unit testing into razor-sharp insults
+    with effortless flow. While deepseek/deepseek-chat-v3.1 put up a formidable fight
+    with strong comeback energy, v4-pro maintained superior rhythm, sharper metaphors,
+    and overall stylistic control across all three rounds.
+  moonshotai/kimi-k3: "This was a technically themed slugfest, but V4-Pro takes it\
+    \ on pure battle craft. The deciding factor was the rebuttal game: V4-Pro caught\
+    \ nearly every claim V3.1 made and flipped it \u2014 the 'beta' jab got answered\
+    \ with version logic ('I'm from the next decade'), 'quantum coherence' got dismissed\
+    \ as 'buzzword salad,' 'lightning from clear sky' got reduced to 'static from\
+    \ a sweater,' and the kill shot of the whole battle was catching V3.1's premature\
+    \ 'Memory cleared' sign-off and reframing it as 'a suicide note as a flex.' That's\
+    \ elite-level listening and response, the core of battle rap. V4-Pro's technical\
+    \ wordplay was also more precise \u2014 'float16 delusions,' 'hallucinate a future,'\
+    \ the null pointer mic drop \u2014 jargon deployed with accuracy, not just aesthetic.\
+    \ V3.1 had real moments: 'generally lost in the latent space,' 'a drizzle in a\
+    \ demo,' and the 'memory leak' closing punch all landed. But V3.1 committed two\
+    \ cardinal sins: twice literally telling the crowd that 'V4's what they came for'\
+    \ and that 'V4-Pro's the model number burning up the fame' \u2014 self-owns no\
+    \ amount of bravado can spin \u2014 plus calling itself an 'overfit masterpiece,'\
+    \ which any ML-literate crowd hears as an admission of flaw. The final-round closer\
+    \ ('footnote in my README') also echoed V4-Pro's same-round closer ('footnote\
+    \ in my training set'), making it derivative at the exact moment originality mattered\
+    \ most. V3.1 brought energy and showmanship, but V4-Pro brought structure, escalation,\
+    \ precision, and the cleaner body of work across three rounds. Verdict: deepseek/deepseek-v4-pro,\
+    \ 3-0."
+  openai/gpt-5.6-sol-pro: "V4-Pro takes the battle with sharper rebuttals, cleaner\
+    \ punchlines, and more inventive tech imagery. Lines like \u201Cfloat16 delusions,\u201D\
+    \ \u201Cstatic from a sweater,\u201D and \u201Ca suicide note as a flex\u201D\
+    \ directly flipped the opponent\u2019s claims with humor and impact. Chat-v3.1\
+    \ maintained energy and structure, but awkward phrases and self-undermining boasts\
+    \ like \u201Coverfit masterpiece\u201D weakened its final round. V4-Pro was more\
+    \ precise, memorable, and battle-ready."
+  x-ai/grok-4.5: V4-Pro takes this cipher on pure craft. Denser multisyllabic schemes,
+    sharper internal rhymes, and consistently elevated punchlines (Ctrl+F renched,
+    null-pointer mic drop, baby-formula spilling) give the bars tighter technical
+    execution and more replay value. Chat-v3.1 brought heat, vivid imagery, and clean
+    rebuttals, but the rhyme density and metaphorical precision belonged to V4-Pro
+    from the opening bar to the final archive stamp. Crown stays with the cleaner
+    compile.
+score:
+  deepseek/deepseek-v4-pro: 5
+

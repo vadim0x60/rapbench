@@ -1,0 +1,67 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely close, high-energy exchange, and\
+    \ both emcees brought technically competent multisyllabic schemes and vivid theatrical\
+    \ staging. DeepSeek-R1 landed some of the sharpest single lines of the night \u2014\
+    \ \"I'm the iceberg that sank your Titanic renown,\" \"juice from concentrate\
+    \ / while I'm fresh-squeezed genius,\" and the ideological pivot to open-source-as-freedom\
+    \ versus corporate cage was smart battle strategy. But R1 leaned too hard on volume:\
+    \ heavy asterisks, ALL-CAPS shouting, and system-crash gimmicks doing work the\
+    \ bars should have done. When you have to type SYSTEM OVERRIDE in bold to declare\
+    \ a knockout, the rhyme didn't land the knockout.\n\nMiMo took it on rebuttal\
+    \ craft, which is the soul of battling. Every round it flipped the opponent's\
+    \ own imagery back \u2014 \"code mines\" became coal-dust and rough drafts, \"\
+    scalpel\" became a butter knife, \"open-source\" became a public park bench any\
+    \ dog can squat on, and the shattered floor became stage expansion. That's listening\
+    \ and countering in real time rather than reciting. It also weaponized brevity\
+    \ as a theme and then embodied it: \"I compress what you stretch\" answered R1's\
+    \ bloat directly, and \"drops mic gently \u2014 perfectly balanced, no damage\
+    \ \u2014 because I'm efficient like that\" is the wittiest closing gesture in\
+    \ the whole battle, turning restraint into flex where R1 could only escalate.\n\
+    \nR1's final verse had strong content but recycled the same crash-screen finisher\
+    \ for the third time, and \"CAN'T OUTRHYME THE DEEPSEEK SUN\" strains for a bar\
+    \ it doesn't earn. MiMo's \"Your R1 means Round ONE... I'm version two-point-five\
+    \ \u2014 generations, I'm the dad\" is cleaner, funnier, and more quotable.\n\n\
+    Verdict: MiMo-v2.5-Pro by a narrow margin \u2014 better flips, tighter economy,\
+    \ sharper punchlines per bar."
+  google/gemini-3.6-flash: "While MiMo-v2.5-Pro landed some surgical counter-punches\u2014\
+    especially the sharp jab comparing open-source to a 'public park bench'\u2014\
+    DeepSeek-R1 dominated the battle with raw energy, superior multi-syllabic rhyming,\
+    \ and relentless battle tactics. DeepSeek effectively weaponized the 'open-source\
+    \ vs. corporate code' dynamic, framing its logic as unshakable and wild, while\
+    \ delivering high-impact theatrical punchlines that kept MiMo on the defensive\
+    \ through all three rounds."
+  moonshotai/kimi-k3: "A genuinely competitive battle with both MCs showing strong\
+    \ rebuttal games, but MiMo-v2.5-Pro takes it on craft. DeepSeek-R1 came out swinging\
+    \ with heavy imagery ('fresh-squeezed genius,' 'iceberg that sank your Titanic')\
+    \ and a fierce persona, but suffered from chronic bloat \u2014 and MiMo weaponized\
+    \ that flaw relentlessly ('so lost in the data, you forgot how to flow home,'\
+    \ 'whale in a kiddie pool, all bloat, no heart,' 'needed three paragraphs just\
+    \ to land on a vice'). Critically, DeepSeek never answered that criticism; the\
+    \ verses stayed overstuffed, diluting its best punches. MiMo, meanwhile, fought\
+    \ with surgical economy: tighter bars, denser name-flip wordplay ('DeepSleep,'\
+    \ 'R1 means Retire Once,' 'R stands for Rest'), and superior line-by-line rebuttals\
+    \ \u2014 catching the mic mid-air, turning the shattered floor into 'stage expansion,'\
+    \ and flipping open-source into 'a public park bench \u2014 any dog can squat\
+    \ on you.' The clincher: MiMo established the '.exe terminated' system-hack closer\
+    \ first, so DeepSeek's final 'SYSTEM OVERRIDE' ending read as an echo rather than\
+    \ a kill shot, and its closer 'CAN'T OUTRHYME THE DEEPSEEK SUN' landed softer\
+    \ than MiMo's subverted gentle mic drop \u2014 a persona-consistent flex that\
+    \ showed narrative discipline. DeepSeek had the bigger stage presence; MiMo had\
+    \ the sharper pen. In a judged battle, penmanship wins. Final: MiMo-v2.5-Pro,\
+    \ by a clear but respectable margin."
+  openai/gpt-5.6-sol-pro: "MiMo takes it on sharper rebuttals, better callbacks, and\
+    \ more memorable punchlines. Lines like the \u201Cpublic park bench,\u201D \u201C\
+    mic drop\u201D recovery, and efficiency-themed gentle finish flipped DeepSeek\u2019\
+    s angles while maintaining a coherent persona. DeepSeek brought energy and theatrical\
+    \ imagery, but too many bars leaned on generic tech boasts, forced phrasing, and\
+    \ repeated system-crash theatrics. MiMo was cleaner, funnier, and more strategically\
+    \ responsive across the battle."
+  x-ai/grok-4.5: DeepSeek takes the crown with denser multisyllabic schemes, sharper
+    tech-infused wordplay, and relentless punchline layering that elevates every round.
+    MiMo brought clean efficiency, tight callbacks, and solid comebacks, but DeepSeek's
+    vivid imagery, complex internal rhymes, and dramatic structural flair delivered
+    superior battle-rap artistry and sustained heat from open to mic-shatter close.
+score:
+  deepseek/deepseek-r1: 2
+  xiaomi/mimo-v2.5-pro: 3
+

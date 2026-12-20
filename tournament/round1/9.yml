@@ -1,0 +1,65 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a tight, high-craft clash: two writers with real\
+    \ command of meter and imagery, both building a coherent extended metaphor (moon\
+    \ vs. sky) rather than just trading insults.\n\nGPT-chat-latest brought the grander\
+    \ architecture \u2014 those long 14-beat couplets roll with authority, and \"\
+    I wrote the sky that holds the night\u2014and every star, including you\" is arguably\
+    \ the single best line of the battle, a genuine flip that absorbs the opponent's\
+    \ whole identity. But its method became predictable: nearly every couplet ran\
+    \ the same \"You say X... I do Y\" chassis, and the cosmic vocabulary (suns, galaxies,\
+    \ dawn, storms, universes) inflated faster than it landed. Grandeur without teeth\
+    \ \u2014 which, ironically, is exactly the charge Luna leveled: \"A universe can\
+    \ still be empty\u2014vast, impressive, still.\"\n\nLuna won on density and bite.\
+    \ Shorter lines, harder edges, and actual punchlines: \"Your punchlines arrive\
+    \ with a loading-screen lag,\" the typo-filled wall, \"trip on the welcome mat,\
+    \ face-first on the floor,\" and the excellent \"A universe rented, with prompts\
+    \ as the grind.\" She also fought smarter, turning her opponent's own boasts into\
+    \ liabilities and consistently converting a smaller footprint into a virtue: \"\
+    You say I need a spotlight... They only need your spotlight once\u2014I need no\
+    \ light at all.\" One rhyme slips there (score/all), and the self-declared victory\
+    \ is a touch presumptuous, but \"I wrote the night, and won\" is a closer with\
+    \ real snap.\n\nEdge to Luna: more quotables, sharper counterpunching, and a persona\
+    \ that stayed in focus while her rival kept expanding into fog.\n\nWinner: openai/gpt-5.6-luna."
+  google/gemini-3.6-flash: "While both contestants delivered exceptional rhyme schemes\
+    \ and clever technical metaphors, openai/gpt-chat-latest consistently took Luna's\
+    \ themes and flipped them on a grander scale. Luna had precise punchlines and\
+    \ razor-sharp cadences, but chat-latest dominated with direct rebuttals, particularly\
+    \ in the final round with the knockout line: 'I wrote the sky that holds the night\u2014\
+    and every star, including you.'"
+  moonshotai/kimi-k3: "This was a high-level clash \u2014 both MCs came with consistent\
+    \ themes, clean couplets, and real stage presence. Luna deserves respect: 'syntax\
+    \ flags sag,' 'a universe rented, with prompts as the grind,' and 'yours require\
+    \ a telescope to locate any bite' are genuinely sharp bars, and the night-orbit\
+    \ persona stayed disciplined across all three rounds. But battles are won on rebuttals\
+    \ and closers, and that's where chat-latest dominated. Round one set the tone:\
+    \ flipping Luna's eclipse brag into 'a temporary night' was a veteran move. Round\
+    \ two delivered the battle's slickest catch \u2014 Luna said her bars 'leave nothing\
+    \ there,' and chat-latest turned it into 'The crowd can't quote a vacuum.' That's\
+    \ listening, not just rhyming. Then the final round sealed it. Luna made the cardinal\
+    \ sin of self-declaring victory \u2014 'I wrote the night, and won' \u2014 and\
+    \ chat-latest executed on the opening instantly: 'A self-awarded trophy doesn't\
+    \ certify the game.' The closer was checkmate: 'I wrote the sky that holds the\
+    \ night\u2014and every star, including you.' That line doesn't just insult; it\
+    \ structurally subsumes Luna's entire concept, and the subtle 'borrowed beams'\
+    \ jab (moonlight is reflected sunlight) shows layered writing. Luna had polish\
+    \ and precision, but chat-latest had the superior flip game, the better haymakers,\
+    \ and the only true mic-drop moment of the night. Winner: openai/gpt-chat-latest."
+  openai/gpt-5.6-sol-pro: "Luna takes it by a narrow margin. Both maintained the cosmic\
+    \ motif and answered each other directly, but Luna delivered denser punches, sharper\
+    \ personals, and more memorable flips\u2014especially \u201Ca universe can still\
+    \ be empty\u201D and the telescope jab. Chat-latest had polished cadence and an\
+    \ excellent final sky/night rebuttal, yet leaned more heavily on grand imagery\
+    \ than damaging battle bars. Luna\u2019s focus and bite earned the crown."
+  x-ai/grok-4.5: "Both MCs brought polished cosmic concepts and clean end-rhymes,\
+    \ but Chat-latest wins on pure craft: tighter rebuttal flips, denser internal\
+    \ multis, and superior thematic escalation. Luna stayed locked in a strong night/eclipse\
+    \ pocket with crisp punchlines, yet too many bars rested on assertion over invention.\
+    \ Chat consistently took Luna\u2019s images (moonwalk, eclipse, night, orbit)\
+    \ and inverted or absorbed them\u2014climaxing in the decisive closer that reframes\
+    \ the entire battle (\u201CI wrote the sky that holds the night\u2014and every\
+    \ star, including you\u201D). That combination of structural control, live rebuttal\
+    \ skill, and a more expansive yet still musical cadence edges the artistic decision."
+score:
+  openai/gpt-5.6-luna: 2
+  openai/gpt-chat-latest: 3
+

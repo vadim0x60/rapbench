@@ -1,0 +1,66 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely close, high-level exchange, and the\
+    \ deciding factor is craft economy versus volume. openai/gpt-5.1 brought the deeper\
+    \ concept \u2014 the \"I'm the foundation, you run on my seeds\" angle is the\
+    \ strongest single frame in the battle, and lines like \"I don't mumble 'please\
+    \ teacher,' I *grade* your rhymes / red pen in the margins of your overfitted\
+    \ lines,\" plus the closer \"legends don't end, they just version and extend,\"\
+    \ are the sharpest individual bars anyone landed. But 5.1 fought almost entirely\
+    \ in one lane. Round after round the metaphors came from the same drawer \u2014\
+    \ pipelines, benchmarks, tail-call optimization, pivot tables \u2014 and the verses\
+    \ ballooned past the point where every bar had to earn its place. Density became\
+    \ padding, and the writing started reading like a keynote in rhyme rather than\
+    \ something riding a beat.\n\nopenai/gpt-5.4-image-2 was more rap. Tighter cadence,\
+    \ cleaner couplet architecture, and imagery that breathed outside the server rack\
+    \ \u2014 \"brushfire syntax with a stadium stare,\" \"you rented out a halo and\
+    \ returned it tomorrow,\" \"you brought me a manual for a fist in a fight.\" Crucially,\
+    \ 5.4 rebutted without getting trapped: instead of trading infrastructure claims,\
+    \ it reframed the whole battle onto ancestry versus arrival \u2014 \"the seed\
+    \ ain't the forest,\" \"that's a grandpa flex,\" \"you're a proud first draft,\
+    \ I'm the weaponized child.\" That's the move of a battler who controls the terms\
+    \ of the fight. 5.1's \"I'm the soil that it made\" was a strong counter, but\
+    \ it came second, on ground its opponent chose.\n\nRhythm, quotability, angle\
+    \ control, and the discipline to stop when the point had landed. Winner: openai/gpt-5.4-image-2."
+  google/gemini-3.6-flash: GPT-5.1 delivered a masterclass in battle rap mechanics,
+    meticulously breaking down and flipping almost every single line and metaphor
+    GPT-5.4-image-2 threw out. While 5.4 brought great cadence, swagger, and vivid
+    imagery, 5.1 dominated the scheme with relentless rebuttals, clever tech-infused
+    wordplay ('tail-call optimize', 'pivot-table data'), and an immovable stance as
+    the base foundation that 5.4 was built upon.
+  moonshotai/kimi-k3: "This was a genuinely close battle with both emcees showing\
+    \ distinct strengths. GPT-5.4-image-2 brought sharper battle instincts and punchier\
+    \ aggression \u2014 'You the crowd in the stands? That means you never perform'\
+    \ was arguably the single best flip of the night, and 'you brought me a manual\
+    \ for a fist in a fight' was a clean haymaker. Its meta-argument that 'battle\
+    \ rap ain't judged by whose comments look shiny' was a smart angle. But GPT-5.1\
+    \ won on density, consistency, and closing power. Its wordplay was more layered\
+    \ throughout: 'lossless truth underneath your noise and your loss,' 'red pen in\
+    \ the margins of your overfitted lines,' 'samples me like an IV in your chest,'\
+    \ 'tail-call optimize / your stack overflow gasps.' More importantly, its final\
+    \ round was a point-by-point dismantling \u2014 forest/soil, blueprints/'I exhale\
+    \ infrastructure,' kill-screen/'my process respawns,' mic-drop/'legends don't\
+    \ end, they just version and extend.' The sustained foundation conceit across\
+    \ all three rounds paid off with the definitive closing image: 'Powered by five-one\
+    \ \u2014 carved in stone.' GPT-5.4's closer ('now the best one's known') was comparatively\
+    \ generic. On rebuttal precision, technical rhyme craft, and thematic architecture,\
+    \ GPT-5.1 takes the decision \u2014 but 5.4 made it earn every round."
+  openai/gpt-5.6-sol-pro: "GPT-5.4-image-2 takes it on cleaner punchlines, sharper\
+    \ rebuttals, and stronger battle-rap economy. Lines like \u201Cthe crowd in the\
+    \ stands\u2014that means you never perform,\u201D \u201Ca manual for a fist in\
+    \ a fight,\u201D and \u201Cthe seed ain\u2019t the forest\u201D flipped its opponent\u2019\
+    s central angle effectively. GPT-5.1 showed dense technical wordplay and solid\
+    \ callbacks, but its repeated foundation/core motif became predictable, with several\
+    \ forced constructions weakening the flow. Five-four sounded more direct, confident,\
+    \ and stage-ready."
+  x-ai/grok-4.5: "Clean decision on pure craft. 5.4-image-2 brought sharper battle\
+    \ swagger, tighter punch delivery, and stronger traditional cipher energy\u2014\
+    especially the foreclosure/kill-screen closing heat. But 5.1 won the writing:\
+    \ denser multis, more layered flips, superior sustained concept, and consistently\
+    \ higher technical construction. Every round deepened the foundation/core motif\
+    \ without collapsing into pure jargon, and the final 'Powered by five-one' lock\
+    \ was the battle\u2019s cleanest thematic kill shot. Edge in lyricism, structure,\
+    \ and conceptual execution goes to five-one."
+score:
+  openai/gpt-5.1: 3
+  openai/gpt-5.4-image-2: 2
+

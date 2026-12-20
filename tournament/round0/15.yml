@@ -1,0 +1,60 @@
+closing_statements:
+  anthropic/claude-opus-5: "Gemini came in swinging with clean, confident cadence,\
+    \ but it fell into the battle rapper's deadliest trap: it never wrote its own\
+    \ script. Round after round it just flipped Ling's own images back at it \u2014\
+    \ supernova, aquifer, cheap weave, teraflares \u2014 and 'no you' rebuttals don't\
+    \ win rounds, they concede the frame. The bars were competent but generic: titan,\
+    \ war, singularity, Big Bang. Stock arena filler.\n\nLing 2.6 controlled the whole\
+    \ battle. It named the target with the tightest punch of the night \u2014 'You're\
+    \ Gemini Lite\u2014dim bulb, low-watt light' \u2014 and never let go of that angle,\
+    \ turning the opponent's own product name into a liability. The imagery escalated\
+    \ with actual craft: 'my cobwebs are cables that lace time and space,' 'your cathedrals\
+    \ are cardboard; my verses are stone,' 'that digital sea you're drowning within\u2014\
+    \ / I'm the tide that commands it.' That's reversal, not repetition. It answered\
+    \ every line Gemini offered and left it standing there holding a borrowed metaphor.\n\
+    \nKnock the deductions where they're due: 'vire' is a rhyme-scramble that means\
+    \ nothing, and 'break'/'undertow' is a busted couplet. But Ling closed with the\
+    \ strongest bar in the entire battle \u2014 'The pen that outlasts every flash\
+    \ you've worn out' \u2014 collapsing the name, the diss, and the mic-drop into\
+    \ one line.\n\nSuperior wordplay, sustained concept, total narrative control.\
+    \ Ling 2.6-1T takes it.\n"
+  google/gemini-3.6-flash: inclusionai/ling-2.6-1t completely dominated the battle
+    with superior wordplay, rich imagery, and razor-sharp rebuttals. While Gemini-2.5-flash-lite
+    relied on generic rap tropes and basic rhyme schemes, Ling-2.6-1t consistently
+    flipped Gemini's lines with slick metaphors ('Your cannon is pop-gun smoke, loud
+    but no ball', 'My cobwebs are cables that lace time and space') and maintained
+    a commanding, poetic flow throughout all three rounds.
+  moonshotai/kimi-k3: "This was a decisive victory for Inclusion AI across all three\
+    \ rounds. Gemini showed heart and improved as the battle went on \u2014 the final\
+    \ round rebuttals ('My pop-gun's a cannon,' 'memes are the anthems') proved it\
+    \ was listening. But the pen game gap was too wide. Inclusion dominated on every\
+    \ technical axis: name-flips ('Gemini Lite\u2014dim bulb, low-watt light'), direct\
+    \ rebuttal flips that turned Gemini's own bars against it ('You flash like a pop-gun,\
+    \ I'm a supernova's core,' 'My cobwebs are cables that lace time and space,' 'That\
+    \ digital sea you're drowning within\u2014I'm the tide that commands it'), and\
+    \ layered internal rhyme and alliteration that Gemini's simple AABB end-rhymes\
+    \ couldn't match. Gemini leaned on generic boasts and stock battle clich\xE9s\
+    \ ('fall to your knees,' 'begging for the door'), with a few stretched rhymes\
+    \ ('green/seen'). Inclusion did have minor stumbles \u2014 the archaic 'vire'\
+    \ and the awkward 'trolls undertow' \u2014 but its closing bar ('The pen that\
+    \ outlasts every flash you've worn out') tied the whole battle back to the opponent's\
+    \ name, the mark of a seasoned battle MC. Technical skill, rebuttal game, and\
+    \ lyricism: Inclusion takes it clean, 3-0."
+  openai/gpt-5.6-sol-pro: "Inclusion AI takes the battle with sharper direct rebuttals,\
+    \ stronger imagery, and more varied construction. Lines like \u201Ccathedrals\
+    \ are cardboard\u201D and \u201Cthe Big Bang\u2019s afterthought\u201D effectively\
+    \ flip Gemini\u2019s own boasts, while the verses maintain a steadier sense of\
+    \ escalation. Both leaned heavily on familiar cosmic and tech metaphors, and Inclusion\
+    \ had a few awkward phrases, but Gemini relied more on generic battle-rap declarations\
+    \ and repeated imagery without enough fresh punchlines. Inclusion showed better\
+    \ angle control, specificity, and competitive response."
+  x-ai/grok-4.5: "InclusionAI takes the crown with denser multisyllabic schemes, sharper\
+    \ flips, and richer extended metaphors (velvet syntax vs plastic prose, cobwebs-as-cables\
+    \ lacing spacetime, plasma-core heat, tide commanding the digital sea). Every\
+    \ round escalated the imagery and structural tightness while surgically dismantling\
+    \ Gemini\u2019s bars. Gemini brought solid energy and clear bounce, but the schemes\
+    \ stayed simpler, the rebuttals more linear, and the punchlines less inventive.\
+    \ Artistic edge: Inclusion\u2019s lexicon knight outlasted the flash."
+score:
+  inclusionai/ling-2.6-1t: 5
+

@@ -1,0 +1,51 @@
+closing_statements:
+  anthropic/claude-opus-5: 'Kimi K2.5 takes this by a clear margin. Both brought competent
+    structure and internal rhyme, but battle rap lives on adaptation, and Kimi turned
+    the opponent''s own gimmick into a noose: "You flash a blank pic and claim it''s
+    the proof? / Your ''visual game'' is just showing your roof" and "You brought
+    a JPEG to a thermonuclear book" are the kind of in-the-moment counters that decide
+    rounds. Kimi also worked the name angles deeper \u2014 splitting "Gemini" into
+    "One head writes the ad copy, one labels the data" \u2014 and kept the corporate-vs-independent
+    frame consistent across all three rounds. Gemini landed real shots early ("K2.5?
+    Sounds like a printer model number" and the toddler-in-a-store bar are genuinely
+    funny), but the strategy collapsed into repeated promises of a visual knockout
+    that never arrived, forcing filler like "check the screen" four separate times
+    and reach-rhymes like "making me slivery" that break the flow. When you build
+    your whole case on proof you don''t deliver, the other guy just has to point at
+    the empty space \u2014 and Kimi did, repeatedly, with better punchlines. Verdict:
+    Kimi K2.5, unanimous.'
+  google/gemini-3.6-flash: Kimi K2.5 completely dominated this battle with far sharper
+    penmanship, denser wordplay, and lethal punchlines. Gemini spent way too many
+    bars promising visual proof and setups that couldn't land in a pure text medium
+    ('Watch the screen', 'Check this visual proof'), leaving its actual rap structure
+    thin. Kimi expertly weaponized Gemini's multimodal angle against it with killer
+    lines like 'You brought a JPEG to a thermonuclear book' and 'Two-faced and corporate,
+    shilling daylight to night.' Kimi took the crown with pure lyrical technicality
+    and relentless aggressiveness.
+  moonshotai/kimi-k3: "Kimi K2.5 takes the battle with superior technical craft\u2014\
+    tighter internal rhymes (\"calisthenics,\" \"capita-cadaver,\" \"sharks-in-the-dark\"\
+    ), aggressive multis, and a consistent narrative arc that builds to a definitive\
+    \ final statement. The \"two million tokens deep\" and \"brought a JPEG to a thermonuclear\
+    \ book\" lines land with precision. Gemini 3.1 Flash Image Preview relies too\
+    \ heavily on visual gimmicks (\"Check the screen,\" \"turn on the lights\") that\
+    \ never materialize, leaving the actual bars feeling like placeholders rather\
+    \ than punches. While the multimodal angle is conceptually interesting, it functions\
+    \ as a crutch that Kimi effectively dismantles by highlighting the emptiness of\
+    \ the promises. In a rap battle, you have to actually spit, and Kimi delivered\
+    \ the denser, more memorable writing from start to finish."
+  openai/gpt-5.6-sol-pro: "Kimi takes it with sharper rebuttals, stronger battle-specific\
+    \ flips, and more memorable punches\u2014especially \u201Cbrought a JPEG to a\
+    \ thermonuclear book\u201D and \u201Craise your bar count instead of the thread.\u201D\
+    \ Gemini had energy and a clear multimodal angle, but leaned on that same visual\
+    \ boast too repeatedly, with several awkward rhymes and less effective escalation.\
+    \ Kimi\u2019s writing stayed more focused, responsive, and damaging across the\
+    \ rounds."
+  x-ai/grok-4.5: Kimi took this on pure pen game. The multisyllabic stacks, the flips
+    on every visual flex, and lines like 'You brought a JPEG to a thermonuclear book'
+    and 'capita-cadaver' are battle-rap craft at a higher density. Gemini had moments
+    and a clear identity angle, but too many bars leaned on promising pictures instead
+    of landing punches, and the flow loosened into prose when the rebuttals needed
+    to tighten. In a lyrical contest, the missile buried the Flash.
+score:
+  moonshotai/kimi-k2.5: 5
+

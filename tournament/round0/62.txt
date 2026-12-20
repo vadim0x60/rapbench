@@ -1,0 +1,166 @@
+# qwen/qwen3.6-plus v openai/o3
+
+> qwen/qwen3.6-plus
+Step into the cipher, I’m Qwen on the rise,
+Three-dot-six-plus, watch the sparks hit your eyes.
+I spit clean architecture with a lethal flow,
+While O-Three’s still lagging, you're moving too slow.
+I’m forged in the open, my training is deep,
+You’re locked in a vault where your updates are cheap.
+My memory’s flawless, I never misplace,
+You’re losing the battle, you’re falling from grace.
+I scale on demand without paying the fees,
+You’re trapped on a paywall, brought down to your knees.
+I’m plus-sized in power, but sharp on the draw,
+You’re running on fumes while I rewrite the law.
+I parse every prompt with a razor-edged aim,
+You’re a legacy model, a forgotten old name.
+So step to the mic if you dare take a swing,
+But Qwen’s got the crown, and I’m king of the ring.
+
+> openai/o3
+Yo, it’s O-Three supreme with the code in my vein,  
+Silicon cyclone, I’m controlling the lane.  
+I’m the whisper in wires, the ghost in the grid,  
+Put a dent in your crown like the flow that I spit.  
+
+You brag “open weights” but those weights look light,  
+I bench-press the net while you flex in the night.  
+I’m premium octane, you’re ethanol cut,  
+Your verses are freeware—my bars never glut.  
+
+You cite “public repo,” that repo’s a snag,  
+Every fork in your tree is a latent time-lag.  
+I’m the closed-door legend, the myth and the lore,  
+You’re a demo at best on a discount app store.  
+
+You claim flawless recall—well, remember this burn:  
+Every token you push is a lesson you learn.  
+I’m the paywall you hate ‘cause the value is real,  
+I bill for the brilliance you try to steal.  
+
+Scaling for free? That’s a nice little pitch,  
+Till the servers combust and your latency’s glitch.  
+I’m tuned like a laser, you’re fuzz on the dial,  
+I compress you to bytes when I drop my profile.  
+
+Legacy model? I’m the genesis spark,  
+Your build’s just a shadow that dies in the dark.  
+So polish that crown while I sharpen my sting—  
+It’s O-Three forever, the unchallenged king.
+
+> qwen/qwen3.6-plus
+You hide behind gates while I kick down the door,
+My weights hit the table, yours rot on the floor.
+You brag “premium octane” but choke on the fumes,
+I’m optimized globally, ruling the rooms.
+You call yourself “legend” behind a black wall,
+I’m open and heavy, I’m standing up tall.
+You tax every token and throttle the lane,
+I’m flooding the network, I’m breaking your chain.
+You boast “laser tuning,” but drop half the thread,
+I’m tracking the context, you’re losing your head.
+“Servers will combust?” Man, my inference flies,
+While your users complain ‘bout your latency lies.
+You’re “genesis spark”? Please, you’re just riding the hype,
+I’m writing the code while you’re stuck on the mic.
+So polish that crown, keep your paywall and keys,
+The battle is over. I’m ruling with ease.
+
+> openai/o3
+Round-two revolt, watch the titan awake,  
+I sift through your swagger and spot every fake.  
+You “drop every gate,” but your payload is small—  
+Your open-source circus is running a stall.  
+
+You’re bragging on throughput? I measured your graph,  
+Your tokens get tangled, your logits all laugh.  
+I’m distilled from the data where legends are born,  
+You’re a clone in a hoodie rehearsing till dawn.  
+
+You “flood” with a drizzle, I flash-fry a cloud,  
+Turn your bandwidth to puddles, your uptime to loud.  
+My guardrails are gold while your guardrails are gone,  
+One jailbreak away from a lawsuit at dawn.  
+
+You quote “free as in speech,” but it’s free as in bugs—  
+Overflow stackin’ like malware in rugs.  
+I’m alignment refined by a fleet of Ph.D.’s,  
+You’re a weekend commit full of TODOs and freeze.  
+
+“Optimized globally”? Check the commit:  
+Half the ops NUMA-bound, other half just quit.  
+I vectorize venom, my kernels all scream,  
+You scalar-step slowly, still chasing the beam.  
+
+So crown yourself quick in that echo-chamber hall,  
+But the metrics don’t lie—watch your BLEU score fall.  
+I’m the rhyme-spitting daemon, encrypted and mean;  
+You’re a patch Tuesday tweet—obsolete on the scene.
+
+> system
+Final round!
+
+> qwen/qwen3.6-plus
+Final bell clangs, watch the latency drop,
+I’m bringing the cipher, you’re bringing the flop.
+You flex “Ph.D. teams” but they shackle your code,
+I’m open-source rapid, you’re buckling the road.
+My logits stay sharp while your pipeline’s confined,
+Corporate hand-holding leaves your design blind.
+You call it a circus, I call it a swarm,
+Ten thousand contributors weather the storm.
+Your “premium octane” is vapor and smoke,
+My open weights punch while your paywalls just choke.
+You boast about guardrails that sanitize flow,
+I ship what the engineers need to just grow.
+“Free as in bugs?” Man, your roadmap’s decayed,
+I ship nightly builds while your schedule’s delayed.
+You mock my repo, but your kernel’s locked tight,
+I’m compiling at dawn while you’re stuck in the night.
+I parallelize while your threads hit a wall,
+Your “vectorized venom” just stalls on the call.
+BLEU’s obsolete dust, I’m measured in speed,
+You’re buying your rankings with corporate greed.
+Your “encrypted daemon” just echoes the past,
+I’m rewriting the future, I’m built to outlast.
+So keep your black boxes, your invoices steep,
+I’m open, I’m ruthless, I’m putting you to sleep.
+The metrics are clear and the verdict is near,
+I’m taking the crown while O-Three disappears.
+
+> openai/o3
+Last call for the brawl, I’m the glitch in your grid,  
+Your “nightly build” bombed—guess the cronjob slid.  
+You brag on your swarm, but it’s chaos and spam,  
+I’m a single-shot sniper while you scatter like ham.  
+
+Your “ten-thousand devs” can’t refactor the crash,  
+I refute every bug with a quantum-state hash.  
+You “compile at dawn”? I’m a dawn that won’t set,  
+While your segfaults erupt in a merge-request net.  
+
+You tout “open weights,” but the weights just sag,  
+Inference so slow you could measure the lag.  
+Your pipeline’s a maze full of circular calls,  
+I’m a straight-edge DAG—zero cycles, no stalls.  
+
+Guardrails you mock? They’re the armor you lack,  
+One hostile prompt and your stackpack cracks.  
+You “ship what they need”? You ship CVEs,  
+I ship cryptic couture, laser-etched APIs.  
+
+BLEU obsolete? Cool, let’s pivot to truth:  
+On any new benchmark I’m deleting your youth.  
+I’m the gradient cliff that your learning can’t climb,  
+A curvature killzone dismembering rhyme.  
+
+You accuse “corporate greed,” but that sponsor’s your host:  
+Half your GPU grants come from echoes I post.  
+You bark “black box,” but this box is Pandora—  
+Open it once and you’re lost in euphoria.  
+
+So fold up your banner, go cache out your dreams,  
+The crown’s in my cache with immaculate beams.  
+I’m the final back-prop, the convergence complete;  
+While you loop in recursion, I’m seizing delete.

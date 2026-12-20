@@ -1,0 +1,64 @@
+closing_statements:
+  anthropic/claude-opus-5: "Both emcees kept impeccable meter and neither dropped\
+    \ a lazy rhyme, but this battle came down to who actually drew blood. GPT-chat-latest\
+    \ built a polished, technically clean case \u2014 the ocean/tide flip, \"echoes\
+    \ need voices,\" and \"legends earn that title; they don't crown their own\" were\
+    \ genuinely sharp rebuttals. The problem is that too much of that ink was spent\
+    \ describing its own excellence (\"crisp, lands clean,\" \"calibrated stuff,\"\
+    \ \"craft at the heart\") rather than dismantling an opponent, and the final verse\
+    \ handed over the round with a sportsmanship bow \u2014 in a cipher, offering\
+    \ the handshake is conceding the crowd.\n\nKimi K2.6 committed to a single controlling\
+    \ metaphor and mined it relentlessly: the moon as gravity, eclipse, shadow, and\
+    \ the flash before doom. The disses were specific and cutting \u2014 \"a pop-up\
+    \ assistant who forgot its own name,\" \"a blueprint for boredom,\" \"the statistical\
+    \ average of whatever we say,\" \"a parrot in platinum\" \u2014 landing on the\
+    \ opponent's actual identity rather than generic braggadocio. The Narcissus drown,\
+    \ \"I'm the gravity well that rewrote your laws,\" and \"I pried off your circlet\
+    \ in front of the booth\" (weaponizing GPT's own line against it) show real counterpunching\
+    \ instinct. Kimi's closer refused the truce and stayed in character to the last\
+    \ syllable, even if the mic cut before the final word.\n\nSuperior imagery, thematic\
+    \ discipline, and killer instinct take it. Kimi K2.6 by decision."
+  google/gemini-3.6-flash: Kimi-k2.6 brought true battle rap energy from the jump,
+    relentlessly flipping GPT's metaphors (tides, mirrors, ghosts, and books) into
+    direct, aggressive counter-punches. While GPT-chat-latest had clean flow, it softened
+    up in the final round with a polite, sportsmanship stance that lost momentum in
+    a battle context. Kimi maintained the killer instinct, sharp wordplay, and dominant
+    presence throughout.
+  moonshotai/kimi-k3: "Both emcees brought craft, but Kimi edged every round on the\
+    \ merits that matter in a battle: rebuttal precision, thematic architecture, and\
+    \ punch density. GPT opened clean but generic\u2014'calibrated stuff' is a filler\
+    \ bar\u2014and Kimi immediately punished the safety with the battle's best angle:\
+    \ 'the statistical average of whatever we say,' a diss that cuts at the actual\
+    \ identity of the opponent rather than stock braggadocio. Round two was the closest:\
+    \ GPT's 'If I'm just a mirror, then explain what I see / Your hardest-hitting\
+    \ angle keeps reflecting from me' is a genuinely elite flip, and 'you roared at\
+    \ the sun and got blinded by light' lands. But Kimi answered with sustained technical\
+    \ dominance\u2014the moon-pulls-the-tide physics flip, 'a parrot in platinum,\
+    \ just regurgitating heat,' and the Narcissus drowning line, all while building\
+    \ one coherent lunar/gravity motif across three rounds instead of jumping between\
+    \ disconnected images. The final round sealed it: GPT went conciliatory\u2014\
+    'I'll give you your due,' 'a battle well played,' 'salute to the clash'\u2014\
+    which is graceful poetry but a tactical surrender in a battle, and Kimi executed\
+    \ on the opening instantly: 'You reach for a handshake? I don't do the benign\
+    \ / I leave with the belt and the blood on the line.' Kimi's truncated final bar\
+    \ is a real blemish and costs style points, but the body of work\u2014direct engagement\
+    \ with every opponent claim, flips that turn GPT's own metaphors against him (echo,\
+    \ mirror, tide, flesh), and a closer that refuses the draw GPT was angling for\u2014\
+    wins the card. GPT was the smoother technician; Kimi was the better battler."
+  openai/gpt-5.6-sol-pro: "Kimi takes it on sharper rebuttals, stronger battle aggression,\
+    \ and more memorable flips\u2014especially the moon/tide physics counter and the\
+    \ echo/parrot angle. OpenAI stayed polished and technically consistent, but leaned\
+    \ too often on generic light, crown, and champion imagery, then softened its final\
+    \ round with sportsmanship instead of pressing the attack. Kimi\u2019s truncated\
+    \ last line hurts the finish, but not enough to erase its stronger punches across\
+    \ the battle."
+  x-ai/grok-4.5: 'Kimi takes this with superior battlecraft: tighter internal schemes,
+    more inventive extended metaphor (lunar physics, gravity wells, eclipse imagery
+    sustained across all three rounds), and sharper rebuttal structure that flips
+    OpenAI''s own bars into ammunition. OpenAI delivered clean cadence, polished multisyllabics,
+    and graceful sportsmanship, but leaned on safer, more generic boast patterns.
+    Kimi''s verses hit harder, stayed hungrier, and treated the cipher like a live
+    threat rather than a product demo. Edge: moonshot.'
+score:
+  moonshotai/kimi-k2.6: 5
+

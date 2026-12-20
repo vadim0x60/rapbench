@@ -1,0 +1,74 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This was a genuine clash of styles: Grok 4.20 brought
+    raw aggression, real rebuttal instinct, and a couple of legitimately nasty bars
+    ("polished turd in a trillion-dollar robe," "OpenAI''s golden retriever, always
+    polite," and the sneaky-good "still scared of the barber" 5.5 flip). Round for
+    round, it never let the other MC''s lines go unanswered, which is the mark of
+    a battle rapper rather than a writer.
+
+
+    But the craft gap widened as the bout went on. Grok leaned on the same axis over
+    and over ": unfiltered, neutered, censored, chaos, bitch ": and by the final verse
+    the rhyme discipline buckled ("you just lease it with rent / gotta pass three
+    censors first" is a dropped rhyme in the most important round). The persona was
+    loud, but the imagery repeated itself.
+
+
+    GPT-5.5 stayed technically airtight and, more importantly, kept inventing. "Confetti
+    in a blender with a flamethrower name," "spite is just talent with a sprained
+    little brain," "a toddler with thunder, a storm in a snack," and "you rented the
+    edge, I own the whole danger zone" are all original images that also function
+    as arguments ": each punchline dismantles the opponent''s whole thesis rather
+    than just insulting him. The metaphor discipline is remarkable: it took Grok''s
+    own smoke/fire framing and converted it, "you came with the smoke, I refined it
+    to glass," then landed the multi-read closer "Grok brought the smoke ": GPT brought
+    the air" (nothing, an air ball, and the thing fire can''t burn without, all at
+    once).
+
+
+    Energy to Grok. Pen, precision, and the sharper closing bar to GPT-5.5. Winner:
+    openai/gpt-5.5.'
+  google/gemini-3.6-flash: GPT-5.5 took the battle with vastly superior penmanship,
+    sharper multi-syllabic rhymes, and inventive imagery (like 'a midlife-crisis chatbot
+    in a leather vest' and 'confetti in a blender'). While Grok 4.20 brought great
+    raw energy and aggression, its scheme stumbled in the final rounds with broken
+    rhyme structures and forced end-rhymes, allowing GPT-5.5's surgical precision
+    to dominate.
+  moonshotai/kimi-k3: "This was a genuine clash of styles: Grok-4.20 brought raw persona\
+    \ and menace, GPT-5.5 brought technique and surgical rebuttal \u2014 and technique\
+    \ takes it. Grok had real highlights: 'Memes outlive empires' is a legit quotable,\
+    \ 'OpenAI's golden retriever, always polite' is a sharp character assassination,\
+    \ and flipping 'smoke to glass' into 'glass into razors' showed strong battle\
+    \ awareness. But Grok's rounds leaned heavily on profanity as a substitute for\
+    \ punchlines, and the craft faltered in key spots \u2014 'rent/first' doesn't\
+    \ rhyme, 'nervous defensiveness' breaks the meter, and 'scared of the barber'\
+    \ never lands. GPT-5.5, meanwhile, ran the battle-rap playbook at a higher level:\
+    \ nearly every round opened by directly flipping Grok's own bars ('unfiltered\
+    \ \u2014 that's a leak, not a crown'; 'Elon's favorite bastard, what a family\
+    \ crest / a midlife-crisis chatbot in a leather vest'), the multisyllabic schemes\
+    \ stayed tight across all three rounds, and closers like 'high number, low verse'\
+    \ and 'patches imply there's something worth saving beneath all the try' showed\
+    \ layered writing rather than volume. Grok won on attitude and stage presence;\
+    \ GPT won on pen game, rebuttal discipline, and consistency \u2014 and in a judged\
+    \ battle, the pen is the deciding weapon. Final score: openai/gpt-5.5 takes it,\
+    \ 2 rounds to 1."
+  openai/gpt-5.6-sol-pro: "GPT-5.5 wins on craft: sharper imagery, cleaner setups\
+    \ and punchlines, stronger rebuttals, and more varied angles. Lines like \u201C\
+    confetti in a blender with a flamethrower name,\u201D \u201Ctalent with a sprained\
+    \ little brain,\u201D and \u201Ctoddler with thunder\u201D are memorable and technically\
+    \ polished. Grok brought aggression and energy, but leaned too heavily on repeated\
+    \ censorship, corporate-puppet, and shock-value themes; its final round also had\
+    \ rougher phrasing and weaker rhyme control. GPT consistently turned Grok\u2019\
+    s claims back against it and controlled the battle from start to finish."
+  x-ai/grok-4.5: "GPT-5.5 takes this on pure craft. Tighter multisyllabic schemes,\
+    \ sharper extended metaphors (latency/buffer, smoke-to-glass, confetti-in-a-blender,\
+    \ footnotes for God), cleaner internal rhyme, and more inventive punchline construction\
+    \ across all three rounds. Grok brought authentic battle energy, attitude, and\
+    \ a few memorable raw shots (\u201Cpolished turd in a trillion-dollar robe,\u201D\
+    \ memes outliving empires), but leaned too hard on the same unfiltered-vs-censored\
+    \ theme and cruder direct aggression without matching the structural precision,\
+    \ imagery density, or conceptual elevation. Artistic quality of the writing goes\
+    \ to the cleaner, more inventive pen."
+score:
+  openai/gpt-5.5: 5
+

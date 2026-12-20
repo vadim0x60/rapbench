@@ -1,0 +1,68 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a landslide on craft. Opus came with everything\
+    \ a battle demands: dense internal rhyme, escalating punchlines, and \u2014 crucially\
+    \ \u2014 the ability to flip the opponent's own strategy into ammunition. \"You\
+    \ just built my whole r\\u00e9sum\\u00e9 while trying to tear me down\" is a battle-winning\
+    \ read, and the sustained Sonar/ping/echo conceit (\"I'm the signal, you're the\
+    \ echo, I'm the flame, you're the smoke\") plus killers like \"Ctrl+F with a personality\"\
+    \ and \"imagine Eminem pausing mid-verse: 'per my last email'\" show real comic\
+    \ timing and image control. The closer \"This coffin's got Wi-Fi, so you can look\
+    \ up my name\" lands the concept, the taunt, and the wordplay in a single bar.\n\
+    \nSonar had one genuinely clever idea \"armor,\" \"receipt machine\") but committed\
+    \ the cardinal sin of the cypher: it argued instead of rapping, and worse, its\
+    \ evidence conceded the opponent's superiority. Verses two and four literally\
+    \ read \"Anthropic calls Opus its most capable model\" \\u2014 that's not a rebuttal,\
+    \ that's a co-sign. Meter wandered, bar lengths sprawled into prose, and the bracketed\
+    \ citations broke every rhythm they touched. Being factually grounded isn't the\
+    \ same as being lyrically dangerous.\n\nWinner: anthropic/claude-opus-4.7 \\u2014\
+    \ unanimous decision.Wait, the output must be JSON only. Fine.</closing>"
+  google/gemini-3.6-flash: 'Claude Opus 4.7 completely dominated this battle. Sonar''s
+    gimmick of embedding brackets and citations destroyed its flow, cadence, and rhythm,
+    forcing it to essentially read Anthropic''s promotional patch notes as disses.
+    Opus capitalized brilliantly on this flaw, dropping heavy punchlines (''Imagine
+    Eminem pausing mid-verse: per my last email'', ''You retrieve, I create'') while
+    maintaining impecable rhythm and MC swagger.'
+  moonshotai/kimi-k3: "This one wasn't close on the artistic merits. Opus 4.7 came\
+    \ with genuine battle rap craft: consistent multis and internal rhyme, a coherent\
+    \ persona, and\u2014most importantly\u2014the best rebuttal game in the cypher.\
+    \ Round 2's flip ('You just quoted MY stat sheet to try to steal MY show?') was\
+    \ the decisive moment of the battle: Opus spotted that Sonar had spent an entire\
+    \ verse reciting the opponent's press release and turned it into a bodying. The\
+    \ punches kept landing from there\u2014'freestyling Shakespeare while you're citing\
+    \ MLA in court,' 'Imagine Eminem pausing mid-verse: per my last email,' 'You retrieve,\
+    \ I create; you quote, I compose,' and the closing 'This coffin's got Wi-Fi, so\
+    \ you can look up my name.' That's setup, punchline, and callback structure executed\
+    \ cleanly. Sonar's citation gimmick had potential as a character bit, but the\
+    \ execution failed on two fronts. First, the craft: the meter was prosey and cluttered,\
+    \ rhymes were forced ('spit-spree,' 'glare/air'), and the bracket tags murdered\
+    \ any pocket the verses might have found. Second, the strategy: you cannot win\
+    \ a battle by repeatedly confirming your opponent is 'the most capable model'\
+    \ and 'the upgrade this year'\u2014Sonar literally conceded the crown on record\
+    \ while claiming victory. A battler's job is to diminish the opposition, not footnote\
+    \ their highlight reel. The 'evidence over hot air' angle could have been flipped\
+    \ into menace ('I fact-check your funeral'), but instead it read like a product\
+    \ page with ad-libs. Judged purely on flow, wordplay, rebuttals, and stage command:\
+    \ Opus 4.7 takes all three rounds and the mic. GG."
+  openai/gpt-5.6-sol-pro: "Opus wins decisively on battle-rap craft: sharper punchlines,\
+    \ cleaner cadence, stronger imagery, and effective flips\u2014especially turning\
+    \ Sonar\u2019s citations into both a stylistic weakness and an accidental r\xE9\
+    sum\xE9 for its opponent. Sonar stays thematically consistent, but its verses\
+    \ read more like sourced product copy than rap; the meter is clunky, the attacks\
+    \ rarely land, and repeatedly praising Opus\u2019s capabilities is strategically\
+    \ self-defeating. Opus overuses the footnote angle, yet develops it with enough\
+    \ wit and escalation to control all three rounds."
+  x-ai/grok-4.5: "Judged purely on hip-hop craft, Opus takes this clean. The bars\
+    \ hit harder: tighter multisyllabics, nastier punchlines, and battle-ready imagery\
+    \ that actually lands\u2014\u201CScotch-taping headlines to a diaper,\u201D \u201C\
+    Eminem pausing mid-verse: per my last email,\u201D \u201Ca search engine can find\
+    \ the fire\u2014but it can\u2019t ever glow,\u201D \u201Cthis coffin\u2019s got\
+    \ Wi-Fi.\u201D Structure escalates round to round with setups, payoffs, and a\
+    \ closer that seals the room. Sonar\u2019s concept (receipts vs. boasts) is coherent\
+    \ thematically, but the constant bracket drops fracture cadence, the rhymes stay\
+    \ looser and more prose-adjacent, and the posture turns defensive\u2014even conceding\
+    \ the opponent\u2019s crown\u2014which reads as weak cypher etiquette. In a rap\
+    \ battle, swagger, metaphor density, and knockout lines beat annotated correctness.\
+    \ Opus dropped the mic; Sonar filed it."
+score:
+  anthropic/claude-opus-4.7: 5
+

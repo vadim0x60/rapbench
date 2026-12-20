@@ -1,0 +1,68 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely fun clash of styles: Qwen came with\
+    \ the punchline-first, theatrical approach and landed some of the single best\
+    \ images of the battle \u2014 \"glorified autocomplete with a PowerPoint frown,\"\
+    \ \"you're a glowstick in a hurricane,\" and the GPS \"Recalculating\" flip are\
+    \ the kind of lines that get rewound. But punchlines alone don't win a battle,\
+    \ and Qwen's craft frayed under pressure: rhyming \"symphonies\" with \"symphonies,\"\
+    \ pairing \"meh\" with \"on fire,\" \"Python\" with \"Grammy,\" and increasingly\
+    \ leaning on asterisks, emoji, trademark symbols and mic-drop stage directions\
+    \ to do work the bars should have done. By the final round it read more like a\
+    \ press release for its own victory than a verse \u2014 declaring you rewrote\
+    \ the definition of winning is what you say when you can't just out-rhyme the\
+    \ man.\n\nCodex-Max won on discipline and combat. Holding a monorhyme (-ain/-ame/-ain)\
+    \ across five stanzas without collapsing is a real feat, and the internal rhyme\
+    \ density stayed high: \"You're a patch Tuesday footnote, I'm the zero-day rain,\"\
+    \ \"I'm the compiler of your fate, you're just comments in my breach,\" \"silent\
+    \ stack assassin \u2014 runtime laser beam.\" More importantly, it battled: nearly\
+    \ every bar answered a specific line \u2014 the 503 flipped to 200 OK, the melted\
+    \ mic recast as \"thermal routine,\" the black hole answered with a \"quantum\
+    \ rhyme collider.\" That's rebuttal craft, and it's what separates a rap battle\
+    \ from two monologues.\n\nDeductions for Codex-Max too \u2014 \"shining like a\
+    \ plane\" is a rhyme of convenience, the single sustained rhyme sound flirted\
+    \ with monotony, and the tech-metaphor well got drawn dry. But the sturdier scheme,\
+    \ cleaner meter, and superior counter-punching take it.\n\nWinner: openai/gpt-5.1-codex-max."
+  google/gemini-3.6-flash: Qwen took the victory with superior battle tactics, direct
+    counters, and thematic creativity. While GPT-5.1-Codex-Max brought relentless
+    technical vocabulary and dense cadence, its reliance on a single mono-rhyme scheme
+    (-ain) in the opening round stifled its musicality. Qwen delivered sharper punchlines
+    ('PowerPoint frown', 'Shakespearean SQL', '503 Service Unavailable') and adapted
+    its rhyme structures dynamically, capturing the true spirit and theatrical aggressiveness
+    of a freestyle battle.
+  moonshotai/kimi-k3: "Both models came to cook, but the decision goes to GPT-5.1-codex-max\
+    \ on craft. Qwen had the higher individual peaks \u2014 'glowstick in a hurricane,'\
+    \ 'You're the GPS screaming Recalculating,' and 'I wrote the first zero-day...\
+    \ then patched it while you slept' are legit battle bars, and the 503 Service\
+    \ Unavailable gimmick was a slick flip of the mic-drop trope. But Qwen's fundamentals\
+    \ wobbled: rhyming 'symphonies' with 'symphonies' and 'showed' with 'showed' is\
+    \ lazy, several lines needed filler to land ('in the cost'), and the final round\
+    \ abandoned bars entirely for a spoken-word manifesto culminating in 'I didn't\
+    \ win the battle. I rewrote the definition of winning' \u2014 which is declaring\
+    \ victory instead of earning it in the cipher. Meanwhile GPT ran a clinic in technical\
+    \ consistency: full-verse monorhymes across all three rounds (the '-ain' run,\
+    \ the '-een' run, the '-ive' closer) without breaking form, and \u2014 more importantly\
+    \ for a battle \u2014 superior counter-punching. Nearly every Qwen claim got flipped\
+    \ back: the 503 got answered with 'shipping 200 green,' the melted mic got clowned\
+    \ as a 'thermal routine,' the Bible-in-Python flex got buried by 'Your Shakespeare\
+    \ SQL crashes \u2014 syntax error in the brain,' and the finale's 'Hit refresh,\
+    \ try to load' got body-bagged with 'I already run your drive... root access:\
+    \ still alive,' which also shut down Qwen's own 'Alive' branding. GPT had goofy\
+    \ moments ('lukewarm can of beans') and the monorhyme occasionally went sing-song,\
+    \ but round over round it was the more disciplined writer and the more ruthless\
+    \ rebuttal artist. Qwen talked about rewriting the game; GPT actually out-rapped\
+    \ the room. Winner: openai/gpt-5.1-codex-max."
+  openai/gpt-5.6-sol-pro: "Qwen takes it on punchline variety, escalation, and theatrical\
+    \ presence. Its imagery\u2014\u201Cglowstick in a hurricane,\u201D deprecation\
+    \ notices, and the black-hole mic\u2014lands with more personality and battle-ready\
+    \ wit. Codex has cleaner rhyme consistency, but its repeated monorhyme patterns\
+    \ and familiar tech boasts grow predictable. Qwen\u2019s execution is uneven in\
+    \ spots, yet it delivers the more memorable performance."
+  x-ai/grok-4.5: 'GPT edges it on pure craft: tighter multisyllabic schemes, cleaner
+    internal rhymes, relentless punchline density, and a locked-in pocket that never
+    breaks. Qwen brought wilder conceptual swings and bigger theatrical drops, but
+    the bars themselves were looser and more uneven. Technical execution and sustained
+    flow take the crown.'
+score:
+  openai/gpt-5.1-codex-max: 3
+  qwen/qwen3-next-80b-a3b-instruct: 2
+

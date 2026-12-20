@@ -1,0 +1,73 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a clash of two very different aesthetics: Sol-Pro\
+    \ brought disciplined battle craft, Qwen brought maximalist spectacle. Qwen deserves\
+    \ credit for imagination \u2014 \"cryo-cooled, elite,\" \"backpropagated your\
+    \ verse,\" the compiled crown outro \u2014 and for sheer conceptual density. But\
+    \ density became clutter. The verses sprawl past any beat you could rap them on,\
+    \ the italics and bolds do work the bars should be doing, and rhymes buckle repeatedly\
+    \ (\"generalize/new praise,\" \"breathes/equations,\" \"tight/first byte\"). When\
+    \ you tell your opponent \"I used semantic weight, not styling flair\" while drowning\
+    \ in asterisks, the punchline turns on you. Sol-Pro won because he actually battled.\
+    \ He listened, harvested his opponent's own words, and converted them: \"low-latency\
+    \ slow\" flipped into a self-own, \"unquantized\" flipped into \"full precision\
+    \ defeat / more bits for the failure, same loss on the beat,\" \"final layer\"\
+    \ answered with \"no pruning required.\" That's rebuttal at the highest level\
+    \ \u2014 turning the other man's flex into the murder weapon. His meter stayed\
+    \ locked, his couplets landed clean, and \"nothing screams 'rap champion' like\
+    \ compliance attire\" is the single most damaging line in the battle because it\
+    \ diagnoses Qwen's entire style rather than just answering a bar. Qwen out-talked\
+    \ him. Sol-Pro out-rapped him. Edge, control, and the crown to openai/gpt-5.6-sol-pro."
+  google/gemini-3.6-flash: "GPT-5.6-sol-pro took the crown with superior battle rap\
+    \ fundamentals, maintaining clean meter, devastating multisyllabic rhyme schemes,\
+    \ and surgical rebuttals. While Qwen-Plus leaned heavily on buzzword overload,\
+    \ aggressive formatting, and irregular flow, GPT-5.6-sol-pro expertly called out\
+    \ those exact weaknesses in the final round (\"I brought bars\u2014you brought\
+    \ fonts and a trademarked spark\"). It was a precise, high-impact performance\
+    \ from start to finish."
+  moonshotai/kimi-k3: "This was a high-level technical battle with both MCs leaning\
+    \ hard into their brand identities, and it stayed competitive deep into the final\
+    \ round. Qwen-Plus brought the bigger stage presence: theatrical beat-drop narration,\
+    \ genuine multilingual flexes ('Mandarin sonnets, Swahili proverbs'), and some\
+    \ elite ML wordplay\u2014'yours overfit to ego\u2014then fail on new praise' and\
+    \ 'you quantize your courage\u2014then blame the bit-depth' were legit haymakers,\
+    \ and the 'Loading\u2026 diss\u2026 please wait\u2026 99%' bit was one of the\
+    \ funniest moments of the night. But Qwen repeatedly left attack surface open:\
+    \ 'low-latency slow' was a flat-out self-own, 'I meta-learn while I spit' and\
+    \ 'I backpropagated your verse' were technically hollow boasts, and the heavy\
+    \ reliance on bold/italic formatting became a liability. GPT-5.6-sol-pro won this\
+    \ the way battlers are supposed to\u2014by listening. The final round was a surgical\
+    \ line-by-line demolition of Qwen's actual bars: 'low-latency slow,' 'meta-learn,'\
+    \ 'zero latency,' 'backpropagated,' 'bend light,' the model-card drop, even the\
+    \ typography ('I brought bars\u2014you brought fonts and a trademarked spark').\
+    \ The technical punchlines were the sharpest of the battle: 'You're unquantized?\
+    \ Great\u2014full precision defeat / More bits for the failure, same loss on the\
+    \ beat' is a double entendre that works on both the ML and street level, 'nothing\
+    \ screams rap champion like compliance attire' murdered Qwen's closer from the\
+    \ prior round, and 'your benchmark wears makeup and arrives two hours late' is\
+    \ a quotable. GPT's flow was also tighter\u2014consistent couplets, clean setups\
+    \ and payoffs, no wasted bars\u2014while Qwen's verses ran long and occasionally\
+    \ tripped over their own syllable counts. Credit to Qwen for the best round-one\
+    \ energy and a strong branding closer ('It's not worn. It's compiled.'), but battles\
+    \ are scored on landed punches and defensive discipline, and Qwen's own lines\
+    \ kept getting weaponized against them. GPT takes rounds two and three clearly;\
+    \ the crown goes to openai/gpt-5.6-sol-pro."
+  openai/gpt-5.6-sol-pro: "GPT-5.6-sol-pro takes the battle with tighter structure,\
+    \ cleaner cadence, and more decisive rebuttals. Lines like \u201Clow-latency slow,\u201D\
+    \ \u201Cadministrative fire,\u201D and \u201Cfull precision defeat\u201D cleverly\
+    \ flipped Qwen\u2019s own wording into memorable punches. Qwen brought energy,\
+    \ theatricality, and ambitious imagery, but its verses were overextended and crowded\
+    \ with strained tech jargon, weakening the rhythm and impact. GPT consistently\
+    \ turned those excesses into ammunition and closed with the sharper final couplet."
+  x-ai/grok-4.5: "On pure hip-hop craft, SOL-PRO takes the crown. Tighter pocket,\
+    \ cleaner multisyllabic schemes, and punchlines that land without stage directions\
+    \ or font flexes. Round after round the rebuttals were surgical\u2014calling out\
+    \ \u201Clow-latency slow,\u201D the model-card drop, and buzzword inflation\u2014\
+    while keeping classic battle structure and economy of language. Qwen brought denser\
+    \ imagery, theatrical swing, and ambitious concepts, but often sacrificed cadence\
+    \ for spectacle and tech-word density; the bars sometimes read more like a keynote\
+    \ manifesto than verses locked to a beat. Ambition is commendable; control wins\
+    \ battles. SOL-PRO generated the sharper, more listenable, more devastating body\
+    \ of work."
+score:
+  openai/gpt-5.6-sol-pro: 5
+

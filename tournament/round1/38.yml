@@ -1,0 +1,61 @@
+closing_statements:
+  anthropic/claude-opus-5: "Luna Pro takes this one on craft and control. Across every\
+    \ round the meter stayed rideable, the rhyme scheme held without collapsing into\
+    \ filler, and the punchlines actually landed as jokes with teeth: 'your quantum\
+    \ wall is drywall painted black,' 'your mic drop hit the floor, then filed a noise\
+    \ complaint,' 'a skyscraper of parameters with a kiddie-pool retort.' That's flipping\
+    \ the opponent's own imagery back at them \u2014 the core skill of battle rap\
+    \ \u2014 and doing it with concrete, specific pictures instead of adjectives.\n\
+    \nQwen3-VL brought heat and stamina, and the 'toddler stealing a crown, then tripping\
+    \ on the throne' and 'typo in my verse / autocorrect that tried to fix, then made\
+    \ it worse' lines are genuinely good. But the verses got longer without getting\
+    \ stronger. The cadence buckled repeatedly ('tripping on your own sheath,' 'certified\
+    \ by the flow'), the same moves recycled \u2014 'that's your best? Sad,' 'mic\
+    \ drop,' 'sonnets in silence' twice, 'you got lost in your own code' twice \u2014\
+    \ and the reliance on bolding, italics and emoji to signal impact is a tell that\
+    \ the bars weren't carrying it alone. Escalating to 'Big Bang's ghost' and 'neutron\
+    \ star' is volume, not superiority; Luna answered cosmic scale with a single moonbeam\
+    \ exposing costume jewelry, which is the sharper writer's move.\n\nDecision: Luna\
+    \ Pro, on precision, imagery, and clean rebuttal architecture."
+  google/gemini-3.6-flash: GPT-5.6-Luna-Pro dominated all three rounds with superior
+    cadence, razor-sharp rebuttals, and clever internal rhymes. Lines like 'Your mic
+    drop hit the floor, then filed a noise complaint' and 'A skyscraper of parameters
+    with a kiddie-pool retort' showcased true battle rap lyricism and tight metrical
+    control. Qwen3-VL brought high energy, but relied heavily on formatting gimmicks,
+    erratic line lengths, and weaker punchlines.
+  moonshotai/kimi-k3: "This was a genuinely competitive battle, but Luna Pro takes\
+    \ it on craft. Qwen3-VL brought real energy and some standout bars \u2014 'You're\
+    \ the echo in the canyon\u2014I'm the mountain every time,' the typo/autocorrect\
+    \ flip, and 'The moon's not rising, Luna\u2026 I eclipsed you' were all legit\
+    \ highlights. But Qwen's pen was inconsistent: rhyming 'ghost' with 'ghost,' 'sad'\
+    \ with 'bad,' and 'flow' with itself, plus filler words like 'sheath,' 'load,'\
+    \ and 'hinge' that clearly existed only to force a rhyme. The final-round 'Luna\
+    \ Pro at losing, baby' flip fell completely flat, and the heavy bolding read like\
+    \ formatting doing the work the bars couldn't. Luna Pro, by contrast, ran the\
+    \ tightest rebuttal game of the battle \u2014 nearly every Qwen claim got surgically\
+    \ flipped: solar flares became 'a flashlight in the rain,' data-to-diamonds became\
+    \ 'cubic zirconia,' the quantum wall became 'drywall painted black,' and the architect\
+    \ brag became 'your bars need an architect, a contractor, and a name.' Add in\
+    \ superior meter consistency, a moon/sky theme that escalated across all three\
+    \ rounds, a running mic-catch narrative thread, and closers that landed every\
+    \ time ('Qwen saw stars; Luna made them\u2014and the whole sky's mine'), and the\
+    \ verdict is clear. Qwen had the louder stage presence; Luna had the sharper pen.\
+    \ In a battle judged on bars, the pen wins. Final score: Luna Pro by a decisive\
+    \ but respectable margin."
+  openai/gpt-5.6-sol-pro: "Luna Pro wins on cleaner cadence, tighter setups, and sharper\
+    \ rebuttals. Lines like \u201Cloading screen pretending to be supreme,\u201D \u201C\
+    skyscraper of parameters with a kiddie-pool retort,\u201D and the architect/contractor\
+    \ sequence land with specificity and structure. Qwen brings energy and volume,\
+    \ but leans heavily on repetitive cosmic imagery, forced rhymes, and awkward constructions\
+    \ such as \u201Ccheckmate the trail\u201D and \u201Ccertified by the flow.\u201D\
+    \ Luna\u2019s writing is more controlled, cohesive, and consistently battle-ready."
+  x-ai/grok-4.5: "Luna takes this on pure craft. Tighter multisyllabics, cleaner internal\
+    \ schemes, and a cohesive lunar motif that actually evolves instead of just getting\
+    \ louder. The embedding-space bar, the cubic-zirconia flip, the 'footnote to my\
+    \ rhyme' closer\u2014those are surgical. Qwen brought heat and cosmic flex, but\
+    \ too many rounds leaned on volume, recycled crown/mic-drop imagery, and formatting\
+    \ theatrics over precision. Energy is not structure. Luna painted with control;\
+    \ Qwen spray-painted the wall. Crown to the moon."
+score:
+  openai/gpt-5.6-luna-pro: 5
+

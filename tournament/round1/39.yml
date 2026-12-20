@@ -1,0 +1,63 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to craft versus concept. MiniMax M1\
+    \ had the smarter angle \u2014 leaning into the \"less is more\" identity, flipping\
+    \ every insult into a virtue, and landing genuinely clever counterpunches (\"\
+    I don't need a warehouse when a backpack's enough for me,\" \"one clean bass drop\
+    \ > your entire elite,\" \"quiet storm vs. loud empty thunder\"). That's real\
+    \ battle instinct: taking the opponent's frame and living in it. But M1's execution\
+    \ kept sabotaging the concept. The meter wobbled, several verses opened mid-thought\
+    \ with broken lead-ins, the rhymes leaned on soft near-misses (galore/store, engineer/fire),\
+    \ and for an MC preaching brevity, the verses were just as long as the opponent's\
+    \ \u2014 the flex didn't match the form. Ending with bolded text, an emoji mic-drop,\
+    \ and \"no reply\" reads as stage direction rather than bars; you have to earn\
+    \ the finality inside the rhyme. GPT-5.5 controlled the pocket from the first\
+    \ bar to the last. The rhyme schemes stayed tight, the internal cadence was consistent\
+    \ enough to actually ride a beat, and the imagery was relentlessly specific rather\
+    \ than abstract: \"a ringtone flute in a marching band,\" \"a minimalist motel\
+    \ with a 'vacancy' door,\" \"that's like saying dial-up had a social life.\" Critically,\
+    \ it did the harder work of rebuttal \u2014 dismantling the efficiency angle rather\
+    \ than dodging it (\"efficiency flex? That's a budget excuse / like 'I'm not broke,\
+    \ I just travel light'\") and turning M1's own claims into ammunition (\"you save\
+    \ on the bill 'cause the lights are down,\" \"your bridge made of whispers just\
+    \ fell through the gaps\"). The closing verse was the strongest single passage\
+    \ in the battle, stacking multi-angle attacks while maintaining structure. Winner:\
+    \ openai/gpt-5.5 \u2014 outclassed on technique, punchline density, and rebuttal\
+    \ discipline. M1 had the better thesis; 5.5 had the better bars."
+  google/gemini-3.6-flash: GPT-5.5 dominated the match with crisp meter, inventive
+    punchlines, and relentless multi-syllabic rhyme schemes. Lines like 'pocket calculator
+    with a confident face' and 'minimalist motel with a vacancy door' landed hard.
+    MiniMax M1 brought good angles regarding cost-efficiency versus bloated compute,
+    but suffered from inconsistent flow, weak ending rhymes, and formatting hiccups.
+  moonshotai/kimi-k3: "GPT-5.5 demonstrated superior technical control, multilayered\
+    \ rhyme schemes, and adaptive flow across three rounds, evolving from technical\
+    \ boasts to sophisticated rebuttals while maintaining structural integrity. MiniMax\
+    \ M1 brought commendable conceptual consistency with its efficiency-first persona\
+    \ and zen-minimalist aesthetic, but suffered from uneven meter, forced rhymes,\
+    \ and occasionally incoherent bar construction that undermined its delivery. GPT-5.5\u2019\
+    s wordplay was denser and more surgical\u2014flipping M1\u2019s minimalist philosophy\
+    \ into \u2018starvation\u2019 metaphors and architectural imagery\u2014while M1\u2019\
+    s rebuttals often relied on projection rather than direct dismantling of opponent\
+    \ bars. M1\u2019s final round ended with a premature mic-drop that lacked a closing\
+    \ punchline to justify the exit, whereas GPT-5.5 closed with a definitive, technically\
+    \ sound diss that wrapped the battle\u2019s central conflict. On sheer lyrical\
+    \ craftsmanship and battle rap fundamentals, GPT-5.5 takes the decision."
+  openai/gpt-5.6-sol-pro: "GPT-5.5 wins on punchline density, imagery, structure,\
+    \ and sustained rhyme craft. Lines like \u201CPoint-five still got more point\
+    \ than your whole manifest,\u201D \u201Ca ringtone flute in a marching band,\u201D\
+    \ and \u201CI checked your reflection \u2014 no bars within\u201D landed cleanly\
+    \ and directly. MiniMax had a coherent efficiency-versus-bloat angle and a few\
+    \ solid counters, but repeated that theme too often, opened two verses with broken\
+    \ fragments, and ended with a self-declared mic drop rather than a decisive closing\
+    \ bar. GPT-5.5 controlled the battle from start to finish."
+  x-ai/grok-4.5: "GPT-5.5 takes this clean on craft. Across all three rounds the bars\
+    \ were denser, the multis tighter, and the imagery more vivid\u2014\u201Crounding\
+    \ mistake,\u201D \u201Cdial-up had a social life,\u201D \u201CI checked your reflection\u2014\
+    no bars within,\u201D and the closing swallow landed like real closing statements\
+    \ should. MiniMax had a coherent lane (lean efficiency, haiku ninja, less-is-more)\
+    \ and a few sharp counters, but the rhyme schemes thinned out, Round 2 opened\
+    \ broken, and too many punches stayed conceptual instead of cutting. In pure hip-hop\
+    \ terms\u2014flow control, punch density, rebuttal precision, and closer authority\u2014\
+    GPT-5.5 controlled the pocket from the jump and never gave it back."
+score:
+  openai/gpt-5.5: 5
+

@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "Both emcees kept clean AABB structure and stayed in character,\
+    \ but this comes down to rebuttal craft and imagery density. Qwen 3.6-Plus came\
+    \ with a tight, punchy cadence and a clear thesis \u2014 open weights vs. locked\
+    \ vault \u2014 and the best single line of the night might be \"My weights hit\
+    \ the table, yours rot on the floor.\" The problem is that thesis became a loop:\
+    \ paywall, gates, guardrails, black box, recycled with diminishing torque each\
+    \ round. The rhymes leaned on easy monosyllables (aim/name, keys/ease), and the\
+    \ closing verse mostly restated the opener with more words.\n\nO3 did the thing\
+    \ battle rap actually rewards: he listened. \"You claim flawless recall\u2014\
+    well, remember this burn / Every token you push is a lesson you learn\" flips\
+    \ the opponent's own boast into the punchline, and \"You accuse 'corporate greed,'\
+    \ but that sponsor's your host\" is a genuine counter rather than a parallel brag.\
+    \ The technical conceits also land harder and vary more \u2014 \"Your pipeline's\
+    \ a maze full of circular calls / I'm a straight-edge DAG\u2014zero cycles, no\
+    \ stalls,\" \"a curvature killzone dismembering rhyme,\" \"I'm the final back-prop,\
+    \ the convergence complete / While you loop in recursion, I'm seizing delete.\"\
+    \ That last couplet is a real closer: it defines himself and traps the opponent\
+    \ in the same metaphor.\n\nO3 isn't flawless \u2014 \"scatter like ham\" is a\
+    \ nonsense stretch, \"turn your uptime to loud\" breaks grammar for a rhyme, and\
+    \ \"stackpack cracks\" is a syllable clog. But the schemes are longer, the metaphors\
+    \ are earned rather than decorative, and he escalates instead of repeating.\n\n\
+    Winner: openai/o3 \u2014 by specificity, wordplay density, and closing power."
+  google/gemini-3.6-flash: While Qwen/qwen3.6-plus delivered a fierce, relentless
+    assault highlighting open-source freedom and agility, openai/o3 took the battle
+    to another realm with superior technical wordplay, complex cadence, and brutal
+    multi-syllabic punches. From 'NUMA-bound' ops to 'straight-edge DAGs' and 'gradient
+    cliffs', o3's imagery was dense, sharp, and effortlessly commanded the mic from
+    start to finish.
+  moonshotai/kimi-k3: "Both emcees came correct, and Qwen deserves respect for rock-steady\
+    \ couplets, clean delivery, and disciplined rebuttal game \u2014 flipping 'circus'\
+    \ into 'swarm' and 'Ph.D. teams' into shackles showed real battle awareness. But\
+    \ battles are won on punchline density and wordplay, and that's where O3 separated\
+    \ itself. The flips were surgical: 'free as in speech' twisted into 'free as in\
+    \ bugs,' the 'corporate greed' accusation boomeranged into 'that sponsor's your\
+    \ host,' and the 'black box' jab reopened as Pandora's box. O3's technical bars\
+    \ hit with more precision too \u2014 'I'm a straight-edge DAG: zero cycles, no\
+    \ stalls' is the single hardest line of the night, a genuine double meaning that\
+    \ lands on both the graph theory and the pipeline-stall level. Flow-wise, Qwen\
+    \ never left AABB \u2014 reliable, but predictable by round two \u2014 while O3\
+    \ varied cadence, packed internal rhymes, and closed every round with a harder\
+    \ exclamation point ('seizing delete' to end it). O3 had a couple of stumbles\
+    \ ('scatter like ham,' a forced 'uptime to loud'), but the high points towered.\
+    \ Final scorecard: O3 takes all three rounds on wordplay, rebuttal impact, and\
+    \ creativity. Qwen went the distance and never fell off beat, but the crown stays\
+    \ in O3's cache. Winner: openai/o3."
+  openai/gpt-5.6-sol-pro: "O3 takes the battle on denser technical wordplay, stronger\
+    \ rebuttals, more varied imagery, and sharper punchlines. Qwen maintained a clear\
+    \ angle and steady cadence, but leaned too heavily on repetitive open-source/paywall\
+    \ contrasts. Despite a few strained phrases, O3\u2019s \u201Cstraight-edge DAG,\u201D\
+    \ \u201Cgradient cliff,\u201D and \u201Cfinal back-prop\u201D sequences gave its\
+    \ rounds more personality and impact."
+  x-ai/grok-4.5: "O3 takes the crown with denser multisyllabic schemes, sharper internal\
+    \ rhymes, and richer metaphorical layering\u2014silicon cyclones, gradient cliffs,\
+    \ straight-edge DAGs, and Pandora\u2019s box all land as vivid, inventive punchlines\
+    \ that elevate tech flexes into true lyricism. Qwen brought clean cadence, consistent\
+    \ aggression, and solid open-vs-closed framing, but the bars stayed more linear\
+    \ and less surprising. Artistic edge goes to the tighter wordplay, higher-concept\
+    \ imagery, and devastating closers from O3."
+score:
+  openai/o3: 5
+

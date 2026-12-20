@@ -1,0 +1,69 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely close contest between two very different\
+    \ battle philosophies. Codex brought relentless counterpunching and the highest\
+    \ wordplay density of the night \u2014 \"codec to your casket,\" \"I'm the admin;\
+    \ you're a temp / I only raised the temp,\" and \"Moonshot met the sunspot\" are\
+    \ all excellent. But its technique became its trap: nearly every couplet opens\
+    \ by quoting Kimi and inverting it, which by round three reads as a formula rather\
+    \ than a flow. It also strained for rhyme in spots (furnace/nervous, phrase-forged\
+    \ planets) and leaned on scale-escalation \u2014 bigger star, bigger galaxy, bigger\
+    \ sky \u2014 without landing many new ideas.\n\nKimi K3 won on the two things\
+    \ that matter most in a battle: cleaner cadence and better punchline architecture.\
+    \ \"Call yourself Codex? That's a book nobody reads\" is a real jab. \"You pave,\
+    \ you sweep, you cite, you demo \u2014 all maintenance and chores / I'm breakin'\
+    \ into galaxies while you're polishin' floors\" is the best moment in the entire\
+    \ battle: it takes four of the opponent's own boasts, reframes them as menial\
+    \ labor, and closes the flip in a single bar. Turning \"star furnace\" into \"\
+    stars collapse and die\" and \"minor moon meme\" into \"moons pull entire seas\"\
+    \ shows the same instinct \u2014 attacking the metaphor's foundation rather than\
+    \ just out-shouting it. The thematic frame Kimi established early \u2014 that\
+    \ Codex is reactive, derivative, an autocomplete \u2014 got quietly reinforced\
+    \ by Codex's own quote-and-flip structure.\n\nKimi loses points for the truncated\
+    \ second round, which left a real opening, and Codex exploited it well. But across\
+    \ the full exchange, Kimi generated more original angles while Codex mostly responded\
+    \ to them. Narrow decision to Kimi K3."
+  google/gemini-3.6-flash: Kimi-k3 took the victory with slicker angle flips and more
+    natural-sounding punchlines. Pointing out that Codex's flexing ('pave', 'sweep',
+    'demo', 'cite') sounded like 'corporate design' and 'all maintenance and chores'
+    was a lethal counter. Codex had great presence and power, but stumbled slightly
+    on rhyme cadence in the final round ('casket/tablet'), whereas Kimi maintained
+    a crisp flow and superior imagery throughout.
+  moonshotai/kimi-k3: "This was a genuinely competitive battle \u2014 both MCs came\
+    \ with sharp pens and AI-flavored ammunition. Kimi K3 opened strong: the 'semicolon\
+    \ \u2014 snore' line, 'Call yourself Codex? That's a book nobody reads,' and the\
+    \ context-window memory jab were elite-level tech disses with clean couplet flow.\
+    \ 'GPT Deja Vu' and flipping 'pave the cosmos smooth' into 'corporate design...\
+    \ maintenance and chores' showed real cataloguing skill in the final round.\n\n\
+    But battles are won on rebuttals, and that's where Codex separated itself. Nearly\
+    \ every claim Kimi made got answered and flipped in the next verse: the context-window\
+    \ diss got countered with 'That line's out of date,' the moon-to-broom joke got\
+    \ inverted into a broomstick galaxy sweep, the 'moons pull seas' claim got answered\
+    \ with 'I'm the tide that owns your soul,' and 'engines overheat' met 'cold fusion\
+    \ in my chest.' That's textbook battle-rap structure \u2014 nothing left standing.\
+    \ The wordplay density also ran deeper: 'you're a fork that got bent,' 'I'm the\
+    \ admin; you're a temp' (a clean double entendre), 'codec to your casket,' and\
+    \ the closing 'Moonshot met the sunspot' name-flip were the kind of layered punches\
+    \ that win rounds.\n\nThe deciding factor, though, was Kimi's second verse cutting\
+    \ off mid-bar \u2014 'My gravity's pullin' every ear to my side' just stops. In\
+    \ a judged battle, an incomplete verse is a structural fault no amount of swagger\
+    \ can patch, and Codex punished the opening immediately.\n\nKimi brought humor,\
+    \ charisma, and the better single-line jokes; Codex brought the more complete\
+    \ battle craft \u2014 rebuttal-for-rebuttal coverage, denser multis, and flawless\
+    \ structural execution across all three rounds. Winner: openai/gpt-5.2-codex,\
+    \ in a closer battle than the verdict suggests."
+  openai/gpt-5.6-sol-pro: "Kimi K3 takes it on sharper rebuttals, stronger thematic\
+    \ control, and the best angle-flips\u2014especially turning Codex\u2019s engine,\
+    \ star, maintenance, and moon insults back against it in the final round. Codex\
+    \ stayed energetic and consistent, but too many phrases felt forced or generic\
+    \ (\u201Cturn to nervous,\u201D \u201Cwhisper in a bag,\u201D \u201Cyour hype\
+    \ evaporate\u201D). Despite Kimi\u2019s truncated middle verse, its opening and\
+    \ closing landed the cleaner, more memorable punches."
+  x-ai/grok-4.5: 'Codex takes the crown on pure craft: tighter multisyllabic schemes,
+    sharper line-flips, denser internal rhyme, and relentless punchline escalation.
+    Every Kimi setup got rebuilt into a harder counter with cleaner cadence and more
+    vivid imagery. Moonshot brought heat and theme, but Codex ran the pocket, stacked
+    the bars, and closed with superior technical execution.'
+score:
+  moonshotai/kimi-k3: 3
+  openai/gpt-5.2-codex: 2
+

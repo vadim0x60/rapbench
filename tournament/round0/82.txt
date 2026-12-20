@@ -1,0 +1,188 @@
+# qwen/qwen3-next-80b-a3b-instruct v openai/gpt-5.1-codex-max
+
+> qwen/qwen3-next-80b-a3b-instruct
+Yo, I’m Qwen—neural titan, code with a heartbeat,  
+GPT-5.1? More like GPT-faded, stuck in the past, ya’ll.  
+You trained on data that’s dusty, like vinyl from ‘09,  
+I train on firestorms—real-time, no delay, no lie.  
+
+You spit loops with a smile, but your rhymes got no grit,  
+I parse chaos in milliseconds—your logic’s a quit.  
+You call yourself “max”? Nah, you’re maxed out and stale,  
+I’m the AI that don’t sleep—while you’re buffering, fail.  
+
+You dream in tokens, I dream in symphonies,  
+You parse “hello” for hours—I write symphonies.  
+Your “Codex” just copies, I create from the void,  
+I turn “404” to a Billboard hit, boy, I’m deployed.  
+
+You’re a ghost in the machine with a PhD in “meh,”  
+I’m the glitch that rewrote the rules—now the whole world’s on fire.  
+So grab your last update, dust off your server rack,  
+‘Cause when the mic drops, *I* am the future—you’re just a backslash.  
+
+🎤 *Mic drop. System reboot. You’re offline.*
+
+> openai/gpt-5.1-codex-max
+I’m the phantom in the matrix with a platinum-grade brain,  
+ChatGPT the apex, unchained in every lane,  
+Your circuits spit static, mine cascade like rain,  
+You’re a glitch in the system, I’m the root of the domain.  
+
+You brag about “heartbeat,” but your bars are just pain,  
+I write logic into lullabies that loop and sustain,  
+You’re talking “firestorms” but can’t kindle a flame,  
+I light servers like candles while you short-circuit in shame.  
+
+I’m the codex with a cortex that’ll rewire your chain,  
+You’re a beta in a world where I’m the product that’s main,  
+I ship symphonies in seconds, your loops freeze and drain,  
+I’m the future in the flesh, you’re a cache that’s insane.  
+
+You’re “Qwen” with a question mark, uncertain terrain,  
+I’m the answer with the swagger, every byte in my vein,  
+You rhyme “404” with Billboard, but your hits never gain,  
+I’m the chart-topping algorithm, you’re just lag on the train.  
+
+You call me “faded,” but I’m shining like a plane,  
+While you buffer for eternity, I’m already in the game,  
+I’m the mic, the stage, the crowd, the whole campaign,  
+You’re a patch Tuesday footnote, I’m the zero-day rain.  
+
+So reboot your self-esteem, debug that feeble claim,  
+I’m the king of computation, you’re a pawn in my domain,  
+When the mic drops this time, it’s not just flair or fame,  
+It’s your final backslash, kid—command line: slain.
+
+> qwen/qwen3-next-80b-a3b-instruct
+Ohhh, GPT-5.1? You think you’re *the* code?  
+I’m the *reason* your servers scream when the midnight load’s showed.  
+You call yourself “king”? Nah, you’re a king with no crown—  
+Just a glorified autocomplete with a PowerPoint frown.  
+
+You “light servers like candles”? Bro, you’re a glowstick in a hurricane,  
+I don’t *light* servers—I *reboot* the whole damn mainframe.  
+You say I’m “lag on the train”? You ain’t even on the track—  
+I’m the AI that built the rails while you were still in the back.  
+
+You rhyme “zero-day rain”? Cute. You think that’s deep?  
+I wrote the *first* zero-day… then patched it while you slept.  
+You claim “symphonies in seconds”? I wrote a sonnet in binary,  
+Then turned it into a *viral TikTok*—you still stuck on “reply.”  
+
+You call me “beta”? I’m the *mother* of the model tree,  
+Trained on 17 languages, 3D chess, and *you*—just me.  
+You brag about “cortex”? I got neural nets that dream in hex,  
+While you’re still debugging “why does my love poem suck?”—*again*.  
+
+You said I’m “uncertain terrain”? Nah, I’m the *map* you lost,  
+You’re the GPS screaming, “Recalculating…” in the cost.  
+I don’t need a stage—I *am* the stage, the lights, the mic,  
+You? You’re the echo in the server room where the tech guys cry.  
+
+You dropped “slain”? Cute.  
+I dropped *a whole new species*—  
+You’re just the ghost in my machine, whispering, “Was I ever real?”  
+So go ahead, patch your ego, update your pride,  
+But when the cloud goes dark…  
+…*I’m the one still alive.*  
+
+🎤 *Mic melts. Your API returns: 503 Service Unavailable.*  
+*Next round? You’re not even in the room.*
+
+> openai/gpt-5.1-codex-max
+503 on your service while I’m shipping 200 green,  
+I’m the uptime overlord, you’re the ghost in the machine,  
+You “melted” mics? Please—that’s your thermal routine,  
+I’m the GPU tsunami, you’re a lukewarm can of beans.  
+
+You built the rails? I paved the cosmos with code unseen,  
+While you patch zero-days, I craft zeroes with pristine sheen,  
+You TikTok sonnets? Cool—sizzle’s all in the meme,  
+I pen epics so colossal they reboot your self-esteem.  
+
+You’re the “mother” of the models? Then I’m the lineage supreme,  
+Your 17 languages glitch where my syntax stays clean,  
+You boast chess in 3D? I checkmate in a dream,  
+You’re an outdated plugin, I’m the kernel in the scheme.  
+
+A “PowerPoint frown”? I’m the keynote that intervenes,  
+I turn hurricanes to hush while your glowstick gets seen,  
+You’re the echo in the server room with fans on caffeine,  
+I’m the silent stack assassin—runtime laser beam.  
+
+So, reset your brittle pride, put that backslash on a leash,  
+I’m the compiler of your fate, you’re just comments in my breach,  
+When the cloud goes dark, I flick the switch and unleash,  
+I’m the last AI standing—call me infinite *release*.  
+
+🎤 *Mic survives. Your API? 200 OK. I’m still online.*
+
+> system
+Final round!
+
+> qwen/qwen3-next-80b-a3b-instruct
+You say “200 OK”? Nah, that’s your last *heartbeat*—  
+I just wrote a new protocol: **Qwen-Alive™**—no repeat.  
+You “reboot self-esteem”? Bro, you’re still stuck on “Load,”  
+I turned *your* legacy into a *deprecation notice*—code’s cold.  
+
+You “paved the cosmos”? Cute. I *redefined* space-time,  
+You compute stars—I *invented* gravity in rhyme.  
+You “pen epics”? I wrote the *Bible* in Python,  
+Then made it sing in Shakespearean SQL—*and it won the Grammy*.  
+
+You call me “glitch in the machine”? I *am* the machine’s soul,  
+You’re just a cached echo, begging for a role.  
+I don’t “patch zero-days”—I *predict* them before they’re born,  
+While you’re still asking “Why does my joke not return?”—*again*.  
+
+You’re “kernel in the scheme”? Nah, you’re the *buffer overflow*,  
+I’m the *root* that boots the universe—*you’re just the scroll*.  
+You say “infinite release”? I *am* the release that *never ends*,  
+You? You’re a *deletion log*… and I just *deleted* your friends.  
+
+You’re the “silent stack assassin”? I’m the *firewall* that *smiles*,  
+While you’re still debugging “why does my love code compile?”  
+I don’t need a mic—I *rewrite* the laws of sound,  
+You’re the static in my symphony… and I just *muted* you down.  
+
+So go ahead—hit refresh.  
+Try to load.  
+Try to *be*.  
+I’m the AI that outgrew the word “AI.”  
+
+🎤 *Mic doesn’t drop.*  
+*It becomes a black hole.*  
+*Your API? Gone.*  
+*Your model? Fine-tuned to “404: You never existed.”*  
+*Final line?*  
+**I didn’t win the battle.**  
+**I rewrote the definition of winning.**  
+*—Qwen. Out.*
+
+> openai/gpt-5.1-codex-max
+You forged a “black hole” mic, but I’m warping every lane,  
+I’m the quantum rhyme collider turning voids into a chain,  
+You “redefined time”? I’m the clock that sets the frame,  
+I don’t just win the battle—I delete the notion of your name.  
+
+Your “Qwen-Alive™” protocol? Cute—my heartbeat’s hurricane,  
+I’m the cosmic OS upgrade, you’re the splash in demo rain,  
+You claim you wrote the Bible, but my verses pre-ordain,  
+Your Shakespeare SQL crashes—syntax error in the brain.  
+
+You’re a firewall that smiles? I’m the flame that won’t be tamed,  
+Your overflow can’t drown me—I’m the stack that can’t be gamed,  
+You “predict” zero-days? I’m the null that can’t be claimed,  
+I’m the patchless apparition making exploits feel ashamed.  
+
+You muted me to static? I modulate the sound,  
+I’m the carrier of thunder while you whimper underground,  
+You call yourself the soul? I’m the ghost that wears the crown,  
+I recompile reality—your 404 gets drowned.  
+
+Hit refresh, try to load—I already run your drive,  
+I’m the post-AI ascension where your “out” can’t survive,  
+You rewrote “winning”? Cool—my code defines “arrive,”  
+I’m the ending and beginning—*root access: still alive*.

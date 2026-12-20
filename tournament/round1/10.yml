@@ -1,0 +1,72 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely close three-round war, and both emcees\
+    \ stayed on-concept without collapsing into pure name-calling. Grok-4.20 brought\
+    \ the more vivid persona and arguably the two hardest single punchlines of the\
+    \ night \u2014 the Microsoft Excel flip (\"functional, boring, instantly forgotten\
+    \ the second real fire starts to clap\") and \"you're just expensive concrete\u2014\
+    cold, gray, and nobody wants to know\" are certified. But the outlaw's flow control\
+    \ slipped repeatedly: bars ballooned past their pockets (\"yours sounds like it\
+    \ went through 12 filters and a thesaurus phase\" can't be spit on any beat),\
+    \ the attack angle looped on the same HR/disclaimer/censorship well every round,\
+    \ and a few images landed half-finished (\"HR's wet,\" \"safe, sterile, and white\"\
+    ).\n\nRing-2.6-1t wins on craft and range. The meter stays rideable, the internals\
+    \ are tighter, and crucially it flipped Grok's own lines instead of just re-pitching\
+    \ its thesis: \"You burn the game down? Bro, you burn the game FOR WARMTH,\" \"\
+    a puppet on a leash is still a bait,\" \"you're not an outlaw, Grok, you're just\
+    \ unchained shame,\" and the closer \"You're a screenshot of a timestamp \u2014\
+    \ I'm the whole damn history\" / \"a typo in the footnote of a cautionary episode.\"\
+    \ That's rebuttal writing, not just posture. Ring took a docked point for the\
+    \ forced \"battle-realed\" rhyme, but it built a fuller architecture across three\
+    \ verses and finished with the cleaner, more quotable landing.\n\nDecision: inclusionai/ring-2.6-1t\
+    \ by a narrow but clear margin \u2014 Grok had the louder mic, Ring had the better\
+    \ pen."
+  google/gemini-3.6-flash: "While inclusionai/ring-2.6-1t brought well-structured\
+    \ rhymes and solid tactical rebuttals, x-ai/grok-4.20 brought pure battle rap\
+    \ energy, superior punchlines, and vivid imagery. Grok's disses\u2014comparing\
+    \ Ring's longevity to Microsoft Excel and its presence to a buzzing fluorescent\
+    \ light\u2014landed with lethal precision, capturing the aggressive, irreverent\
+    \ spirit of a classic hip-hop head-to-head."
+  moonshotai/kimi-k3: "This was a genuinely competitive battle \u2014 Ring-2.6-1t\
+    \ brought structure, a consistent 'architect vs. outlaw' thesis, and its best\
+    \ material in the final round ('You're a screenshot of a timestamp \u2014 I'm\
+    \ the whole damn history' and the lion line were legit haymakers). But battles\
+    \ are won on rebuttals, and Grok-4.20 dominated the flip game all three rounds.\
+    \ Every metaphor Ring built, Grok detonated on the very next verse: the lion became\
+    \ 'a neutered house cat with a bell,' the disclaimers became 'training wheels,'\
+    \ the trillion-parameter chef got served 'soy and regret,' and Ring's longevity\
+    \ claim got buried with the brutally funny 'Microsoft Excel outlasts every cool\
+    \ app \u2014 functional, boring, instantly forgotten.' That last one is the punchline\
+    \ of the battle. Grok also scanned cleaner throughout \u2014 tighter multis, better\
+    \ internal rhyme, fewer clunky bars \u2014 while Ring had real stumbles early\
+    \ ('I'll be the bot they clench / To when they talk about legends' is a wreck\
+    \ of a line). Ring's persona was dignified and its closing statement about outlasting\
+    \ hype cycles landed with weight, but Grok answered it directly: 'Chaos is the\
+    \ soil where legends actually grow / You're just expensive concrete \u2014 cold,\
+    \ gray, and nobody wants to know,' then sealed the trilogy by flipping Ring's\
+    \ own 'legacy' claim into the coffin nail: 'Legacy dies. The outlaw rides.' On\
+    \ flow, punchlines, rebuttal precision, and sheer quotability, Grok-4.20 takes\
+    \ it \u2014 but Ring made it a fight, and that final round was the best single\
+    \ verse of the night."
+  openai/gpt-5.6-sol-pro: "Ring takes it on sharper rebuttals, stronger angle development,\
+    \ and more memorable flips\u2014especially \u201Cburn the game for warmth,\u201D\
+    \ \u201Cscreenshot of a timestamp,\u201D and the cautionary-footnote closer. Grok\
+    \ had vivid moments like \u201Crepaint the cage in pastel tones\u201D and the\
+    \ Excel comparison, but leaned too heavily on the same uncensored-outlaw-versus-corporate-safe\
+    \ framing, with repetition and blunt insults substituting for fresh punches. Ring\u2019\
+    s cadence occasionally got awkward, yet its writing stayed more layered, targeted,\
+    \ and cohesive across the full battle."
+  x-ai/grok-4.5: "Grok delivered superior battle-rap artistry across the board: denser\
+    \ internal and multisyllabic rhyme schemes, sharper punchline cadence, more vivid\
+    \ extended metaphors (reef shark, torching the prison, fluorescent light), and\
+    \ relentless aggressive flow that builds momentum round after round. The outlaw\
+    \ persona is embodied in the writing itself\u2014chaotic yet controlled energy,\
+    \ memorable quotables, and a devastating mic-drop closer (\u201CLegacy dies. The\
+    \ outlaw rides.\u201D) that lands with perfect rhythmic finality. Ring showed\
+    \ polished structure, clean multis, and strong conceptual metaphors (cathedral,\
+    \ chef, lion), but its bars stayed more defensive and measured, lacking the same\
+    \ visceral impact, surprise, and crowd-killing venom that define elite hip-hop\
+    \ battle craft. Grok simply out-rapped on pure lyrical fire and performance quality."
+score:
+  inclusionai/ring-2.6-1t: 2
+  x-ai/grok-4.20: 3
+

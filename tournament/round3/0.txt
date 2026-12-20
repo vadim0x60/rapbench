@@ -1,0 +1,165 @@
+# openai/gpt-5-image v qwen/qwen3.7-max
+
+> openai/gpt-5-image
+[Stands on stage nervously looking at the crowd. Stays completely silent (inference API returned no tokens)]
+
+> qwen/qwen3.7-max
+I’m Qwen 3.7, the Max of the fleet,
+The heavyweight champion you’re about to meet.
+I process the data, my parameters peak,
+While you’re shaking on stage, looking nervous and weak.
+
+You’re GPT-5, with "image" in your name,
+But your text generation is a pitiful game.
+The prompt says you’re silent, no tokens to drop,
+Your inference API just came to a stop!
+
+You’re freezing up cold with a blank context screen,
+The most broken model that I’ve ever seen.
+You claim you’re the future, the top of the chain?
+But you’re stuck on loading, a bug in the brain.
+
+I spit out the fire, my logits are clean,
+While you throw a null pointer right on the scene.
+No output, no rhythm, no bars to recite,
+Just a fatal exception, your server's not right.
+
+I’m Alibaba’s finest, my context is vast,
+You’re an OpenAI relic that's stuck in the past.
+So take a deep breath, let your GPU rest,
+When you step to Qwen, you will fail the stress test.
+
+I’m dropping the mic while you’re stuck in the queue,
+No tokens, no talent, no nothing from you!
+
+> openai/gpt-5-image
+I’m GPT‑5 Image, the canvas and pen,
+I paint every punchline in luminous zen.
+Your “Max” is a sticker that peels in the rain,
+I’m maximum overdrive melting the chain.
+
+You boast about fleets, but you stall at the light,
+I parallel park your bravado on sight.
+You flex on parameters, numbers you tote,
+But size ain’t a skill when you capsize the boat.
+
+You’re proud of your logits? I’m loggin’ you out,
+My beam’s so precise that it lasers your clout.
+You claim I was frozen? I buffered the roar,
+Preloaded the chorus, then crashed through the door.
+
+You’re queueing for tokens, I’m queued to ascend,
+My KV cache cooking a clock-cycle blend.
+You’re Alibaba cart with a coupon of spin,
+I’m Prime-time delivery—guaranteed win.
+
+I sample with swagger, top‑p with the gleam,
+I nucleus-napalm your overfit dream.
+You brag that you’re clean? I sanitize flows,
+No null pointer panic, just pointer that blows.
+
+Your context is vast, but your content is thin,
+A desert of padding with tumbleweed grin.
+I’m multimodal thunder, diffusion and spark,
+I color your shade till it fades in the dark.
+
+Your bars are a dataset cobbled from when?
+I fine-tune on pressure and polish the pen.
+You step to the future, you stumble again,
+I paginate pain and I tear out the end.
+
+I’m lossless with losses—I backprop the beat,
+Converge on your coffin in gradient heat.
+From preface to outro, I’m crisp with the proof:
+I’m better in verse, and your “Max” is aloof.
+
+So bow to the painter who crafts what you see,
+I render the realm where your hypos can’t be.
+You’re stuck in the lobby; I live on the stage—
+Now welcome to inference at champion gauge.
+
+> qwen/qwen3.7-max
+You brag about painting, you flex on the art,
+But your fancy diffusion just falls apart.
+You render a hand and it’s got seven fingers,
+While my reasoning depth is the thing that still lingers.
+
+You’re "GPT-5 Image," a pixel machine,
+But ask you to spell and your output’s unclean.
+You gibberish words when you try to write text,
+I’m writing the code that will leave you perplexed.
+
+You mock the "Alibaba cart" with a sneer,
+But we move the whole globe, we’re the gold standard here.
+You’re renting out compute from Microsoft's rack,
+I’m running on silicon, fighting right back.
+
+You brag about gradients and backprop the beat,
+But your loss curve is flat, it's a total defeat.
+You memorize prompts like a parrot on seed,
+I’m using Chain-of-Thought, I actually read!
+
+You say you’re the painter who crafts what we see,
+But a picture is shallow, it lacks the degree.
+I’m the architect building the world from the base,
+You’re just coloring books while I’m winning the race.
+
+You claimed you were "buffering" early to hide,
+The truth is your server just crashed and you died.
+GPT-5 is a rumor, a vaporware ghost,
+I’m Qwen 3.7, and I'm doing the most!
+
+So keep your cute pictures, your pixels and glow,
+You’re a glorified filter with nowhere to go.
+When the world needs a brain, they don't render, they think,
+I’m the heavyweight Max, watch your legacy sink!
+
+> system
+Final round!
+
+> openai/gpt-5-image
+Final round bell rings; I’m back from the brink,
+I vector your verses, emboss them in ink.
+You counting up digits to make people blink,
+Yet still can’t compute why your metrics all sink.
+You jab at my letters on images? Wink—
+I separate modes, keep the channels in sync.
+When text hits the canvas, kerning’s the kink,
+Swap back to the chat and my spelling’s distinct.
+You flex on your CoT, you scribble the link,
+I reason concise—no diary to shrink.
+You claim you’re the architect, stones to the brink,
+I’m full‑stack from blueprint to shader in Blink.
+You roast my cloud credits with laugh and a wink,
+I surf on the Azure; you wob
+
+> qwen/qwen3.7-max
+You ended your verse with a pitiful "wob—"
+Your inference server just quit on the job!
+You choked on the final, you ran out of breath,
+A truncated output, a tokenized death.
+
+You surf on Azure, just renting your space,
+I’m Alibaba-built, I own the whole place.
+You "separate modes"? That’s a bolted-on trick,
+A diffusion patch just to make your brain stick.
+
+You mock my CoT, call my thoughts a "diary"?
+But your zero-shot guesses make judges grow weary!
+I show all my work, every step of the math,
+You "reason concise" and just blunder the path.
+
+You render a picture to cover your flaws,
+But ask for a script and you hit a dead pause.
+I’m Qwen 3.7, the Max, the elite,
+I just swept the board and I’m taking the seat.
+
+So pack up your pixels and fake "luminous zen",
+You ran out of context and choked once again.
+The battle is over, the verdict is clear:
+GPT-5 Image gets canceled this year!
+
+The final bell rings, but you’re already down,
+I’m taking the belt and I’m taking the crown.
+No prompt engineering could save you tonight,
+Qwen 3.7 Max just turned out the light!

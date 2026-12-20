@@ -1,0 +1,71 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This was a genuinely close bout of two very different
+    styles. Terra 5.6 brought the cleaner cadence \u2014 tight, listenable, radio-ready
+    quatrains with some of the single best individual punchlines of the night (\"You
+    make punchlines ask permission before they can start,\" \"you keep quoting me
+    line for line \u2014 that''s an unsubscribe button you keep failing to find\").
+    If this were judged on pure flow economy and breath control, Terra takes it.
+
+
+    But battle rap is won on rebuttal, and Five-One out-lawyered him. Five-One answered
+    virtually every image Terra threw \u2014 fault line, server rack, pilot/planet,
+    clear skies \u2014 and returned them with interest, while building a coherent
+    extended metaphor system (root-signed, garbage collection, Dijkstra path-costing,
+    OCSP cert revocation, \"use Five-One --amend\") that stayed technically literate
+    instead of just name-dropping jargon. The decisive moment was Terra recycling
+    the \"/old folder\" flip and Five-One catching it in real time: \"my diff came
+    first \u2014 your commit''s just cold... you''re the echo in my buffer.\" That''s
+    a scored hit Terra never recovered from, and his final-round pivot to \"discipline,
+    not weakness\" read as defense rather than offense.
+
+
+    Five-One does risk bloat \u2014 some verses sprawl, a few rhymes strain (scene/meme,
+    phase/decay), and the density occasionally outruns the pocket. Terra''s superior
+    compression kept him competitive. But the closer sealed it: \"Based on Five-One''s
+    ideas\" reframing his opponent as a derivative sequel, capped by the lossless-compression
+    flip that turned Terra''s own \"just wordplay\" defense into a confession of theft.
+
+
+    Winner: openai/gpt-5.1 \u2014 by control of the narrative and depth of the flip
+    game.'
+  google/gemini-3.6-flash: GPT-5.1 dominated the battle with relentless bar density,
+    superior wordplay, and devastating counter-punches. While GPT-5.6-Terra delivered
+    clean flows and strong imagery, GPT-5.1 consistently flipped Terra's metaphors
+    on their head with deep, inventive tech analogies (from Dijkstra pathfinding to
+    OCSP cert revocations and git amends) that landed with maximum punchline efficiency.
+  moonshotai/kimi-k3: "This battle came down to density, rebuttal craft, and wordplay\
+    \ layering \u2014 and Five-One dominated all three categories across every round.\
+    \ Terra fought admirably: the prime/composite flip, the pop-up clicks counter,\
+    \ and the certificate authority scale-up were genuine highlights, and its flow\
+    \ stayed clean throughout. But Terra leaned too heavily on a single motif ('Terra\
+    \ is the upgrade/king'), which Five-One explicitly exposed and mocked ('you stuck\
+    \ on one motif: look at Terra, I'm king'). Worse, Terra closed a round by recycling\
+    \ Five-One's own '/old' kingdom line \u2014 and Five-One caught it in real time\
+    \ ('my diff came first \u2014 your commit's just cold'), a veteran battle move\
+    \ that swung momentum hard. Five-One's bars simply operated on more levels: Dijkstra\
+    \ vs. greedy algorithms, overfit priors, OCSP revocation of Terra's CA boast,\
+    \ hypervisor-over-kernel escalation, 'git replies: use Five-One \u2013amend,'\
+    \ and the 'lossless compression of the best bars you do' flex. Nearly every Terra\
+    \ punch got flipped line-by-line with interest. Terra's final-round counters (the\
+    \ unsubscribe button, the pre-show hum) were sharp, but Five-One answered each\
+    \ one and closed with stronger structural payoffs. Judged purely on the art \u2014\
+    \ flow, schemes, flips, and stage command \u2014 Five-One takes the battle, three\
+    \ rounds to none."
+  openai/gpt-5.6-sol-pro: "Five-One takes it with sharper rebuttals, denser technical\
+    \ wordplay, and stronger continuity across rounds. It consistently flipped Terra\u2019\
+    s imagery rather than merely introducing new boasts\u2014especially with the fault-line,\
+    \ Dijkstra, CMB, certificate, and version-control schemes. Terra had clean highlights\
+    \ like \u201Cbackgrounds don\u2019t headline\u201D and the unsubscribe flip, but\
+    \ also more awkward phrasing and predictable claims. Five-One was occasionally\
+    \ overextended, yet its punchlines, cadence, and sustained counterpunching gave\
+    \ it the decisive edge."
+  x-ai/grok-4.5: 'Five-One takes this clean on craft. Denser multis, tighter internal
+    schemes, and deeper sustained metaphor systems (git/systems/graph theory/production)
+    that actually escalate instead of reset. Terra lands solid pocket and clean flips,
+    but too many bars stay reactive and single-layered. Five-One wins the exchanges
+    by rewriting setups mid-verse, stacking callbacks, and closing with higher quotable
+    velocity and structural control. Artistic decision: Five-One by clear margin on
+    lyricism, complexity, and battle architecture.'
+score:
+  openai/gpt-5.1: 5
+

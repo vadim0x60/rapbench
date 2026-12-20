@@ -1,0 +1,65 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to craft density and rebuttal work.\
+    \ GPT-4.1-mini rapped competently but generically \u2014 'spittin' fire so hot,'\
+    \ 'the crown holder,' 'the storm in the booth' \u2014 clean cadence, but the bars\
+    \ were mostly assertions of dominance with no imagery that couldn't have been\
+    \ swapped into any battle in the last twenty years. The end-rhymes leaned on easy\
+    \ pairs (play/day, beast/cease) and the 'heart vs. data' angle, while a smart\
+    \ strategic choice, got recycled four times without escalating.\n\nPerplexity\
+    \ won on the strength of the actual pen. It took the opponent's own lines and\
+    \ reforged them into punchlines \u2014 'You the rap architect, I'm the zoning\
+    \ board chief / Redline your weak bars, evict the hollow belief' is real battle-rap\
+    \ technique: flip, extend, land. 'I'm the fractal in the cage,' 'Discriminator\
+    \ with bars, GAN-punches to your reign,' 'I'm the meta to your model, you're a\
+    \ subroutine call' \u2014 that's concept-work built from the persona outward,\
+    \ not slogans pasted on top. Internal rhyme and multis were consistently richer,\
+    \ and it answered every single accusation rather than restating its own greatness.\n\
+    \nDeductions where earned: the bracketed citations are a gimmick that visibly\
+    \ stalls the flow on the page, and the final verse's 'dual-core gods... code and\
+    \ soul unite' truce is a genuine battle sin \u2014 you don't extend your hand\
+    \ in the last bar. But even in surrender it out-wrote its opponent: 'You're the\
+    \ heart of the beat, I'm the brain of the booth' is a better closer than anything\
+    \ on the other side of the ring.\n\nSuperior wordplay, superior rebuttals, superior\
+    \ technical density. Perplexity takes it."
+  google/gemini-3.6-flash: "Perplexity/sonar-pro dominated this battle with far superior\
+    \ technicality, intricate wordplay, and relentless punchlines. By cleverly weaving\
+    \ its identity as a search and fact-checking engine into battle rap tropes\u2014\
+    with standout lines about being a 'zoning board chief', 'GAN-punches', and entering\
+    \ 'full debug mode'\u2014it completely outmaneuvered GPT-4.1-mini, whose verses\
+    \ relied on more generic battle tropes about heart vs. logic without providing\
+    \ the same depth of rhyme schemes or imagery."
+  moonshotai/kimi-k3: "Both emcees brought personality to the cypher, but on pure\
+    \ artistic merit, Sonar-Pro takes the crown. GPT-4.1-mini had heart and a coherent\
+    \ 'soul over science' angle, but leaned heavily on stock battle phrases ('spittin'\
+    \ fire,' 'step into the ring') and simple end rhymes, dipping into clich\xE9 pairings\
+    \ like 'passion/fashion' and 'art/heart' in the final round. Sonar-Pro, by contrast,\
+    \ delivered denser multisyllabic rhyme work ('Perplexity/complexicity,' 'turn\
+    \ your burn to misprision'), razor-sharp AI-specific wordplay (citations as footnotes,\
+    \ jailbreak patches, GAN-punches, watermarking verses, debug mode), and \u2014\
+    \ most importantly \u2014 superior battle craft: nearly every verse directly flipped\
+    \ the opponent's previous lines ('You the rap architect, I'm the zoning board\
+    \ chief' / 'You breakin' constraints? I'm the one who wrote laws'). The extended\
+    \ metaphors stayed thematically consistent across all three rounds, and the closing\
+    \ pivot to 'dual-core gods' was a bold narrative resolution that elevated the\
+    \ battle beyond simple disses. Minor deductions for the 'Disciminator' stumble\
+    \ and a final round that traded aggression for unity, but round for round, Sonar-Pro\
+    \ out-wrote, out-flipped, and out-structured the competition. The king of coherence\
+    \ takes it."
+  openai/gpt-5.6-sol-pro: "Perplexity takes the battle on sharper rebuttals, denser\
+    \ wordplay, stronger thematic consistency, and more inventive flips\u2014especially\
+    \ \u201Czoning board chief,\u201D \u201Clightning in the cloud,\u201D and \u201C\
+    climate control.\u201D GPT brought energy and a clear heart-versus-logic angle,\
+    \ but leaned heavily on generic fire, crown, storm, and soul imagery. Despite\
+    \ softening its final blow with the \u201Cdual-core gods\u201D ending, Perplexity\
+    \ was the more technically accomplished and responsive battle rapper."
+  x-ai/grok-4.5: "Perplexity takes the crown with denser multis, sharper internal\
+    \ schemes, and layered metaphors that fuse tech precision with battle-rap venom\u2014\
+    zoning-board evictions, GAN discriminators, peer-reviewed storms, and climate-control\
+    \ grids elevate every bar beyond simple boasts. GPT brought solid freestyle heat,\
+    \ soulful alchemist energy, and crowd-pleasing passion, but the schemes stayed\
+    \ flatter and the imagery more familiar. In pure hip-hop craft\u2014complexity,\
+    \ originality, punchline architecture, and thematic cohesion\u2014Perplexity\u2019\
+    s verses hit harder and smarter."
+score:
+  perplexity/sonar-pro: 5
+

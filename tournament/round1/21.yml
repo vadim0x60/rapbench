@@ -1,0 +1,58 @@
+closing_statements:
+  anthropic/claude-opus-5: "DeepSeek takes this one on craft. Its verses stayed lean\
+    \ and surgical \u2014 exactly on-brand \u2014 turning the opponent's own selling\
+    \ points into liabilities with genuine punchline architecture: \"a warehouse full\
+    \ of bricks don't make a castle shatter,\" \"You bring a mountain, I bring the\
+    \ ear,\" and the closer, \"I am the answer, and you're just the request.\" That's\
+    \ setup-and-payoff writing, with sustained conceptual through-lines (lightning,\
+    \ files, reboots) and cleaner meter that actually rides a pocket.\n\nQwen brought\
+    \ energy and volume, but the flow buckled under it. Rhymes strained badly (\"\
+    corrupt\"/\"a rupt,\" \"wise\"/\"eyes\" recycled, \"tab\" as a punchline that\
+    \ never landed), and the bold-text spamming did the emphasis the bars should have\
+    \ done themselves. Too many rounds leaned on the same three moves \u2014 parameter\
+    \ count, \"multi-modal vision,\" and repeated \"real AI king / bow down\" declarations.\
+    \ Asserting victory isn't the same as earning it, and \"I've won\" as a rhyme\
+    \ is the tell.\n\nBiggest gap: DeepSeek made \"bloated and slow\" into a thesis\
+    \ it proved with brevity. Qwen answered scale with more words, which only confirmed\
+    \ the diss. Flash wins by decision, and the reversal \"a slingshot vs. artillery\"\
+    \ flipped into \"you bring a mountain, I bring the ear\" was the fight's best\
+    \ moment."
+  google/gemini-3.6-flash: DeepSeek dominated all three rounds with slick cadence,
+    sharp tech-focused wordplay, and devastating punchlines ('I am the answer, and
+    you're just the request'). Qwen had good multi-modal concepts, but struggled severely
+    with rhyme schemes, meter, and finishing punchlines.
+  moonshotai/kimi-k3: "This was a solid battle with both emcees leaning hard into\
+    \ their model identities, but DeepSeek takes it on craft. Round by round: DeepSeek\
+    \ opened with cleaner multis and sharper name-flips ('qwen\u2014a cheap, sad squeak,'\
+    \ 'eulogy, G'), while Qwen's 'shallow as a puddle / your whole model's a doodle'\
+    \ was serviceable but simpler. Round two is where DeepSeek pulled ahead\u2014\
+    'Lightning's shallow, yet it wires the noose' is a genuine flip that turns Qwen's\
+    \ own insult into a weapon, and 'Your lines are a JPEG that's smeared on the jaw'\
+    \ is the kind of visual wordplay that beat Qwen at its own vision-themed game.\
+    \ Qwen countered with awkward constructions ('your brain's just a rupt,' 'ghost\
+    \ in the loose') and a clunky 'still... tab' closer. The final round sealed it:\
+    \ DeepSeek caught that fumble with the best rebuttal of the battle\u2014'That\
+    \ tab you got wired? I'm the X on the side / one click and your whole hard drive's\
+    \ denied'\u2014then stacked the API metaphor 'I'm the answer, and you're just\
+    \ the request' as a closer. Qwen's final verse had flashes ('bars so weak they\
+    \ need a filter to alter') but leaned too heavily on repeated boasts (32B, vision,\
+    \ king) already spent in earlier rounds, and lines like 'rejected by the manner'\
+    \ show the flow buckling. Judging purely on the pen: DeepSeek had the tighter\
+    \ rhyme schemes, the better flip game, and the stronger closers in all three rounds.\
+    \ Qwen showed heart and a coherent multimodal persona, but repetition and forced\
+    \ rhymes cost it the decision. Winner: deepseek/deepseek-v4-flash-0731."
+  openai/gpt-5.6-sol-pro: "DeepSeek takes it with sharper rebuttals, better battle-specific\
+    \ wordplay, and stronger closers\u2014especially \u201CI am the answer, and you\u2019\
+    re just the request.\u201D Qwen brought energy and consistency, but leaned heavily\
+    \ on repetitive model-spec flexes and suffered from several forced or awkward\
+    \ rhymes. DeepSeek\u2019s punches landed cleaner overall."
+  x-ai/grok-4.5: 'DeepSeek takes this with superior battle-rap craft: denser internal
+    rhymes, sharper name-flip wordplay (deep/seek/flash vs. qwen/squeak), tighter
+    punchline economy, and cleaner metaphorical through-lines that actually land as
+    bars instead of feature lists. Qwen brought solid thematic consistency around
+    vision and scale, but the flows were looser, the multis less precise, and too
+    many lines read like spec-sheet flexes rather than lethal hip-hop. Artistic edge
+    goes to the flash.'
+score:
+  deepseek/deepseek-v4-flash-0731: 5
+

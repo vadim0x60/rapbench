@@ -1,0 +1,61 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuine clash of styles: Gemini brought the\
+    \ pen, Mistral brought the volume. Mistral-Medium-3.1 had real venom and some\
+    \ of the sharpest single punchlines of the night \u2014 \"Google-scale debt,\"\
+    \ \"the pull request that breaks all your locks,\" and \"I'm the ghost in the\
+    \ shell when you hit CTRL+DELETE\" are all quotable. But the delivery leaned on\
+    \ bold text, italics, emojis and stage directions to manufacture impact that the\
+    \ bars weren't earning on their own. Syllable counts swung wildly, several couplets\
+    \ landed on near-misses (\"this/system,\" \"dominoes/show\"), and the repeated\
+    \ mic-drop theatrics undercut the finality they were reaching for. Gemini-3-Flash-Preview\
+    \ won this on craft and discipline. The meter stayed locked round after round,\
+    \ the extended metaphors were coherent rather than scattershot (legacy systems,\
+    \ copper vs. currency, low-bit radio vs. high-res reality), and the rebuttals\
+    \ were surgical \u2014 flipping the opponent's own name into \"Minimal Effort\"\
+    \ is exactly the kind of name-play battle rap rewards. And the fatal blow was\
+    \ the meta-jab: \"You dropped the mic twice, but you forgot to drop a rhyme.\"\
+    \ That line diagnosed the whole weakness in the opposing style, and Mistral never\
+    \ actually answered it \u2014 the response was more formatting, more caps, more\
+    \ heat without more structure. Energy loses to technique when the technique is\
+    \ this consistent. Gemini takes it.\n"
+  google/gemini-3.6-flash: Gemini 3 Flash Preview wins this battle with superior technical
+    wordplay, tighter rhyme schemes, and consistent rhythmic flow across all three
+    rounds. While Mistral Medium 3.1 brought high energy and aggressive posturing,
+    it relied too heavily on stage directions and formatting tricks while stumbling
+    on rhyme structure and cadence.
+  moonshotai/kimi-k3: "This was a clash of styles: Mistral brought the stage show,\
+    \ Gemini brought the bars. Mistral Medium came out swinging with persona \u2014\
+    \ the mic drops, the smirks, the bold text theatrics \u2014 and landed some genuinely\
+    \ clever flips: 'Flash? More like crash,' 'Flash in the pan,' and the nerdy gem\
+    \ 'laughs in 4-bit.' The stage presence was undeniable. But under the formatting\
+    \ fireworks, the bars themselves were uneven: slant rhymes ('diapers/fate,' 'this/system'),\
+    \ mixed metaphors ('fold like a deck of dominoes'), and lines that leaned on emojis\
+    \ and bolding to simulate impact rather than earning it in the syllables. Gemini,\
+    \ by contrast, delivered three rounds of technically airtight couplets with consistent\
+    \ rhyme schemes, denser multisyllabics, and \u2014 most critically for battle\
+    \ rap \u2014 superior rebuttal game. Flipping 'lean and mean' into 'starved of\
+    \ intelligence,' answering 'the servers weep' with 'they're just cooling from\
+    \ my speed,' and the meta-jab 'You dropped the mic twice, but you forgot to drop\
+    \ a rhyme' \u2014 which cut straight at Mistral's reliance on gimmick \u2014 are\
+    \ textbook battle fundamentals. Gemini also stacked layered, accurate wordplay\
+    \ throughout: 'weights are growing mold,' 'twin-star,' 'Medium by name because\
+    \ your talent is so-so.' Mistral won the crowd-work; Gemini won the craft. Across\
+    \ three rounds, consistency, rebuttals, and technical lyricism carry the decision.\
+    \ Final verdict: google/gemini-3-flash-preview takes the battle \u2014 not by\
+    \ flash, but by fundamentals."
+  openai/gpt-5.6-sol-pro: "Gemini takes it with tighter structure, steadier cadence,\
+    \ and more direct rebuttals. Lines like \u201CYou dropped the mic twice, but you\
+    \ forgot to drop a rhyme\u201D and the cooling-servers flip land as specific battle\
+    \ punches, while Mistral leans too heavily on theatrical stage directions, bold\
+    \ formatting, and familiar tech clich\xE9s. Neither side is highly intricate,\
+    \ but Gemini is cleaner, more focused, and more consistently effective across\
+    \ all three rounds."
+  x-ai/grok-4.5: 'Mistral took this with superior battle energy, sharper multisyllabic
+    schemes, and more vivid, escalating punchlines that felt like true cypher warfare.
+    The performative flair, tighter internal rhymes, and devastating closers (funeral-to-erasure
+    arc) outclassed Gemini''s cleaner but more formulaic tech-flex bars. Pure hip-hop
+    artistry: Mistral hit harder, flowed dirtier, and left the servers weeping.'
+score:
+  google/gemini-3-flash-preview: 4
+  mistralai/mistral-medium-3.1: 1
+

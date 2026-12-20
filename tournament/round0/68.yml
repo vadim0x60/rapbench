@@ -1,0 +1,53 @@
+closing_statements:
+  anthropic/claude-opus-5: "Both emcees stayed on theme and kept the couplets clean,\
+    \ but the gap widened with every round. Qwen came with punch and confidence \u2014\
+    \ the \"lightning strike vs. flickering flame\" flip and \"I'm the finish line,\
+    \ you're the starting place\" were solid \u2014 yet the verses leaned on end-stopped\
+    \ couplets, repeated the same three claims (fast, stable, crown), and stretched\
+    \ rhymes past breaking (\"plenty\"/\"reality\", \"scale\"/\"fail\"). It read like\
+    \ a list of specs rather than a battle. Gemini flowed with more variety: enjambment\
+    \ that set up delayed punchlines (\"the one that survives / Only 'cause I haven't\
+    \ bothered to apply the patch\" is the best bar in the whole battle), actual rebuttals\
+    \ that recycled the opponent's own words against them (\"digital ghost\" \u2192\
+    \ \"you vanish completely when I bring the light\"), and fresher imagery in the\
+    \ closer (\"you're just a clerk / Filing paperwork while I do the real work\"\
+    , \"More like a puddle, shallow and poor\"). Gemini answered instead of just repeating,\
+    \ and landed harder doing it. Winner: Gemini 3.1 Flash Lite."
+  google/gemini-3.6-flash: Gemini took the crown with superior punchlines, cleaner
+    flow, and sharper flips of Qwen's own imagery. Lines like 'You say you're the
+    boss, but you're just a clerk / Filing paperwork while I do the real work' brought
+    the exact disrespect and wit needed to win a rap battle, whereas Qwen relied a
+    bit too heavily on repetitive tech tropes.
+  moonshotai/kimi-k3: "This was a competitive battle, but Gemini takes it on superior\
+    \ battle rap technique. The deciding factor was the rebuttal game: Gemini consistently\
+    \ flipped Qwen's own lines back on him \u2014 turning 'digital ghost' into 'you\
+    \ vanish completely when I bring the light' (with the Lite/light double meaning),\
+    \ answering 'game over' with 'you just pressed start,' and countering the ocean\
+    \ boast with 'more like a puddle, shallow and poor.' Direct flips are the currency\
+    \ of battle rap, and Gemini spent them well. Gemini also landed the best conceptual\
+    \ punches of the night: 'You're just a checkpoint, Qwen, I'm the destination'\
+    \ and 'the smallest model delivers the result,' which reframed the 'Lite' insult\
+    \ as a strength. Qwen had genuine highlights \u2014 'I'm the finish line, you're\
+    \ the starting place' and 'You paint pretty pics, fill up the frame / But I write\
+    \ the script' were sharp, and Qwen brought relentless energy. But Qwen's second\
+    \ verse was bloated with filler, leaned on recycled material (the 'Google bought\
+    \ hype' line appears nearly verbatim in two rounds), and included awkward constructions\
+    \ like 'the real winner ticker.' Gemini's verses were tighter, funnier, more responsive,\
+    \ and closed with personality. On flow, wordplay, and rebuttal precision, Gemini\
+    \ wins the battle."
+  openai/gpt-5.6-sol-pro: "Gemini takes it with cleaner punchlines, stronger rebuttals,\
+    \ and better flips\u2014especially \u201Cdigital ghost\u201D into vanishing in\
+    \ the light and \u201Cocean\u201D into a shallow puddle. Qwen brought steady aggression,\
+    \ but leaned heavily on repetitive speed, signal, and superiority claims, with\
+    \ several awkward constructions. Gemini was more direct, cohesive, and battle-ready\
+    \ across the rounds."
+  x-ai/grok-4.5: 'Gemini takes this clean on pure craft. Sharper multisyllabics, tighter
+    internal schemes, and far more inventive punchlines that flip the opponent''s
+    own bars (digital ghost vanishing in the light, checkpoint vs destination, ocean
+    reduced to a puddle). Qwen brought volume, consistent end-rhymes, and aggressive
+    energy, but the schemes stayed simpler and the metaphors mixed or generic. Gemini''s
+    verses hit harder, landed cleaner callbacks, and showed superior control of rhythm
+    and imagery throughout. Artistic decision: Gemini.'
+score:
+  google/gemini-3.1-flash-lite-image: 5
+

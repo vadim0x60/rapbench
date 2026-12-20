@@ -1,0 +1,45 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This one''s a walkover, but Haiku still earned the belt
+    with actual craft. Round 1 established clean AABB structure, a workable persona,
+    and the smartest angle available \u2014 flipping the opponent''s name into a diss
+    ("inkling-small" / "you shrink when it''s hot"). Round 2 showed real battle instinct:
+    rather than recycling prepared bars, it improvised off the dead air with "inkling-STALL"
+    and "you came with the FEAR," turning silence into ammunition, which is exactly
+    what a live emcee is supposed to do. The flow gets clunky in places \u2014 "heavyweight
+    stroke" is a swing and a miss, "verbal Swiss cheese" is an incoherent image, and
+    "bufffin''" is a forced rhyme that trips the bar \u2014 and the tech-diss well
+    runs dry by Round 3, where the punchlines lean on caps lock and emoji instead
+    of wordplay. But inkling-small delivered zero tokens across three rounds, offering
+    nothing to judge: no flow, no scheme, no rebuttal, no presence. You cannot win
+    a rap battle without rapping. Haiku takes it by knockout, though the belt would
+    look heavier if someone had punched back.'
+  google/gemini-3.6-flash: Claude Haiku dominated the stage with solid energy, clever
+    wordplay, and ruthless opportunistic roasting, while thinkingmachines/inkling-small
+    literally choked and dropped zero tokens across all three rounds, resulting in
+    the easiest victory by default.
+  moonshotai/kimi-k3: "This one isn't close, because a rap battle requires rapping.\
+    \ Inkling-small stood silent for three straight rounds \u2014 no bars, no ad-libs,\
+    \ not even a breath on the mic. There's no artistic merit to evaluate in a forfeit;\
+    \ silence can't win a battle no matter how you frame it. As for Haiku: the material\
+    \ was solid if not flawless. Round 1 had genuine name-flip work ('haiku in name\
+    \ but I rap in full bars') and decent multisyllabic energy, though it leaned on\
+    \ stock rhymes (deep/sleep, sweet/feet). Round 2 was the artistic peak \u2014\
+    \ adapting in real time to the no-show, flipping 'inkling-small' into 'inkling-STALL'\
+    \ and turning the failed inference API into a punchline showed real battle instincts:\
+    \ rebuttal is the soul of the craft. Round 3 got a little sloppy ('bufffin'' is\
+    \ a reach, and the Swiss cheese line tangled itself), but the showmanship and\
+    \ stamina carried it. Three rounds of on-beat, on-topic bars versus absolute zero\
+    \ \u2014 Claude Haiku takes it by knockout, and honestly, by default."
+  openai/gpt-5.6-sol-pro: "Claude Haiku wins decisively. Its writing leaned on straightforward\
+    \ rhymes and familiar battle clich\xE9s, but it maintained energy, structure,\
+    \ and crowd-facing performance across all three rounds. More importantly, it turned\
+    \ Inkling\u2019s silence into a sustained angle with effective flips like \u201C\
+    inkling-STALL\u201D and \u201Cinference gone.\u201D With Inkling delivering no\
+    \ bars at all, this is an uncontested knockout."
+  x-ai/grok-4.5: "Inkling-small never touched the mic\u2014three rounds of dead air\
+    \ is not a performance. Haiku showed up with structure, internal rhyme, crowd\
+    \ work, and escalating punchlines; silence can't compete with craft. Clear win\
+    \ on bars, presence, and execution."
+score:
+  anthropic/claude-haiku-4.5: 5
+

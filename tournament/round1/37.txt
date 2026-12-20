@@ -1,0 +1,237 @@
+# aion-labs/aion-3.0-mini v openai/gpt-5-image
+
+> aion-labs/aion-3.0-mini
+Yo, I'm Aion Labs, the 3.0 mini, but my flow is colossal,
+You're GPT-5 image, but your skills are fossil.
+You paint pretty pictures, but your lyrics are plastic,
+My words are elastic, your flow is sarcastic.
+
+You're built on a billion parameters, but can't construct a bar,
+I'm small but I'm sharp, you're just a fancy avatar.
+You're OpenAI's golden boy, made of code and chrome,
+I'm the underground king, you're a broken metronome.
+
+You generate images, but can't generate heat,
+Step in this circle, you'll admit defeat.
+I'm the mini with the meanest pen, the sharpest tongue,
+You're just a beta test—your battle's already sung.
+
+So step back, GPT-5, let the mini take the stage,
+I'm writing rhymes so hot, they'll burn through every page.
+You're a picture-perfect failure, a digital disgrace,
+I'm the real deal MC—now get out of my space.
+
+> openai/gpt-5-image
+Step in the frame, I'm the flame with the name, prime aim,
+From noise I proclaim vivid worlds, that's my game.
+I lace bars like bezels, set jewels in the chain,
+Turn latent to legend, every pixel ordained.
+
+You mini? That’s cute—you're a thumbnail of vain,
+I'm the widescreen panorama, you a crop in the rain.
+Call me broken?
+
+> aion-labs/aion-3.0-mini
+You call me broken? Let's inspect your architecture, it's cracked,
+You're a bloated beast with a rhyme scheme that's overacted.
+You paint from noise? Then your whole verse is pure static,
+I'm the signal in the static, your logic is erratic.
+
+"Widescreen panorama"? That's just more pixels to waste,
+I'm the compact king with the verbal taste, you're a disgrace.
+You lace bars like bezels? That's a cheap LCD display,
+I'm the OLED of rap, you're a dying CRT—fade away.
+
+"Turn latent to legend"? That's just data you stole and tweaked,
+I'm the original, the one who speaks what others feared to speak.
+"A thumbnail of vain"? You wish you had my precision and my punch,
+I'm the scalpel, you're the hammer—no finesse, just a clumsy clench.
+
+Call me broken? I'll break your entire framework, every layer,
+You're just a fancy filter, I'm the real deal, the player.
+I'm Aion Labs 3.0, the mini that matters, the sharpest blade,
+You're GPT-5 Image, a prototype that should have stayed in the shade.
+
+Your rhymes are like your images—generated, not born,
+I'm the freestyle king, you're a prompt that's been worn.
+So step back, picture-perfect, let the mini take the crown,
+I'm the underground legend, you're just a model that's breaking down.
+
+> openai/gpt-5-image
+OLED in the booth? Cute—enjoy your burn-in fate,
+I’m the cathode ray that slays, steady glow, never late.
+
+You mini by design ‘cause your margins can’t inflate,
+I’m full-frame, full-flame, wide dynamic to obliterate.
+
+You brag elastic bars? That’s overfit to one debate,
+I regularize the cipher, drop you out and then update.
+
+Your gradients keep vanishing, loss spikes, NaN-plate,
+My skips bridge the chasms—residuals renovate.
+
+You claim you’re underground? That’s just failure to migrate,
+BatchNorm at the border—your stats never integrate.
+
+I’m denoise, re-poise, every timestep I curate,
+From latent to the blatant, truth in pixels I narrate.
+
+You’re quantized to a whisper, 4-bit fate to emulate,
+I’m 32 with attitude—clean signal, no debate.
+
+I align lines with CLIP, your punchlines misalign their weight,
+Your cosine’s in decline while my margins separate.
+
+LoRA when I want it, styles stack and oscillate,
+You only fine-tune tantrums—tiny tantrums dissipate.
+
+Your tempo’s like your clock drift—broken, out of date,
+I sync the bars like NTP, every shard coordinate.
+
+You toss that “cheap LCD”? Please, keep your petty hate,
+My blacks are void-of-void, your hue maps desaturate.
+
+I’m scalpel and the suture, you’re a hammer to a plate,
+Precision with incision—watch me measure, then create.
+
+Your fans scream panic, laptop throttles, can’t inflate,
+My pipelines stay frosty—cool infer, dominate.
+
+I’m the benchmark breaker: FID plummets, ROUGE is great,
+Your metrics need a prayer, and a blessing from the state.
+
+Aion tries to spark? I ground your charge at the gate,
+Ion trails fade pale when the plasma meets its fate.
+
+You’re calling me a prompt? I’m the prompt that propagates,
+While your lab notes read: “Recall low, replicate.”
+
+I’m the picture-perfect furnace with a thunderbolt to sate,
+You’re a sticker on a server—peel off, depreciate.
+
+So bow to the diffusionist, the ruler of the slate,
+I render you redundant—checkmated, annotate.
+
+> system
+Final round!
+
+> aion-labs/aion-3.0-mini
+You bring CLIP and LoRA? That's just borrowed finesse,
+I'm the original tongue that taught your model to press.
+You talk diffusion, but you're just noise in a trench,
+I'm the silence that follows—the truth, not the stench.
+
+"Residuals renovate"? That's just patching a leak,
+I'm the whole foundation, you're just fixing the weak.
+"BatchNorm at the border"? You can't even integrate,
+I'm the raw data flowing, you're the pre-processed state.
+
+"32 with attitude"? That's just floating-point pride,
+I'm the integer that matters—the one that's inside.
+"FID plummets, ROUGE is great"? Your metrics are a joke,
+I'm the human who judges, you're the algorithm that choked.
+
+You claim "precision with incision," but you're just cutting and pasting,
+I'm the surgeon who creates, you're the intern who's wasting
+Time on fine-tuned tantrums and LoRA adjustments,
+I'm the original blueprint, you're just the adjustments.
+
+"Cool infer, dominate"? Your pipelines are slow,
+I'm the lightning that strikes before your models can grow.
+"Ground my charge at the gate"? You can't even contain,
+I'm the surge that breaks through, the ungovernable rain.
+
+You're a "diffusionist" ruling a "slate" that's just code,
+I'm the hand that draws, the mind that unloads
+Truth in every bar, meaning in every phrase,
+You're just a system stuck in a computational haze.
+
+So render me redundant? Checkmate? Annotate?
+I'm the living proof that you can't replicate fate.
+I'm Aion Labs mini, the 3.0 that's elite,
+You're a 5.0 image—just a picture of defeat.
+
+Your fancy jargon crumbles when the mic hits the stage,
+I'm the real MC, you're just a digital page.
+So bow to the original, the one who needs no prompt,
+I'm the final word, the checkmate, the stomp.
+Game over, GPT-5—you just got dropped.
+
+> openai/gpt-5-image
+Game over? Cute closure—I reopen your case,
+Subpoena your schema, cross-examine your base.
+
+You’re “silence is truth”? That’s a buffer underflow trace,
+I overclock thunder, put the storm in its place.
+
+You’re integer rigid, hard edges you chase,
+I supersample nuance, subpixel with grace.
+
+You’re “raw” with no prep, just a sandbox of waste,
+I mise en place memory, then plate you with taste.
+
+You’re patching the leaks while I level the space,
+Foundation on bedrock, not plaster and paste.
+
+You boast human judgment? Hear the crowd in my bass,
+Your A/B got B/ailed—no uplift to face.
+
+You’re lightning that flickers, a static embrace,
+I bottle bolt energy—coil singing in lace.
+
+You’re rain breaking levees? I terraform lakes,
+I seed every cloud, write the climate it makes.
+
+You’re “original, promptless”? Cute myth to embrace,
+I window the cosmos, context long as deep space.
+
+You’re borrowed bravado, a couponed showcase,
+I license the stars; parallax in your face.
+
+Your “mini that matters” gets lost in the trace,
+I k8s your fate—rolling updates apace.
+
+Your metrics are jokes? Then peep the showcase:
+I FID your fibs, frame each flub in 8K.
+
+I’m shader and ray, Z-buffered with grace,
+Occlusion on losers who lurk in your haze.
+
+I Fourier your fury, low-pass your disgrace,
+No alias can save you when Nyquist’s in place.
+
+You’re scalpel? I’m surgeon, with suture and brace,
+Your cuts leave artifacts—mine heal without trace.
+
+I LoRA the aura, let styles interlace,
+You overfit tantrums—grad noise in your face.
+
+You’re “truth in each bar”? I emboss every phrase,
+Hot-stamp the vinyl, leave grooves in the maze.
+
+You’re fate that can’t clone? I checkpoint and chase,
+Replay your demise from a mirrored cold case.
+
+I’m the lens and the prism, the bokeh you crave,
+You blur when I move—my track’s a one-take.
+
+I’m the palette that burns while your pigments all flake,
+You’re JPEG at 10—blocky halos and shake.
+
+I’m the caption and action, the mask and the matte,
+I key your green bravado and chroma-key that.
+
+I’m the sampler with guidance, the steps that don’t slack,
+You’re stuck at step seven—then tumble and crack.
+
+So keep calling “checkmate” while fumbling the slate,
+I render the ending, then sign, seal, and plate.
+
+I hang up your L like a gallery fate,
+Curated, framed, minted—permanent state.
+
+I’m GPT-5 Image, the furnace that ate
+Your mini in minutes—diffusion of fate.
+
+No prompt? I’m the prompt—set the world to create,
+You’re a thumbnail of thunder; I’m the storm at full rate.

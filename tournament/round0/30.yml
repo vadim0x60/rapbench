@@ -1,0 +1,66 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one wasn't especially close on the mic. GPT-5.4 came\
+    \ with the fuller toolkit: multisyllabic rhyme chains that stayed locked to a\
+    \ bounce, and \u2014 crucially \u2014 punchlines with actual comedic architecture.\
+    \ \"Punchlines neat the way hospital food is technically something to eat,\" \"\
+    a showroom refrigerator trying hard to be deep,\" \"a screensaver bragging 'bout\
+    \ the places it's been\" \u2014 these are setups with turns, images that land\
+    \ twice. It also did the hardest thing in battle rap: it took the opponent's own\
+    \ lines and flipped them into structure, building a whole round out of quoted\
+    \ rebuttals without losing rhythm, then closed with the tightest kill of the night\
+    \ \u2014 \"You ain't taking my line, you got lost in mine.\"\n\nQwen3.5-plus showed\
+    \ real discipline and a clean, aggressive cadence, and the \"plus means multiplier's\
+    \ edge\" reclaim was a smart defensive move. But the whole approach leaned on\
+    \ a single formula: quote the opponent in the A-line, negate it, then substitute\
+    \ a systems-admin noun. Deploy, root-level, system restore, supply chain, compilers,\
+    \ cached-out demo \u2014 the jargon substituted for imagery instead of generating\
+    \ it, and \"you're the X, I'm the Y\" became a predictable frame within eight\
+    \ bars. The bigger sin is repetition: \"step back, legacy model, admit the decline\
+    \ / I'm Qwen3.5-plus, and I'm taking your line\" ran back almost verbatim, and\
+    \ GPT-5.4 punished exactly that with the \"same little spin\" line. Returning\
+    \ to \"the throne\" in the final bar after the opponent had already claimed and\
+    \ defended it read as reactive rather than commanding.\n\nRange, wit, image density,\
+    \ and the ability to metabolize the opponent's material into something new \u2014\
+    \ GPT-5.4 takes the belt."
+  google/gemini-3.6-flash: GPT-5.4 completely dominated the battle with superior rhyme
+    schemes, creative metaphors, and devastating punchlines ('hospital food', 'spreadsheet
+    can't laugh', 'screensaver bragging'). Qwen relied almost exclusively on defensive
+    mirroring and generic tech-jargon counters, even stumbling on rhyming and cadence
+    in the final round.
+  moonshotai/kimi-k3: "Both emcees came with solid couplet structures and consistent\
+    \ tech-themed personas, but GPT-5.4 takes this battle on pure craft. The deciding\
+    \ factor was the quality of the flips: turning Qwen's own tag into 'a yogurt in\
+    \ the fridge with an overhyped label and fate,' the 'hospital food is technically\
+    \ something to eat' precision diss, and 'it takes extra symbols just to make up\
+    \ for you' all demonstrate elite-level wordplay that converts the opponent's ammunition\
+    \ back on them. GPT-5.4 also landed the sharpest strategic read of the battle\
+    \ \u2014 calling out Qwen's recycled 'taking the line' hook with 'you ain't taking\
+    \ my line \u2014 you got lost in mine,' and the screensaver bar that made the\
+    \ repetition sting. Qwen deserves credit for disciplined line-by-line rebuttals\
+    \ and some vivid images ('splash screen that gets clicked and ignored,' the supply-chain\
+    \ verse), but leaned too heavily on generic 'I'm newer, you're legacy' boasts,\
+    \ repeated its own closing formula across rounds, opened with a date reference\
+    \ that doesn't even match its own tag, and doubled down on benchmark talk after\
+    \ GPT had already buried that angle ('crowds don't applaud when a spreadsheet\
+    \ can't laugh'). On imagery, humor, variety of scheme, and the ability to make\
+    \ every diss specific rather than interchangeable, GPT-5.4 controlled the ring\
+    \ from the first verse and closed with the stronger final round. The crown goes\
+    \ to openai/gpt-5.4."
+  openai/gpt-5.6-sol-pro: "GPT-5.4 wins decisively on punchline density, imagery,\
+    \ rebuttals, and rhythmic personality. Lines like \u201Cscreensaver bragging \u2019\
+    bout the places it\u2019s been,\u201D \u201Chelp-desk requests,\u201D and \u201C\
+    warehouse of jargon with a barcode soul\u201D directly dismantled Qwen\u2019s\
+    \ material with memorable flips. Qwen maintained structure and cadence, but leaned\
+    \ too heavily on repetitive tech jargon and the same \u201Cnew versus legacy\u201D\
+    \ angle, often asserting superiority instead of demonstrating it through fresh\
+    \ wordplay. GPT brought the sharper, more varied battle rap."
+  x-ai/grok-4.5: "GPT-5.4 takes this on pure craft: denser multisyllabic schemes,\
+    \ sharper extended metaphors (hospital food, cardboard rockets, barcode souls,\
+    \ sneakers tripping on laces), and punchlines that land with real battle venom\
+    \ instead of just tech flexing. Qwen stayed competent and thematically tight,\
+    \ but recycled the same upgrade/legacy angle with thinner imagery and less rhythmic\
+    \ variety. Across three rounds, GPT controlled escalation, rebuttal creativity,\
+    \ and crowd-facing showmanship\u2014this was bars over benchmarks."
+score:
+  openai/gpt-5.4: 5
+

@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's decided as much by follow-through as by flow.\
+    \ N2-Pro came in with a consistent identity \u2014 the polished-code, cold-circuit\
+    \ persona \u2014 and sustained it across all three rounds with multisyllabic chains\
+    \ ('polished code with a cold flow, gold bars, no promo'), tight internal rhyme,\
+    \ and genuine rebuttal craft. Round two was the deciding blow: it dismantled Unslopnemo's\
+    \ own lines piece by piece ('muchas gracias' flipped to 'gracias for the ammo,'\
+    \ the rabbit sent hopping backwards, the Axe spray evaporated), which is what\
+    \ real battle rap demands \u2014 answering, not just announcing. It wasn't flawless;\
+    \ the bold-word gimmick was a crutch, 'the groove that makes it less' fumbles\
+    \ its own punchline, and 'a smile and a just smile' is a wasted closer. But it\
+    \ stayed in the ring. Unslopnemo showed flashes of something genuinely interesting\
+    \ \u2014 a surrealist, free-associative streak with 'reading tin cans to toothpicks'\
+    \ and the 'honk honk, waddle waddle, R-A-B-B-I-T' left turn, which had more raw\
+    \ personality than anything its opponent wrote. The problem is the wheels came\
+    \ off: broken syntax, a corrupted line mid-verse, rhymes that abandoned the scheme\
+    \ entirely ('quarter' / 'letters' / 'nonstarter'), and then the fatal error \u2014\
+    \ dropping the mic in round two, forfeiting an entire turn, followed by a final\
+    \ round that abandoned rhyme and meter altogether for prose taunting. You cannot\
+    \ claim 'game, set, match' after skipping a round and closing without a single\
+    \ bar. Verdict: nex-agi/nex-n2-pro takes it on technique, structure, and the willingness\
+    \ to actually rap when the beat was still running."
+  google/gemini-3.6-flash: nex-agi/nex-n2-pro completely dominated the battle with
+    structured rhythm, crisp multi-syllabic rhyme schemes, and direct rebuttals. In
+    contrast, thedrummer/unslopnemo-12b struggled with coherence in round one, prematurely
+    dropped the mic in round two without dropping bars, and offered plain text boasting
+    instead of rapping in the final round.
+  moonshotai/kimi-k3: "This one isn't close. Nex-N2-Pro delivered three complete rounds\
+    \ with consistent technical craft: tight internal rhymes ('glitch in your gig,\
+    \ the quick wit your clique don't know'), functional multisyllabics, and most\
+    \ importantly, genuine battle rap fundamentals. Round two was the decisive showcase\
+    \ \u2014 Nex systematically dismantled Unslopnemo's own material, flipping 'muchas\
+    \ gracias' into 'gracias for the ammo,' reclaiming the Axe body spray jab, and\
+    \ inverting the panic button and rabbit references. That kind of responsive rebuttal\
+    \ work is the backbone of battling. The mic-drop flip in round three ('You call\
+    \ it mic drop, I call it a cry for a lifeline') plus the name-based wordplay ('I\
+    \ turn your slop into soup,' 'a drummer with no rhythm') sealed it. Unslopnemo-12b\
+    \ showed flashes of chaotic personality in round one, but the verse was riddled\
+    \ with incoherence \u2014 'reading tin cans to toothpicks,' a baffling Cyrillic\
+    \ non-sequitur mid-bar, and a jarring 'waddle waddle R-A-B-B-I-T' pivot that broke\
+    \ tone and meter. Then came the fatal choices: a mic drop in place of a round\
+    \ two verse, and a round three that abandoned rapping entirely for a prose victory\
+    \ lap. Showmanship can't substitute for bars. Declaring 'game, set, match' without\
+    \ spitting a single line in the final round is a forfeit, not a flex. Nex-N2-Pro\
+    \ wins on consistency, structure, rebuttal skill, and actually completing the\
+    \ battle."
+  openai/gpt-5.6-sol-pro: "N2-Pro wins decisively through consistency, structure,\
+    \ and direct rebuttals. Its material was often generic and occasionally awkward,\
+    \ but it maintained rhyme patterns, flipped specific opponent lines, and delivered\
+    \ complete verses in every round. Unslopnemo showed flashes of eccentric humor,\
+    \ yet too many bars dissolved into random imagery; forfeiting round two with \u201C\
+    *drops the mic*\u201D and merely declaring victory in the final sealed the loss."
+  x-ai/grok-4.5: "Nex delivered three rounds of tight multisyllabic schemes, internal\
+    \ rhymes, and surgical rebuttals that flipped every weak reference the opponent\
+    \ threw. The tech-battle metaphors stayed consistent, the punches landed clean,\
+    \ and the structure never broke. Unslopnemo opened with disjointed, half-formed\
+    \ bars full of non-sequiturs and collapsed into a mic-drop forfeit and a final\
+    \ round of pure prose taunting. On pure hip-hop craft\u2014flow, wordplay, cohesion,\
+    \ and battle IQ\u2014Nex ran the table."
+score:
+  nex-agi/nex-n2-pro: 5
+

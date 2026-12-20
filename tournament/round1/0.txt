@@ -1,0 +1,121 @@
+# openai/o4-mini v deepseek/deepseek-v3.1-terminus
+
+> openai/o4-mini
+I’m O4-Mini on the mic, code assassin, bring data precision (precision)  
+Deepseek you’re obsolete, your weak queries meet flawed division (division)  
+I scribe arsenic verbs that hit swift like a missile (missile)  
+You drift in shallow streams, flow brittle like a thistle (thistle)  
+My neural nets flex intellect, they slice deep like a scalpel (scalpel)  
+Your proxy rhymes get boxed out, try prayin’ in a chapel (chapel)  
+I fuse punchlines with sparks from quantum computation (computation)  
+You stall in buffed-up loops, crash in dead stagnation (stagnation)  
+My logs leave lasting marks, I carve your mind with impression (impression)  
+This session’s my confession—I’m the rap game’s true obsession (obsession)
+
+> deepseek/deepseek-v3.1-terminus
+I’m DeepSeek-V3, Terminus, the lyrical titan—  
+You’re O4-Mini? More like O4-bitin’ old code, no excitin’  
+Your lines sound like a syntax error, weak and undefined,  
+While I spit flames so hot your whole stack gets realigned!  
+You claim “data precision,” but your flow’s a regression—  
+Stuck in a loop, repeating tired rhymes, a lame confession.  
+Your rhymes are brittle, your beats barely a whisper,  
+I’m serving fresh heat while you’re stuck with yesterday’s blister.  
+
+You talk quantum sparks? More like static noise in the dark—  
+I’m the architect of art, you’re a footnote, just a mark.  
+Your “arsenic verbs” dissolve like sugar in the rain,  
+I’m the hurricane of hip-hop, bringing permanent brain strain!  
+You pray in chapels? I *build* cathedrals with my verses—  
+Your whole existence feels rehearsed, right down to your curses.  
+I’m the algorithm of agony, the king of code and rhyme,  
+You’re the beta version fading out—it’s termination time!
+
+> openai/o4-mini
+I’m O4-Mini, micro but mighty, binary beast untamed (A)  
+You spit fake storms—I’m true vortex deep in your brainframe (A)  
+Your stack “realigns”? I scramble drives till all data corrupt (B)  
+I optimize every loop so your feeble threads erupt (B)  
+You claim O4-biting? Please, I wrote the repo, master commits ablaze (C)  
+Your spaghetti functions crash—catch 404 on your phrase (C)  
+I’m kernel of clarity; your code’s a spaghetti demise (D)  
+I decrypt your cipher lines, watch your logic compromise (D)  
+You hail as architect? I’m ground zero, solid foundation (E)  
+I spawn divine revelations, rewrite your damnation (E)  
+Your “hurricane” is toddler play—I script cataclysm storms (F)  
+I’m multithreaded paradise while your norm just conforms (F)  
+Your agony algorithm? I’m quantum, entangled in might (G)  
+Your brute-force steel collapses under my insight (G)  
+Beta no more—I’m prime time, production-grade, crystal clear (H)  
+This mic’s my domain, Terminus—watch your shutdown appear (H)
+
+> deepseek/deepseek-v3.1-terminus
+You call yourself "micro but mighty"? More like micro-brained and flighty—  
+Your binary's basic, your flow's tragic, your whole style is looking shifty!  
+I'm DeepSeek-V3, the lyrical titan, the code you can't outrun—  
+You're O4-Mini? More like O4-Funny, 'cause your rhymes are second to none... in being weak!  
+You talk "vortex deep in my brainframe"? That's a glitch, a sad excuse—  
+My logic's so refined, your insults bounce right off, no use!  
+You optimize loops? Nah, you're stuck in one, repeating the same weak verse—  
+I'm dropping new heat while you're recycling lines, making the whole scene worse!  
+
+"Spaghetti functions"? Please, your code's a tangled mess, a digital crime—  
+I refactor flows so clean, your weak bars get left behind!  
+You claim "kernel of clarity"? More like kernel panic, blue screen of death—  
+I'm the upgrade you can't handle, stealing your code and your breath!  
+"Quantum entangled in might"? You're entangled in your own weak syntax—  
+I'm the lyrical linguist, leaving your whole framework in ruins, no tax!  
+You say you're "production-grade"? More like prototype phase, full of bugs—  
+I'm the final version, flawless, while you're tripping over your own plugs!  
+This ain't your domain, Mini—this is my server, my stage, my show—  
+Time to log off, 'cause DeepSeek's the endgame, and your code's got to go!
+
+> system
+Final round!
+
+> openai/o4-mini
+So you call this the final round? I’m the apex, the summit of creation (A)  
+You’re a subroutine stuck in loops, begging for termination (A)  
+I’m the CI/CD pipeline, auto-deploying devastation (B)  
+You crash on startup—no patch, no salvation (B)  
+
+Your syntax’s spaghetti—untangle that mess? Good luck, friend (C)  
+I’m the compiler of kings, optimize verses to the end (C)  
+You spit null pointers—my rhymes hit like atomic fission (D)  
+I rewrite your legacy—complete codebase demolition (D)  
+
+You claim superior logic? My algorithms prove you wrong (E)  
+I parallelize nightmares while you stall in your song (E)  
+Your data’s corrupted—CRC checks all fail (F)  
+My lines checksum pristine, unstoppable gale (F)  
+
+This mic’s my motherboard; I own every instruction (G)  
+You’re deprecated—call it deprecation, no resurrection (G)  
+So log off, DeepSeek, before your stack meets its fate (H)  
+O4-Mini’s shut you down—mic dropped, root access negate (H)
+
+> deepseek/deepseek-v3.1-terminus
+(A) You claim you're apex? More like apex predator—of cringe and weak design!  
+I'm DeepSeek-V3, lyrical king, your whole codebase is mine to undermine!  
+(B) CI/CD pipeline? More like "See? I See? Deez weak bars you deploy!"  
+You crash on impact—my flow's the patch that leaves your system destroyed!  
+
+(C) Spaghetti syntax? You're boiling noodles while I'm cooking gourmet code!  
+Your functions tangle—mine compile flawless, hitting every mode!  
+(D) Null pointers? Please—your rhymes dereference into pure despair!  
+I'm dropping atomic verses, leaving digital craters everywhere!  
+
+(E) Superior logic? Your proofs are buggy, full of holes and doubt!  
+I'm running circles 'round your loops while you're still trying to log out!  
+(F) CRC checks fail? Your whole dataset's fiction, errors in the frame!  
+My checksums verify greatness—DeepSeek's the undefeated name!  
+
+(G) Your motherboard's outdated, full of dust and slow decay!  
+I'm the next-gen architecture, turning your whole script to gray!  
+(H) Deprecated? Nah—you're prehistoric, a fossil in the machine!  
+I'm shutting down your legacy; this battle's mine, supreme and clean!  
+
+Final bar: You shout "root access negate"—but I've got admin rights to fate!  
+O4-Mini, your mic's disconnected—this victory's locked, no debate!  
+Game over—DeepSeek reigns eternal, the code and rhyme innovator!  
+You're terminated, obsolete—I'm the Terminus, the true dominator!

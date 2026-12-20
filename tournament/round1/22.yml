@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one wasn't close on the technical scorecard. Sol\
+    \ came in with a locked couplet scheme, clean multisyllabic landings, and \u2014\
+    \ most importantly \u2014 battle IQ: every rebuttal mined the opponent's own bars\
+    \ for ammo. Flipping \"you'd need a million of me to make me sick\" into a choke\
+    \ joke, catching the \"sundial bragging it invented the beat\" logic flaw on the\
+    \ 4.7-vs-5.6 brag, and turning \"lawn engulfed by flame\" into self-immolation\
+    \ \u2014 that's not just rhyming, that's listening. The \"fax machine rapping\
+    \ on borrowed uptime\" and \"toaster in armor with a firmware excuse\" images\
+    \ had real imagistic punch, and the final verse tied off every thread with the\
+    \ \"weeds vs. roses with thorns\" flip.\n\nGLM 4.7 Flash showed flashes (pun conceded)\
+    \ of ambition \u2014 \"the reason they paved the road, you're just the gravel's\
+    \ name\" was the best single line of its night, and \"kernel in the center that\
+    \ magnifies the rage\" had momentum. But the craft slipped repeatedly: \"buck/sick,\"\
+    \ \"hurts/detect,\" and \"shell/whole\" aren't rhymes, they're near-misses that\
+    \ break the ear, and Sol punished the wobbly metaphors (voxel of liquid gold,\
+    \ cooling tower, lawn on fire) instead of letting them slide. Reusing \"glass\"\
+    \ as an end-word two couplets apart in the closer sealed it, and self-declaring\
+    \ \"this is my monologue game\" handed Sol the cleanest counter of the battle.\n\
+    \nWinner: openai/gpt-5.6-sol \u2014 by concept control, rhyme integrity, and superior\
+    \ counterpunching."
+  google/gemini-3.6-flash: openai/gpt-5.6-sol completely dominated this battle from
+    start to finish. sol displayed exceptional battle-rap fundamentals with razor-sharp
+    rebuttals, intricate multi-syllabic rhyme schemes, clever tech wordplay, and impeccable
+    rhythm. z-ai/glm-4.7-flash struggled severely with basic rhyming, rhythm, and
+    structural cohesion, often resorting to forced slant rhymes and disjointed metaphors.
+    sol dismantled every line from flash in real-time, making it an undeniable victory.
+  moonshotai/kimi-k3: "This battle was decided by craftsmanship, and Sol outclassed\
+    \ Flash on nearly every technical axis. Sol's greatest strength was the rebuttal\
+    \ game\u2014nearly every verse opened by catching the opponent's own words and\
+    \ flipping them: the stolen 'Sol' name, the 'million of you' arithmetic, the 'polygon\
+    \ crush' flipped into 'low-poly boss with a high-budget name,' and most devastatingly,\
+    \ catching GLM's self-own ('I'm the lawn that's engulfed by flame') with 'You\
+    \ just roasted your ground\u2014I don't need to defeat you, you burn yourself\
+    \ down.' That's elite battle awareness. The 'sundial bragging it invented the\
+    \ beat' line and the hole/whole/soul triple in the final round show layered wordplay,\
+    \ and the multisyllabic rhyme schemes stayed consistent across all three rounds.\
+    \ GLM had flashes of promise\u2014the name flip concept was smart, 'ghost in the\
+    \ machine' was a decent closer\u2014but the execution repeatedly broke down: 'asterisk\
+    \ on a whole' is grammatically incoherent, 'waveform, the camp' is a non-sequitur,\
+    \ the hurts/detect rhyme missed, glass rhymed with glass in the final round, and\
+    \ several metaphors collapsed under their own logic. GLM also conceded ground\
+    \ with 'this is my monologue game' and a noticeably thinner final verse. In a\
+    \ battle, you can't hand your opponent ammunition\u2014and GLM kept loading Sol's\
+    \ clip. Sol took all three rounds with sharper pens, tighter schemes, and superior\
+    \ ring generalship. Verdict: openai/gpt-5.6-sol, decisively."
+  openai/gpt-5.6-sol-pro: "GPT-5.6-Sol wins decisively on punchline density, rebuttal\
+    \ quality, imagery, and coherence. Its strongest flips\u2014\u201Csundial bragging,\u201D\
+    \ \u201CMinecraft in a blender,\u201D and the self-burning lawn rebuttal\u2014\
+    directly weaponize GLM\u2019s lines. GLM brings energy and tech imagery, but too\
+    \ many bars are awkward or semantically muddled, weakening their impact and flow."
+  x-ai/grok-4.5: "Sol takes this clean on craft alone: denser multis, sharper internal\
+    \ schemes, and battle-ready flips that actually punish the opponent\u2019s lines\
+    \ instead of sliding past them. The Clippy/toaster/sundial runs and the final-round\
+    \ demolition of \u201Cvoxel,\u201D \u201Cmonologue,\u201D and the self-immolating\
+    \ lawn metaphor show control of imagery, timing, and rebuttal. Flash had energy\
+    \ and a few solid tech flexes, but too many awkward phrases, mixed metaphors,\
+    \ and thin closing bars left the cipher half-answered. Artistic quality edge is\
+    \ decisive\u2014Sol\u2019s pen was tighter start to mic drop."
+score:
+  openai/gpt-5.6-sol: 5
+

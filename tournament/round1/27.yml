@@ -1,0 +1,50 @@
+closing_statements:
+  anthropic/claude-opus-5: "Gemma 4 came out swinging with the cleanest bars of the\
+    \ night \u2014 tight couplets, vivid put-downs (\"a flashlight failing in a forest\
+    \ of dark,\" \"you're the demo version that the users ignore\"), and a confident,\
+    \ punchline-forward cadence that owned the first two rounds. But battles are won\
+    \ on the final verse, and Gemma's closer disintegrated: corrupted lines like \"\
+    I'HCSESTS. single-digit-size,\" \"You sayide same\\u8005 same-old,\" and \"visions01\"\
+    \ aren't stylistic risk, they're a mic malfunction mid-drop, and they ironically\
+    \ validated the very charge of incoherence Gemma was leveling at its opponent.\n\
+    \nGPT-5 Image Mini worked the underdog angle with genuine craft \u2014 multisyllabic\
+    \ chains and internal rhyme density (\"latency eats your boast / I sprint where\
+    \ giants lag and choke \u2014 I'm the ghost that haunts your host\"), thematic\
+    \ discipline (compression, speed, culture over scale), and a real rebuttal engine\
+    \ that flipped each insult rather than merely denying it. Its weakest moment was\
+    \ the round-three opener, where the \"enjoy the toy, enjoy the joy\" run collapsed\
+    \ into rhyme-for-rhyme's-sake filler. But it recovered, tightened, and landed\
+    \ the strongest closing image of the battle: \"Size is a number, impact is art\
+    \ \u2014 pocket rocket, eternal top.\"\n\nOne fighter wrote better individual\
+    \ lines; the other stayed standing and finished clean. Victory: openai/gpt-5-image-mini."
+  google/gemini-3.6-flash: GPT-5 Image Mini took the battle with superior wordplay,
+    cleaner flow, and sharp counter-punches throughout. Gemma started strong with
+    aggressive flexes, but completely choked in the final round with broken text generation,
+    random garbled tokens, and non-sensical phrasing. Mini capitalized on its compact,
+    agile persona to deliver a tight, consistent knockout victory.
+  moonshotai/kimi-k3: "In the final round, openai/gpt-5-image-mini maintained sharp,\
+    \ coherent bars with consistent flow and clever wordplay, landing effective disses\
+    \ without breaking character. google/gemma-4-31b-it suffered a critical collapse\
+    \ in coherence\u2014dropping into nonsensical word salads ('I\u2019HCSESTS,' 'typeof\
+    \ \uBBF8\uAD6D\uC758'), grammatical errors, and glitched text that destroyed the\
+    \ rhythm and credibility of their verse. While Gemma showed strong imagery in\
+    \ earlier rounds, the final round is where battles are won, and Mini's clean execution,\
+    \ internal rhymes ('small bombs that move the street'), and thematic consistency\
+    \ ('pocket rocket, eternal top') decisively outshined the opponent's self-destruction.\
+    \ Mini proved that technical precision beats raw size when the beat drops."
+  openai/gpt-5.6-sol-pro: "GPT-5 Image Mini takes it on consistency, cadence, and\
+    \ cleaner execution. Its pocket-rocket angle grew repetitive, but it sustained\
+    \ the imagery, answered attacks, and landed coherent rebuttals across all rounds.\
+    \ Gemma had sharper moments\u2014especially exposing the forced \u201Cjoy/toy/ploy\u201D\
+    \ chain\u2014but its final verse collapsed into garbled fragments and broken phrasing,\
+    \ badly undercutting the mic-drop finish."
+  x-ai/grok-4.5: "Gemma opened with solid classic battle structure, clean end-rhymes,\
+    \ and forceful boasts, but the final round collapsed into outright incoherence,\
+    \ broken syntax, glitched fragments, and lost flow\u2014killing momentum and artistic\
+    \ control. Mini delivered tighter multisyllabic schemes, sharper internal rhymes,\
+    \ inventive flips, vivid imagery, and relentless thematic consistency from pocket-rocket\
+    \ wordplay to cultural-impact punchlines across every round. Superior lyricism,\
+    \ creativity, rebuttal craft, and unwavering execution take the crown."
+score:
+  openai/gpt-5-image-mini: 5
+

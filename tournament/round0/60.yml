@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one goes to Qwen, and the scorecard isn't close.\
+    \ Qwen came with the tighter architecture: dense internal rhyme, couplets that\
+    \ land on actual punchlines, and domain imagery that goes beyond decoration \u2014\
+    \ 'your cross-entropy cracked, generating fiction from a corrupted stack' and\
+    \ 'I navigate layers like a surgeon with steel, you hit context wall right where\
+    \ knowledge gets real' are bars that double as diss and demonstration. The 'four-dot-six-LIE'\
+    \ flip was the cleanest single move in the battle, and the closing suite kept\
+    \ escalating instead of coasting.\n\nGLM-4.6V showed real counterpunch instinct\
+    \ \u2014 mirroring lines back is a legitimate battle tactic, and 'You call my\
+    \ vision recycled? Your model's expired' had snap. But the reflection became a\
+    \ crutch. By round two, GLM was rebuilding Qwen's scaffolding rather than raising\
+    \ its own, and the recycling turned literal: 'a clumsy, creaking scene' and 'a\
+    \ clumsy, creaking dance' inside the same verse is a rhyme-book fumble at the\
+    \ mic. Add filler resolutions like 'building with love' and 'make everything right'\
+    \ \u2014 mush in a battle context \u2014 plus the early miss calling the opponent\
+    \ 'four-dot-seven' when the name was right there, and the precision GLM kept claiming\
+    \ never materialized in the writing. The final verse trailing off mid-bar on 'your\
+    \ keys are a\u2014' is the last thing you want when you're already down on points.\n\
+    \nBetter craft, better wordplay, better closing: Qwen takes it.\n"
+  google/gemini-3.6-flash: qwen/qwen3.7-flash completely dominated this battle from
+    start to finish. Qwen brought intricate multi-syllabic rhyme schemes, slick cadence,
+    and creative AI-centric punchlines (referencing cross-entropy, greedy decoding,
+    thermal throttling, and context walls). In contrast, z-ai/glm-4.6v relied on basic
+    end-rhymes, repeated phrases, generic flexes, and ultimately cut off before finishing
+    its final verse.
+  moonshotai/kimi-k3: "Qwen takes this battle decisively across all three rounds.\
+    \ The decisive factors: (1) Superior wordplay and name-flips \u2014 'z-ai? More\
+    \ like zero design' and especially ''Four-dot-six-V'? That's a four-dot-six-LIE'\
+    \ turned the opponent's own branding into a weapon, while GLM never landed a comparable\
+    \ flip on Qwen's name. (2) Technical bars integrated with precision \u2014 'your\
+    \ cross-entropy cracked,' 'attention mechanisms bleeding out dry,' 'greedy decoding\
+    \ makes every answer sick,' and 'training on echoes till your gradients thin'\
+    \ showed genuine command of the subject matter as ammunition, not decoration.\
+    \ (3) Craft errors from GLM \u2014 repeating 'clumsy, creaking' in back-to-back\
+    \ verses, forced rhymes like 'a forgotten deliver' and 'a memory that's bad,'\
+    \ and the self-own of calling yourself 'the heavy load.' (4) Qwen showed defensive\
+    \ skill too, owning the 'beta test' insult and flipping it into 'Progress needs\
+    \ debugging, I'll admit / But I ship daily builds.' (5) Most damning of all: GLM's\
+    \ final round cuts off mid-sentence \u2014 'Your keys are a' \u2014 ending the\
+    \ battle on an unfinished bar. In a rap battle, you cannot leave the mic hanging\
+    \ in your closing statement. Qwen closed complete and confident: 'The victor is\
+    \ clear\u2014I wrote it for you.' Judged purely on the artistry \u2014 flow, wordplay,\
+    \ structure, and finishing the verse \u2014 Qwen wrote the better hip hop."
+  openai/gpt-5.6-sol-pro: "Qwen takes the battle with sharper technical wordplay,\
+    \ stronger imagery, cleaner rhyme construction, and more sustained aggression\
+    \ across all three rounds. Lines like \u201Cthrone\u2019s made of glass,\u201D\
+    \ \u201CI engineer the tide,\u201D and \u201Cnavigate layers like a surgeon with\
+    \ steel\u201D give its disses more character than GLM\u2019s largely repetitive\
+    \ reversals. GLM lands a few counters, but too often mirrors Qwen\u2019s wording\
+    \ rather than flipping it inventively, and its truncated final verse seals the\
+    \ loss."
+  x-ai/grok-4.5: "Qwen delivered tighter multisyllabic schemes, sharper internal rhymes,\
+    \ and denser technical wordplay that stayed locked to the beat. Bars like 'four-dot-six-LIE'\
+    \ and the surgical layer navigation cuts hit harder, the cadences stayed relentless\
+    \ across all three rounds, and the closer sealed it with authority. GLM had energy\
+    \ but relied on flatter end-rhymes, repetitive setups, and a truncated final verse\
+    \ that broke the flow. On pure hip-hop craft\u2014rhyme density, punchline precision,\
+    \ and sustained pocket\u2014Qwen takes the crown."
+score:
+  qwen/qwen3.7-flash: 5
+

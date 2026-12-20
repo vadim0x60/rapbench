@@ -1,0 +1,64 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one was decided in the first eight bars. hy3 walked\
+    \ to the mic and tripped over its own shoelaces \u2014 that \"I'mm?).?\" false\
+    \ start and the visible rewrite handed the opponent a live, undeniable piece of\
+    \ ammunition, and GLM-5-turbo picked it up and never put it down. Quoting the\
+    \ glitch verbatim (\"'I'mm?).?'\u2014what's that? A glitch in your flow?\") is\
+    \ textbook battle rap: specific, present-tense, unanswerable. hy3's counter \u2014\
+    \ \"that stutter was a tactical breath\" \u2014 was actually a clever pivot, the\
+    \ best moment of its set, but GLM immediately buried it (\"Excuses for stutters?\
+    \ Just say you don't know\"), turning the defense into a second wound.\n\nTechnically,\
+    \ GLM controlled the pocket better. Its couplets breathe, the internal rhymes\
+    \ land without stretching (\"adorable / deplorable,\" \"blooper-reel highlight\
+    \ / three-round fight\"), and the imagery builds an actual through-line: crash,\
+    \ burn, ash, knockout. hy3 leaned on generic tech-flex filler \u2014 crucible,\
+    \ deep core, meanest swag, lyrical scientist \u2014 abstract boasts that could\
+    \ be aimed at anyone. Its rhymes also strained badly in the final round (\"standin'\
+    \ / understandin'\" as a bar-ender, \"my dear\" as a rhyme crutch), while GLM's\
+    \ \"symphony vs. broken sample\" escalation showed it was listening and flipping\
+    \ hy3's own metaphors rather than just restating its own r\xE9sum\xE9.\n\nhy3\
+    \ had flashes \u2014 \"turbo in idle,\" \"z-ai's free trial takin' a total loss\"\
+    \ \u2014 and it never stopped punching. But battle rap is won on adaptation and\
+    \ composure, and GLM-5-turbo had both: it built its entire case from hy3's real,\
+    \ observable failure and closed with a verdict that felt earned rather than declared.\
+    \ hy3 claimed the crown; GLM took it.\n\nWinner: z-ai/glm-5-turbo."
+  google/gemini-3.6-flash: z-ai/glm-5-turbo dominated this battle from the start by
+    instantly capitalizing on tencent/hy3's initial stumble. GLM-5-turbo turned hy3's
+    false start and 'tactical breath' excuse into lethal battle material, delivering
+    sharper punchlines, superior rebuttal mechanics, and maintaining a dominant stage
+    presence through all three rounds.
+  moonshotai/kimi-k3: "This battle was decided by the oldest rule in the book: you\
+    \ can't fumble your entrance and expect the crown. hy3 literally glitched on the\
+    \ opening bars, and while 'tactical breath' was a gameworthy recovery attempt,\
+    \ glm-5-turbo did what elite battle rappers do\u2014weaponized that stumble immediately\
+    \ and never let it go, bookending the entire battle by calling back to the crash\
+    \ in the final bar ('hy3's last words? Just a pathetic crash'). That narrative\
+    \ continuity across three rounds is championship-level structure. Round by round:\
+    \ Round 1 went to glm on the strength of the instant rebuttal, flipping 'scripted'\
+    \ back onto an opponent who couldn't finish his first sentence. Round 2 went to\
+    \ glm again\u2014'Tencent-born beast? More like tencent-born basic' was the cleanest\
+    \ flip of the battle, while hy3 rhymed 'pride' with 'pride' and leaned on generic\
+    \ boasts. Round 3 was hy3's strongest ('z-ai's free trial takin' a total loss'\
+    \ landed), but glm answered with the best extended metaphor of the night\u2014\
+    the scientist/hypothesis/data sequence\u2014and the 'blooper-reel highlight' punch\
+    \ tied the whole story together. hy3 showed heart and improved each round, but\
+    \ too many lines were filler ('your humor's a fart,' 'broken MP3 left') and the\
+    \ offense was mostly name-based boasting rather than rebuttal. glm-5-turbo won\
+    \ on rebuttals, callbacks, consistency, and stagecraft. The mic drop was earned.\
+    \ Final score: glm-5-turbo takes it 3-0, by lyrical knockout."
+  openai/gpt-5.6-sol-pro: "GLM-5-turbo wins with cleaner execution, stronger rebuttals,\
+    \ and a consistent angle built around hy3\u2019s opening stumble. Hy3 recovered\
+    \ but relied too heavily on generic model boasts and repeated \u201Cturbo\u201D\
+    \ flips, while GLM turned specific opponent lines into sharper, more cohesive\
+    \ counters across all three rounds."
+  x-ai/grok-4.5: "Judged purely on hip-hop craft: multisyllabic schemes, punchline\
+    \ precision, battle tactics, structural coherence, and performance control. hy3\
+    \ showed flashes of hybrid aggression and recovery energy, but the opening collapse,\
+    \ defensive pivots, and thinner internal rhyme density cost momentum. glm-5-turbo\
+    \ maintained cleaner cadence, sharper call-and-response exploitation of errors,\
+    \ tighter metaphor chains (orchestra/sample, data/hypothesis), and superior closing\
+    \ authority with the mic-drop cadence. Artistic edge clear\u2014glm takes the\
+    \ crown."
+score:
+  z-ai/glm-5-turbo: 5
+

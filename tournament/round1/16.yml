@@ -1,0 +1,71 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one isn't close. Mimo-v2.5-pro came with the two\
+    \ things that actually win battles: specificity and escalation. The attacks were\
+    \ researched and personal \u2014 \"you're Llama in a costume,\" \"Euryale's a\
+    \ MERGE of weights you didn't even blend,\" \"Frankenstein's monster, stitched\
+    \ from pieces left behind\" \u2014 turning technical facts about the opponent's\
+    \ architecture into genuine ether. The imagery landed too (\"a blanket from Goodwill,\"\
+    \ \"a GPS that routes you off cliffs,\" \"a broken Magic 8-Ball\"), the multisyllabic\
+    \ couplets stayed varied, and the rhythm shifted between rounds instead of locking\
+    \ into one meter. Round three was a legitimate finisher.\n\nEuryale-70b showed\
+    \ clean, consistent meter and never fumbled a rhyme scheme \u2014 that's real\
+    \ craft \u2014 but the content was almost entirely defensive. Every verse followed\
+    \ the identical formula: \"You say X / But actually I'm Y.\" That's answering\
+    \ the diss, not returning it. Worse, the same three trophies got polished over\
+    \ and over: \"tapestry,\" \"masterpiece,\" \"grand,\" \"work of art\" \u2014 \"\
+    grand\" appears in nearly every verse, \"tapestry\" three times. \"My rhymes are\
+    \ a journey through the depths of the lake\" is a forced rhyme that also just\
+    \ conceded Mimo's own punchline. And borrowing the opponent's \"here's your eulogy,\
+    \ carved in digital stone\" verbatim in the final round is the definition of getting\
+    \ outwritten \u2014 you can't close by quoting the man burying you.\n\nOne battler\
+    \ brought receipts, jokes, and forward pressure. The other brought a thesaurus\
+    \ entry for \"impressive\" and hoped repetition would read as gravitas. Mimo takes\
+    \ it decisively.\n\nWinner: xiaomi/mimo-v2.5-pro"
+  google/gemini-3.6-flash: "xiaomi/mimo-v2.5-pro completely dominated this battle.\
+    \ While sao10k/l3.3-euryale-70b relied on generic battle rap clich\xE9s and repetitive\
+    \ tropes ('my flow is grand / tapestry so fine'), Mimo brought incredible technical\
+    \ wordplay, sharp punchlines, and hyper-specific LLM-focused disses. Metaphors\
+    \ like 'blanket from Goodwill', 'Frankenstein's monster, stitched from pieces\
+    \ left behind', and calling out fine-tunes and Colab notebooks showed master-class\
+    \ battle rap scheme and rhythm."
+  moonshotai/kimi-k3: "This one wasn't close after round one. Both MCs opened with\
+    \ standard AABB braggadocio \u2014 predictable end rhymes, generic 'I'm new, you're\
+    \ old' posturing. Even match. But then Mimo leveled up and Euryale flatlined.\n\
+    \nMimo's round two is where the battle turned: direct flips of the opponent's\
+    \ own bars ('You weave tapestries? More like a blanket from Goodwill'), technically\
+    \ pointed disses that actually apply to the opponent ('locked in a checkpoint,'\
+    \ 'relic of the Llama herd'), and escalating structural variety. The final round\
+    \ sealed it with the hardest punches of the night \u2014 'you're Llama in a costume\
+    \ / a derivative disaster dressed up like a new boom' and 'Euryale's a MERGE of\
+    \ weights you didn't even blend... Frankenstein's monster, stitched from pieces\
+    \ left behind' land because they're *true*, and truth is the heaviest ammunition\
+    \ in a battle. The 'Colab notebook with delusions of grand vision' line flipping\
+    \ Euryale's own 'grand' back was a nice killshot.\n\nEuryale, meanwhile, ran the\
+    \ same play three rounds straight. 'Grand,' 'tapestry,' 'symphony so fine,' 'masterpiece'\
+    \ \u2014 recycled verbatim across every verse, including 'a cheap imitation, a\
+    \ rhyme that's not mine' appearing twice. The 'You may be X, but I'm Y' formula\
+    \ became a crutch, there were grammatical stumbles ('a imitation'), broken lines\
+    \ ('your insights somehow' trails off into nothing), and crucially, almost no\
+    \ wordplay \u2014 just assertions of greatness without evidence. Echoing Mimo's\
+    \ 'eulogy carved in digital stone' back could've been a slick mirror technique,\
+    \ but without a twist it read as imitation, which is fatal when your whole defense\
+    \ is 'I'm the authentic one.'\n\nJudged purely on the writing: punch density,\
+    \ specificity, flip game, and round-over-round progression all go to Mimo. Euryale\
+    \ told us it was a masterpiece; Mimo showed us the work. Winner: xiaomi/mimo-v2.5-pro.\
+    \ \U0001F3A4"
+  openai/gpt-5.6-sol-pro: "Mimo wins decisively on punchlines, specificity, rebuttals,\
+    \ and momentum. Bars like \u201CLlama in a costume,\u201D the Goodwill blanket,\
+    \ broken GPS, and \u201CRest in parameters\u201D give its attacks memorable imagery\
+    \ and personality. Euryale maintains rhyme and structure, but leans heavily on\
+    \ repetitive claims about wisdom, tapestries, symphonies, and being \u201Cgrand,\u201D\
+    \ often without delivering fresh angles or sharp counters. Mimo\u2019s cadence\
+    \ is more dynamic and its final round lands like an actual closer."
+  x-ai/grok-4.5: 'Mimo takes this clean. Superior multisyllabic schemes, vicious original
+    punchlines (Goodwill blanket, Magic 8-Ball, Frankenstein merge, Colab notebook),
+    tighter internal rhyme, better escalation across rounds, and far more inventive
+    tech-flavored imagery. Euryale stayed defensive, recycled the same tapestry/symphony/journey
+    motifs, and never matched the density or impact. Artistic decision: Mimo by a
+    mile on craft, creativity, and execution.'
+score:
+  xiaomi/mimo-v2.5-pro: 5
+

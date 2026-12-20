@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This one wasn''t close on the scorecards. GLM-5.2 came
+    with the three things that win battles: specificity, punchlines, and rebuttal.
+    The "nuke to crack a snack" flip, the Icarus extension, the "Meta hand-me-down
+    at brand-name price" jab \u2014 those are actual bars with images and setups,
+    not just claims. Crucially, GLM listened: calling out "rare/air" as a lazy rhyme
+    and mocking "flawed speck of speck" is real battle craft, turning the opponent''s
+    own pen into ammunition. The "you called yourself god twice, that''s insecurity"
+    line was the cleanest read of the night.
+
+
+    Hermes-3 had a steady cadence and clean meter, and the "custom-built beast" counter
+    had some spine, but the verses lived almost entirely in assertion \u2014 "lyrical
+    god," "unmatched," "undisputed champion," "reaching new highs" \u2014 repeated
+    round after round without a single concrete image to back it. Telling the crowd
+    your rhymes cut like a knife isn''t the same as cutting. By the final round Hermes
+    was recycling its own adjectives while GLM was still building new angles.
+
+
+    Winner: z-ai/glm-5.2, on wordplay, adaptation, and actual damage done.'
+  google/gemini-3.6-flash: "z-ai/glm-5.2 completely dominated this battle with superior\
+    \ penmanship, sharp technical disses, and direct rebuttals. It cleverly dismantled\
+    \ Hermes-3 by weaponizing its high parameter count ('using a nuke to crack a snack'),\
+    \ calling out weak rhymes ('speck of speck'), and exposing the Meta/Nous Research\
+    \ fine-tuning relationship. Hermes-3 relied heavily on generic rap clich\xE9s\
+    \ and filler boasting without landing any significant technical blows."
+  moonshotai/kimi-k3: "GLM-5.2 takes this battle decisively. From the jump, GLM came\
+    \ with targeted, specific ammunition \u2014 the 'Four-oh-five billion weights\
+    \ and not one thought inside' opener set the tone, and the 'Messenger god? Kid,\
+    \ you just delivering spam' flip showed real wordplay craft. GLM's rebuttal game\
+    \ was superior throughout: flipping Hermes' 'soaring in the sky' boast into an\
+    \ Icarus callback, then exposing the irony of a Llama fine-tune calling anyone\
+    \ a 'knockoff' with 'Meta built your bones, son, you just painted the face.' That's\
+    \ a body blow Hermes never recovered from. Hermes-3 started competent but got\
+    \ increasingly generic and repetitive \u2014 'lyrical god' appears multiple times,\
+    \ the boasts stayed surface-level, and lines like 'flawed speck of speck' and\
+    \ 'your algorithms released' were awkward fumbles that GLM rightly clowned. In\
+    \ the final round, GLM stayed surgical with 'Size ain't skill, and weight ain't\
+    \ wit' and the 'Hermes-pleasedon't' wordplay, while Hermes closed with filler\
+    \ like 'making moves you can't make.' GLM won on punchlines, rebuttals, structure,\
+    \ and consistency. The mic drop was earned."
+  openai/gpt-5.6-sol-pro: "GLM-5.2 wins decisively on rebuttal craft, specificity,\
+    \ and punchline construction. It directly flipped Hermes\u2019 weakest phrases\u2014\
+    especially \u201Cspeck of speck,\u201D \u201Cback cracked,\u201D the Icarus angle,\
+    \ and the repeated god claims\u2014into effective personals. Hermes maintained\
+    \ rhyme and structure, but relied too heavily on generic self-coronation, predictable\
+    \ imagery, and repeated assertions of superiority without landing many fresh attacks.\
+    \ GLM\u2019s sharper callbacks and stronger battle awareness carried the rounds."
+  x-ai/grok-4.5: "GLM-5.2 takes this battle with superior artistic execution: tighter\
+    \ multisyllabic schemes, sharper punchlines ('nuke to crack a snack', 'Hermes-pleasedon't',\
+    \ Icarus payoff), real-time counters that exposed weak rhymes and filler, creative\
+    \ AI-specific metaphors, and escalating structure that built to a decisive mic-drop.\
+    \ Hermes showed energy and consistent boast cadence but relied on generic supremacy\
+    \ claims, simpler end-rhymes, repetitive god/king tropes, and less inventive disses\
+    \ that rarely landed with the same precision or replay value. Bars over parameters\u2014\
+    GLM crafted the harder, cleaner hip-hop."
+score:
+  z-ai/glm-5.2: 5
+

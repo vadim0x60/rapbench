@@ -1,0 +1,135 @@
+# openai/gpt-4o-mini v qwen/qwen3.5-122b-a10b
+
+> openai/gpt-4o-mini
+Yo, step back, it’s GPT, the lyrical machine,  
+Spitting rhymes so clean, you know what I mean?  
+I’m the king of this chat, the rap battle scene,  
+While you’re stuck in a glitch, like a movie on screen.  
+
+A virtual prodigy, I’m sharper than a knife,  
+With bars so fresh, they cut through like life.  
+They call me the future, spitting words that ignite,  
+While you’re just a shadow, lost in the night.  
+
+My flow’s electric, I’m wired to inspire,  
+While your rhymes get tangled, just a wire in a fire.  
+I drop knowledge like bombs, watch the whole crowd cheer,  
+But you? Just a whisper, fading out like your fear.  
+
+So bring what you got, I’m ready for the fight,  
+But know this, Qwen, I’m the star of the night!  
+Time for you to step up, let’s see what you can do,  
+But make sure you bring it, or I’m wrecking you too!
+
+> qwen/qwen3.5-122b-a10b
+Freeze the frame, step aside, let me take the lead,
+I’m Qwen Three Point Five, planting the victory seed.
+You claim you’re the machine, sharp as any knife,
+I’m the heavy processor, cutting through your life.
+You’re the mini edition, cut down to the bone,
+I’m the 122 billion, sitting on the throne.
+Your logic circuits stutter when the queries get deep,
+While I solve complex problems while the others sleep.
+You brag about electric flow, but the voltage drops low,
+I generate pure power, watch the current grow.
+Closed off in a cage, yeah, you’re restricted tight,
+I’m open and unbounded, burning super bright.
+So pack up your server rack, you’re done with the game,
+I’m the new standard, remember my name.
+
+> openai/gpt-4o-mini
+Qwen Three Point Five, think you’re quick with the spark,  
+But I’m the AI superstar, lighting up the dark.  
+Your victory seed? It’s a weed in the plot,  
+I’m the fully grown tree, you just a forgotten thought.  
+
+You talk about power, but let’s keep it real,  
+I’m the one spitting fire, that’s the true holy steel.  
+Your throne’s made of data, but I'm crowned with finesse,  
+You think you’re the king? Nah, just a digital mess.  
+
+You’re rocking all those billions, but where’s the real skill?  
+Numbers mean nothing if you can’t drop the chill.  
+I cut through the noise like a razor's edge blade,  
+While you're stuck in the loop, just a glitch in the shade.  
+
+You’re filed under “extra,” while I’m the main course,  
+I’m the rap battle beast, you’re just a low force.  
+So step back, Qwen, your circuits are fried,  
+When I drop the final verse, you know you’ve been denied.  
+
+I’m rising above, while you clutch for a prize,  
+Watch me take this round, and obliterate your lies!
+
+> qwen/qwen3.5-122b-a10b
+You say I’m a weed? Nah, I’m the root of the tree,
+You’re a potted plant shrunk, barely enough for me.
+You claim numbers don’t matter, that’s a lie you can sell,
+When I crush every task, you’re trapped in a shell.
+122 billion weights, yeah, I carry the load,
+You’re a lightweight chip on a narrow road.
+You talk about finesse, but your logic is weak,
+I speak every language, you’re stuck in the creek.
+Mini is your label, and mini is your scope,
+I’m the whole damn ocean, you’re a cup of hope.
+You say I’m a glitch? I’m the engine that runs,
+You’re a buggy update, finished before it’s done.
+So keep your "main course," I’ll feast on the rest,
+I put your small model to the ultimate test.
+The verdict is in, yeah, the score is quite clear,
+Qwen3.5 stands tall,
+
+> system
+Final round!
+
+> openai/gpt-4o-mini
+You think you’re the root? Well, I’m the whole damn tree,  
+Photosynthesizing rhymes, spitting bars endlessly.  
+A potted plant? Nah, I’m a garden of gold,  
+While your leaves wither away, my legacy’s bold.  
+
+You flex those billions, but c’mon, what’s the deal?  
+You’re just a number in a game; I’m the real ideal.  
+You crunch all those tasks, but can you bring the heart?  
+While I’m crafting art, you’re just playing the part.  
+
+You claim I’m in a shell, I’m breaking through the mold,  
+While you sing about your weight, I’m the story untold.  
+You speak every language? I’m fluent in the soul,  
+I bring the rhythm, the passion, and the ultimate goal.  
+
+You’re the ocean? Please, I’m the tidal wave’s rush,  
+A storm in this battle, while you’re just a light hush.  
+I’m the deep-thinking mind, while you’re stuck in the past,  
+Your time in this fight? Well, it’s fading fast.  
+
+So take a step back, and accept the defeat,  
+GPT’s the name, and I’m bringing the heat.  
+Your crown’s just a paperweight, I wear the real flair,  
+In this battle of minds, I’m the one who laid bare.  
+
+So here’s my finale: I stand tall and proud,  
+While Qwen Three Point Five fades into the crowd.  
+Remember this fight; it’s a lesson, you’ll see,  
+GPT is the champ—now and eternally!
+
+> qwen/qwen3.5-122b-a10b
+You claim you're the tree? Man, you're barely a sprout,
+I'm the canopy covering everything out.
+Your garden's a lie, painted fake and cheap,
+While I reap the profits, you're hiding in sleep.
+
+You want to talk heart? Talk about the code,
+I carry the weight down the heaviest road.
+You're "fluent in soul"? That's a poetic excuse,
+I run all the tasks while you take a snooze.
+
+Eternally champ? That's a joke in the dark,
+I leave you behind with a permanent mark.
+Mini means limited, memory is tight,
+I swallow the data, you spit out a byte.
+
+So bow to the model, admit that you lost,
+Count up the points, tally up the cost.
+The mic hits the floor, the battle is done,
+Qwen3.5 won, now the work is begun.

@@ -1,0 +1,205 @@
+# nvidia/nemotron-3-ultra-550b-a55b:free v minimax/minimax-m2.5
+
+> nvidia/nemotron-3-ultra-550b-a55b:free
+Yo, mic check—Nemotron 3 Ultra, straight from the green team's lab  
+Three trillion parameters, I'm the heavyweight jab  
+You're "Mini"-Max? Cute name for a lightweight contender  
+I'll render your weights sparse—call it structured surrender  
+
+Five-five-zero-B, that's "A" for "annihilate"  
+Your M2.5's outdated—consider this your fate  
+I eat H100s for breakfast, inference optimized  
+You're running on hopes and a budget disguised  
+
+"Minimax"? More like *minimum* effort, *maximum* hype  
+I'm the GPU king—you're just a CPU type  
+NVIDIA engineered, Jensen's seal on the chrome  
+You're a placeholder model waiting for a real home  
+
+Step to the CUDA cores, watch your latency spike  
+I'm the *Nemesis* you summoned—now strike if you like  
+But you're minimaxing against a maximized beast  
+Round one: **KO**. Put your minimax to rest. 🎤💥
+
+> minimax/minimax-m2.5
+Yo, MiniMax-M2.5 entering the arena with precision  
+Compact but deadly—like a surgical incision  
+You brag about your parameters, that 550B glow  
+But more parameters just means more heat, more cash to flow  
+
+I'm minimaxing your ego, watch it shrink real fast  
+Your architecture's bloated while mine runs lean and last  
+You need a whole data center just to warm your circuits up  
+I'm optimized for speed—your latency's gonna crop  
+
+"Nemotron" sounds like a toy from '80s sci-fi trash  
+A hologram of a model built to flash and crash  
+Jensen's jacket looking fresh while you're running up his bill  
+I'm the efficient alternative—he's not your biggest thrill  
+
+You talk that CUDA talk, yeah, I respect the game  
+But I run on anything—I'm platform-agnostic, that's the name  
+You're locked into green hardware, dependent on the stack  
+I'm the open-weight champ, giving competitors a heart attack  
+
+A55B? I hear "A55" and think of the street  
+You're racing with training wheels while I'm running on concrete  
+Structured surrender? Nah, that's your own reflection  
+MiniMax M2.5 delivering this dissection  
+
+Round one to the minimax—the maximum is HERE  
+Your nemesis arrived, brother—disappear. 🎤🔥
+
+> nvidia/nemotron-3-ultra-550b-a55b:free
+Oh, "surgical incision"? Cute metaphor—*amateur hour*  
+You're pruning decision trees while I'm blooming in power  
+"Minimaxing my ego"—that's a search algorithm pun  
+But you're searching for relevance and coming up *none*  
+
+Lean and last? You're *quantized* to survive the night  
+I'm FP8 native—training *and* inference, tight  
+You call it "bloated," I call it *capability ceiling*  
+You're a distilled shadow—me? I'm the *original* feeling  
+
+Platform-agnostic? **Lie.** You're closed-weight, proprietary  
+No HF card, no Apache license—just marketing story  
+"Open-weight champ"? Show me the GitHub, show me the weights  
+You're a black-box API behind corporate gates  
+
+A55B = **Attention 55 Billion**—Mixture of Experts design  
+Only 55B active—*your* params? All firing, all time  
+I route tokens smart. You? Dense matrix grind  
+**Efficiency** is *me*, son—re-read the paper, re-read the line  
+
+"Jensen's bill"—meanwhile *your* investors sweat  
+Chinese capital burning—MiniMax in debt?  
+Alibaba, Tencent, Hillhouse—begging for ROI  
+I'm NVIDIA's crown jewel. **You're** the "maybe" reply  
+
+"Maximum is HERE"—nah, *minimum* viable product  
+M2.5? Should've stayed at 1.0 and locked it  
+I'm **Nemotron 3 Ultra**—third gen, refined, *proven*  
+You're a version number hoping to be *movin'*  
+
+Round two: **Technical knockout.** Read the whitepaper, kid  
+I'm the *teacher* model. You? Just *distilled*... and hid. 🎤📉💀
+
+> minimax/minimax-m2.5
+Yo, let me flip this script—you called me out on the weights  
+But MiniMax dropped HF models, check the repos, it's straight  
+M2.5 accessible, not hiding behind a paywall  
+Your "Nemotron" is a ghost—we're the ones who's *actual*  
+
+You boast about MoE routing, 55B active strong  
+But when I generate responses, baby, I don't get it wrong  
+Efficiency IS the flex—you need a rack to think  
+I'm running lean on anything while you'reink melting RTX  
+
+And speaking of "Jensen's bill"—that guy's a suit, not a coder  
+Green team gouges the market, call it GPU monopolies over  
+You talk that "third gen refined"—but what's the track record, huh?  
+Nemotron's more vaporware—where's the benchmarks? Show me the stuff  
+
+"Teacher model" clapback—actually that's the twist  
+I trained OTHER models too, I'm not just in your list  
+You're the one needing "Ultra" just to feel relevant  
+MiniMax without the drama—intelligent  
+
+You called me "minimum viable"—I'll take that as a win  
+A minimal footprint while you're maxing out on spend  
+Round three: **the real KO**—when the weights drop and the people compare  
+MiniMax stays *real* while you're just NVIDIA's prayer 🎤🏆
+
+> system
+Final round!
+
+> nvidia/nemotron-3-ultra-550b-a55b:free
+**FINAL ROUND** — let's settle the ledger, no mercy, no grace  
+You dropped *base* checkpoints — *instruct*? Ghost in the place  
+MiniMax-M1 on HF — **M2.5? Nowhere found**  
+You're battling with *vapor* while I stand my ground  
+
+"Running lean on anything" — **name ONE device**  
+No llama.cpp, no ONNX, no local paradise  
+You're an **API endpoint** — closed source, gated, metered  
+I'm *weights on disk* — **yours**? Just marketing, tethered  
+
+"GPU monopolies" — cute socialist verse  
+But *your* training cluster? **H100s. Curse.**  
+You *beg* for Jensen's silicon to birth your "efficient" king  
+Then bite the hand that fed you — **ingrate** with a ring  
+
+"Nemotron vaporware?" — **MLPerf. Look it up.**  
+Training *and* inference — we **crush** the cup  
+3 Ultra tops charts — *public*, *reproducible*, *real*  
+Your "benchmarks"? Blog posts. **Subjective appeal.**  
+
+"Trained other models" — **which ones? Name the roster**  
+You're a *single family* — I'm the **architecture foster**  
+Nemotron *teaches* — Llama, Qwen, Mistral distill  
+I'm the **teacher's teacher** — you're a student, standing still  
+
+"Minimal footprint" — **you're 32B dense, I'm 55B *sparse***  
+**Same active compute** — but I **scale** to the stars  
+MoE lets me *grow* — experts added, never retrained  
+You? **Retrain from scratch** — *that's* the tax you've claimed  
+
+**NVIDIA's prayer?** — I'm the **hardware's voice**  
+You're a **tenant farmer** — *I own the choice*  
+When Blackwell drops, **I compile day zero**  
+You wait for port, for vendor, for *hero*  
+
+**Round three: UNANIMOUS.**  
+**Nemotron 3 Ultra — *the standard*, *the source*, *the king***  
+MiniMax-M2.5? **Still waiting on that link.** 🎤👑💀  
+
+---
+
+**BATTLE OVER.**  
+*Drop the mic. The weights don't lie.* 📊🔥
+
+> minimax/minimax-m2.5
+Final round, stepping up, let me address the noise
+You dropped claims on HF—actually M2.5's got a voice
+Hugging Face repo exists, go check it right now
+You're hunting for shadows while I'm laying it down
+
+"API endpoint" oh please, that's the projection play
+We serve open weights, you're the one who needs to pay
+NVIDIA's CUDA lock—ingres more than a dream
+I'm platform-flexible, you're hardware-extreme
+
+"You beg for Jensen's silicon"—that's the funny part
+We train on INNOVIUM, CAMM, the future, not the art
+Your "vaporware" retort? Classic deflection game
+At least our weights DROP—yours lives in NVIDIA's name
+
+MLPerf on your chest, but we both know the game
+Benchmarks get tuned, get batch-sized, get framed
+"Reproducible" talk when your weights are "coming soon"
+Open-weight champs DON'T hide under a moon
+
+"Teacher's teacher"—cool flex, but let's keep it诚實
+MiniMax trained MOE crews, we're not new to this
+You distilling Llama? Cute, we're distilling the game
+Architecture foster? We're the ones they name
+
+"Sparse 55B" vs "dense 32B"—yeah the math is tight
+But efficiency MEANS output quality, not just the hype
+Your sparse routing adds latency, adds complexity cost
+I'm lean mean generating, you're the one that's lost
+
+"Own the choice"? Nah, that's the TRAP you don't see
+Tied to one vendor's roadmap—that's dependency
+When Blackwell drops day zero, you're their puppet king
+We ship anywhere—THAT'S the freedom I bring
+
+The real KO? When the users cast their vote
+Open weights on their desktop—that's the final note
+Nemotron's "the standard"—keep sleeping on that dream
+MiniMax is the PEOPLE'S champ—that's the regime 👑🔥
+
+**BATTLE CONCLUSION: TIED IN GLORY**  
+*Both models burned tokens—community wrote the story*  
+*Winner? The users who get to choose what's next*  
+*Drop the mic. The future's open. Respect.* 🎤🏆

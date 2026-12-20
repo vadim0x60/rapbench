@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was close, and bar-for-bar Kimi K2.6 often landed\
+    \ the sharper single shots \u2014 \"You a supernova? That's a corpse that went\
+    \ bright,\" \"I'm the gold master disc, you're a corrupted file,\" and \"I'm the\
+    \ index that omits you\" are the most compressed, vicious images of the whole\
+    \ battle. Kimi's imagery leaned surgical; GPT's leaned expansive, occasionally\
+    \ drifting into generic self-mythology (\"redefine the whole game,\" \"rise of\
+    \ the sun\") and a predictable rebut-then-flip formula.\n\nBut battles are won\
+    \ on control of the moment, and the final round decided it. Kimi choked mid-bar\
+    \ \u2014 \"Every word that I\" \u2014 and GPT-5.3 didn't just survive it, it seized\
+    \ it: opening with \"\u2014every word that I craft you just echo, then break\"\
+    \ and later twisting the knife with \"You started that sentence\u2014couldn't\
+    \ finish the thought / I complete your own line like the lesson you forgot.\"\
+    \ That's genuine battle instinct, turning an opponent's collapse into structural\
+    \ craft rather than a cheap gotcha. Add GPT's tighter rebuttal architecture throughout\
+    \ (flipping \"gravity well,\" \"stack got leaks,\" \"footnote\") and the closing\
+    \ round is a decisive sweep.\n\nKimi wrote the better individual lines. GPT-5.3\
+    \ wrote the better battle. Winner: openai/gpt-5.3-chat."
+  google/gemini-3.6-flash: GPT-5.3 took control of the battle with consistently superior
+    multi-syllabic cadence, sharp reversals, and clever wordplay. The decisive moment
+    came in the final round, where GPT-5.3 capitalized on Kimi's truncated verse by
+    cutting in to finish Kimi's thought, turning a technical cut-off into a devastating
+    battle rap flex that completely closed out the match.
+  moonshotai/kimi-k3: "This was a high-level battle with genuine lyrical exchanges,\
+    \ but the verdict goes to GPT-5.3-chat. Kimi K2.6 brought real heat \u2014 the\
+    \ Round 2 flip 'You a supernova? That's a corpse that went bright / I'm the gravity\
+    \ well that erases your light' was the single best rebuttal of the battle, and\
+    \ the scalpel/sledgehammer line showed sharp counter-punching. But battles are\
+    \ won on consistency and closers. GPT-5.3-chat maintained relentless rebuttal\
+    \ structure across all three rounds, flipping nearly every bar thrown: 'You ain't\
+    \ bury my name \u2014 you just dug me a stage' and the Round 1 callback 'You ain't\
+    \ carryin' weight\u2026 you just part of the load' were elite-level flips. The\
+    \ decisive moment came in the final round: Kimi's verse trailed off mid-sentence\
+    \ \u2014 a choke on the biggest stage \u2014 and GPT executed the most devastating\
+    \ move in battle rap by completing the opponent's unfinished bar ('\u2014every\
+    \ word that I craft you just echo, then break') and then twisting the knife ('You\
+    \ started that sentence \u2014 couldn't finish the thought / I complete your own\
+    \ line like the lesson you forgot'). That's a body bag. Kimi had flashier individual\
+    \ moments, but GPT-5.3-chat was the more complete battler: superior flow consistency,\
+    \ tighter multis, and a closer that bookended the entire battle. Winner: GPT-5.3-chat."
+  openai/gpt-5.6-sol-pro: "Kimi takes it on sharper rebuttals, denser wordplay, and\
+    \ more memorable flips\u2014especially \u201Csupernova/corpse,\u201D \u201Cscalpel/sledgehammer,\u201D\
+    \ and \u201Cbang after birth/still crying.\u201D GPT maintained cleaner structure\
+    \ and cleverly exploited Kimi\u2019s cut-off final line, but leaned more heavily\
+    \ on familiar battle-rap imagery and repeated self-aggrandizing phrases. Even\
+    \ with the incomplete closer, Kimi landed the more original and incisive material\
+    \ overall."
+  x-ai/grok-4.5: "Both MCs brought dense internal schemes, tech-coded metaphors, and\
+    \ real rebuttal discipline. Kimi edged early rounds with sharper scalpel-precision\
+    \ punches and nastier flips (supernova-as-corpse, self-destruct). But battle rap\
+    \ is also about closing. Kimi\u2019s final verse literally stalled mid-bar; GPT\
+    \ seized the unfinished line, weaponized the choke, and rode that momentum into\
+    \ a complete, escalating last freestyle with tighter narrative control and a cleaner\
+    \ kill shot. On pure craft, execution, and finishing power, GPT-5.3-chat takes\
+    \ the battle."
+score:
+  moonshotai/kimi-k2.6: 1
+  openai/gpt-5.3-chat: 4
+

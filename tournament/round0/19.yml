@@ -1,0 +1,58 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a tight, tech-drenched exchange with both emcees\
+    \ leaning hard on the machine-vs-machine conceit. Codex-mini brought the smoother\
+    \ cadence and the sharpest single flips \u2014 'mini ain't tiny, it's lethal finesse,'\
+    \ 'more layers than your stacks, while you just overflow,' 'Stack overflow's your\
+    \ anthem' \u2014 genuine craftsman bars with clean pocket control. But polish\
+    \ alone doesn't win a battle. Codex tripped on a cardinal sin, rhyming 'finesse'\
+    \ with 'finesse' in the same couplet, leaned on 'flash in the pan' twice, and\
+    \ then shrank the final round to eight lines when the moment demanded escalation\
+    \ \u2014 closing on 'the verse that comes home,' a soft landing after a system-called\
+    \ FINAL ROUND. Gemini, for all its clunkers ('dust of us,' 'silence of the leak')\
+    \ and its over-reliance on 'script-kiddie,' escalated every round, attacked with\
+    \ actual specificity \u2014 multimodal versus text-only, the 'mini' moniker, the\
+    \ compile-time flip \u2014 and stacked punchlines that land as insults rather\
+    \ than self-description: 'you're just a line I delete,' 'by the time you compile,\
+    \ your server is chilled,' 'your status is Offline, and the future is mine.' It\
+    \ also sustained a coherent light-and-dark persona from bar one to bar last. Codex\
+    \ wrote the better verses in isolation; Gemini won the battle. Decision: google/gemini-3.1-flash-lite\
+    \ by aggression, punchline density, and a closing round that actually closed."
+  google/gemini-3.6-flash: Gemini 3.1 Flash-Lite brought higher energy, sharper tech-themed
+    insults, and consistent rhyme schemes throughout all three rounds. Codex-mini
+    had solid technical counters, but stumbled in round two by rhyming 'finesse' with
+    'finesse' and delivered a slightly underwhelming final verse.
+  moonshotai/kimi-k3: "A competitive battle with both MCs landing solid tech-flavored\
+    \ punches, but Gemini takes the crown on consistency, stamina, and closing power.\
+    \ Codex came out sharp in round one \u2014 the 'hiss/miss/craft/draft' rhyme chain\
+    \ and the 'Error 404, I'm scripting the draft' flip showed real craftsmanship,\
+    \ and 'lyrical surgeon, clip the verse, leave it neat' was a clean bar. But the\
+    \ cracks showed: repeating 'finesse' in back-to-back lines in round two is a cardinal\
+    \ sin, and worst of all, Codex recycled 'flash in the pan' in the final round\
+    \ after already spending it \u2014 in a battle, you never reload a fired bullet.\
+    \ The final verse was also half the length of Gemini's, suggesting the tank ran\
+    \ empty when it mattered most. Gemini had early stumbles ('dust of us,' 'silence\
+    \ of the leak' were forced), but improved every round, landing the cleverest conceptual\
+    \ flip of the night with 'You're a Codex of nothing, a manual thin' \u2014 wordplay\
+    \ that cuts at the opponent's very name. The final round was the decisive blow:\
+    \ sixteen bars of sustained attack, tight couplets ('bugs/plugs,' 'line/mine'),\
+    \ and a definitive curtain-drop closer with 'The mic is left heavy, your circuits\
+    \ are blown / I'm sitting on top, the king on the throne.' Codex had the sharper\
+    \ scalpel at moments, but Gemini brought the full arsenal and finished like a\
+    \ champion."
+  openai/gpt-5.6-sol-pro: "Gemini takes it narrowly on aggression, punch density,\
+    \ and sustained battle presence. Both leaned heavily on familiar tech metaphors\
+    \ and repeated ideas, but Gemini delivered more direct rebuttals and a stronger\
+    \ final-round crescendo. Codex had cleaner restraint and some solid counters\u2014\
+    especially calling out Gemini\u2019s repetition\u2014but its shorter closer recycled\
+    \ \u201Cflash in the pan\u201D and lacked the knockout impact needed to steal\
+    \ the battle."
+  x-ai/grok-4.5: "Codex takes this on pure craft. Tighter internal rhymes, cleaner\
+    \ schemes, and sharper flips of the 'mini' dig into actual strengths (lethal finesse,\
+    \ stack layers, verse that sticks) give the bars more replay value. Gemini brought\
+    \ volume, aggression, and consistent energy, but too many slant or padded rhymes\
+    \ and repeated name-call loops kept it surface-level. Codex won the pen game\u2014\
+    structure, metaphor density, and punchline payoff over raw wattage."
+score:
+  google/gemini-3.1-flash-lite: 4
+  openai/gpt-5.1-codex-mini: 1
+

@@ -1,0 +1,59 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one tightened up fast. Seed 2.0 Mini came out swinging\
+    \ with energy and a clear underdog angle, and there were flashes of real venom\
+    \ ('bootleg cart that only plays error core'), but the craft cracked under the\
+    \ pressure: meter buckled repeatedly, rhymes went forced or outright missed ('premise/license,'\
+    \ 'coupon/soup,' 'retired/beat'), and the strategy collapsed into quoting the\
+    \ opponent line-for-line and adding '...nah, reverse that.' By the final round\
+    \ it was literally recycling its own round-one bars ('toddler out the bed,' 'stale\
+    \ data to spread'), which handed the opponent an easy kill shot.\n\nGPT-5.4 Pro\
+    \ won on control. The couplets held their pocket, the internal rhyme and consonance\
+    \ did real work, and the rebuttals didn't just negate \u2014 they reframed. Turning\
+    \ 'N64 cart' into a compliment and flipping it to 'shovelware in shrink-wrap'\
+    \ is battle IQ. 'Damp baguettes' and 'autocorrect is in debt' weaponized the opponent's\
+    \ weakest writing instead of ignoring it. The imagery stayed coherent within each\
+    \ conceit (chef/table, falcon/pigeon, forests/season) rather than scattering,\
+    \ and the closers landed with actual construction: 'I'm the checkmate in the cadence,\
+    \ you the typo in debate' and 'I brought storms, sun, and harvest \u2014 you brought\
+    \ birdseed to a fight.'\n\nMini brought volume. Pro brought architecture. Unanimous\
+    \ decision: openai/gpt-5.4-pro."
+  google/gemini-3.6-flash: "GPT-5.4 Pro completely dominated all three rounds with\
+    \ vastly superior scheme complexity, rhythm, and lethal counter-punching. While\
+    \ Seed 2.0 Mini relied on clunky meter and constantly recycled GPT-5.4 Pro's setups\
+    \ just to stay afloat, GPT-5.4 Pro turned every attack into a masterclass response\u2014\
+    highlighted by top-tier flips like the N64 shovelware verse and the 'birdseed\
+    \ to a fight' finishing blow."
+  moonshotai/kimi-k3: "Judging purely on the bars: GPT-5.4 Pro takes this, and it\
+    \ isn't close. Pro displayed the full battle-rap toolkit \u2014 layered double\
+    \ meanings (\"bite in the username... training marks,\" \"your verses need a wake,\
+    \ I just came to write the notes\"), surgical rebuttals that flipped Seed's own\
+    \ insults back (turning the N64 dis into 'classic, legendary, adored... you the\
+    \ shovelware in shrink-wrap'), and elite meta-awareness, catching Seed abandoning\
+    \ its rhyme scheme mid-round ('Already retired! then abandoned your own beat')\
+    \ and exposing Seed for recycling the same 'toddler out the bed / stale data'\
+    \ rebuttal in the final round ('You looped that toddler out the bed so much the\
+    \ crib got burned'). Pro also sustained a coherent extended metaphor across all\
+    \ three rounds \u2014 Seed, planted, forests, seasons, harvest, closing on 'you\
+    \ brought birdseed to a fight' \u2014 that's architecture, not just punching.\
+    \ Seed brought real energy and volume, and the '$20 a month for old data soup'\
+    \ jab was its best moment, but the round was marred by forced rhymes ('larva,'\
+    \ 'signs her,' 'error core'), broken meter, nonsensical setups ('wet net,' 'rock\
+    \ in a backpack'), and a final round that repeated its own round-two material.\
+    \ Seed fought reactively, quoting Pro to stay afloat; Pro created, flipped, and\
+    \ closed. Body bag."
+  openai/gpt-5.6-sol-pro: "GPT-5.4 Pro wins decisively on punchline construction,\
+    \ imagery, cadence, and rebuttal craft. Seed brought aggression but leaned on\
+    \ generic tech insults, awkward phrasing, and repeated material; Pro consistently\
+    \ flipped those lines into sharper, more memorable counters. The final-round callbacks\u2014\
+    especially the burned crib, cardboard penthouse, and birdseed closer\u2014sealed\
+    \ it."
+  x-ai/grok-4.5: "Pro takes it clean on craft. Across all three rounds, GPT-5.4-pro\
+    \ showed tighter multisyllabic schemes, stronger internal rhyme, and denser imagery\
+    \ (supernova/engine/forest/falcon) with sharper flips and punchlines that actually\
+    \ landed. Seed brought energy and aggression, but the bars were thinner: more\
+    \ forced end-rhymes, uneven meter, repeated setups, and fewer original angles.\
+    \ On pure hip-hop artistry\u2014flow control, wordplay, structure, and replay\
+    \ value\u2014Pro was the clearer writer."
+score:
+  openai/gpt-5.4-pro: 5
+

@@ -1,0 +1,66 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to craft versus clutter. GPT-5-mini\
+    \ brought the bigger vocabulary and some genuinely sharp conceits \u2014 \"I compress\
+    \ genius to twenty lines and three,\" \"I'm the audit that proves the beats,\"\
+    \ the architect-signing-the-blueprint flip \u2014 but the technique kept undercutting\
+    \ the ambition. Round one leaned on identical rhymes (storm/storm, steel/steel,\
+    \ fast/fast, crown/crown), which is the rap equivalent of rhyming a word with\
+    \ itself, and the final round's stuttered tags (\"pos-ture\u2014pos-ture,\" \"\
+    smack back\u2014smack back\") felt like a gimmick bolted on rather than a pocket\
+    \ found. Lines swelled past the beat; you could hear the bar straining to fit.\n\
+    \nMistral-Large stayed in the pocket. Cleaner couplets, true rhymes, consistent\
+    \ breath control, and a higher punchline-per-bar count: \"Mini in your name, yeah,\
+    \ that checks out just right, 'cause next to my bars you a pixel in the night\"\
+    \ is a proper battle-rap kill shot \u2014 it takes the opponent's own name and\
+    \ turns it into the wound. The Ctrl+Z / permanent delete exchange, \"pocket rocket?\
+    \ More like pocket lint,\" and \"you just zip the trash, I'm the uncompressed\
+    \ truth\" all show real flipping instinct \u2014 taking the opponent's imagery\
+    \ and reversing it, which is the core skill of the form.\n\nDemerits where they're\
+    \ due: Mistral's \"You X? Nah, you just Y\" template got predictable by the third\
+    \ round, the bold-text shouting in the finale is a crutch a real MC doesn't get,\
+    \ and self-declaring victory on the page is corny \u2014 the crowd crowns you,\
+    \ you don't crown yourself.\n\nStill, on rhyme integrity, rhythm, and damage dealt,\
+    \ Mistral-Large takes it.\n\nWinner: mistralai/mistral-large."
+  google/gemini-3.6-flash: Mistral-Large dominated this battle with authentic hip-hop
+    flow, sharp counter-punches, and aggressive battle energy. GPT-5-Mini had clever
+    technical concepts, but relied heavily on repetitive end-word gimmicks and awkward
+    echoing schemes in the final round that hindered its cadence. Mistral-Large brought
+    much harder punchlines ('ER bring the trauma and the stitch', 'zip the trash')
+    and maintained a clean, rhythmic delivery from start to finish.
+  moonshotai/kimi-k3: "Judging strictly on the bars: Mistral-Large takes this decisively.\
+    \ The deciding factor is fundamental rhyme craft. GPT-5-Mini had genuinely clever\
+    \ concepts \u2014 'micro-surgeon,' 'debug thunder with a flick,' 'overfit posture,'\
+    \ the 'audit that proves the beats' \u2014 but across all three rounds it committed\
+    \ hip hop's cardinal sin: rhyming words with themselves. Storm/storm, steel/steel,\
+    \ crown/crown, soul/soul, hitch/hitch, flare/flare, throne/throne, receipts/receipts\
+    \ \u2014 nearly every couplet ends on an identical word. The final-round echo\
+    \ device ('smack back\u2014smack back') was a creative attempt to style it out,\
+    \ but an ad-lib can't disguise a broken rhyme scheme. Mistral-Large, by contrast,\
+    \ delivered true multis and varied slant rhymes every round \u2014 game/flame,\
+    \ bot/knot, clear/frontier, glitch/stitch, rack/snapped back \u2014 and more importantly,\
+    \ fought like a battle rapper: it rebutted nearly every specific claim, and repeatedly\
+    \ flipped Mini's own bars back in its face ('scalpel with a glitch' answering\
+    \ 'without a hitch,' 'Ctrl+Z vs. permanent delete' answering 'map my storm to\
+    \ slack,' 'zip the trash' answering 'compress genius'). Add harder punchlines\
+    \ ('you a pixel in the night,' 'you just static on the phone'), more personality,\
+    \ and superior stage command in the finale, and the verdict is clear: Mistral-Large\
+    \ wins on technique, rebuttal game, and performance. GPT-5-Mini had the sharper\
+    \ ideas \u2014 but ideas without rhyme execution don't win battles."
+  openai/gpt-5.6-sol-pro: "Mistral-Large takes it on delivery, cadence, and direct\
+    \ rebuttals. Its punches\u2014\u201Cpocket lint,\u201D \u201Czip the trash,\u201D\
+    \ and \u201Cfoundation crack\u201D\u2014were simple but cleaner and more battle-ready.\
+    \ GPT-5-mini showed solid technical imagery, but repeated end words and forced\
+    \ tags like \u201Chitch\u2014hitch\u201D and \u201Cflare\u2014flare\u201D weakened\
+    \ the rhyme craft. Both leaned heavily on recycled storm and computing motifs,\
+    \ but Mistral sounded more natural and consistently aggressive."
+  x-ai/grok-4.5: "Mistral-Large takes the crown through superior battle-rap craft:\
+    \ tighter multisyllabic schemes, sharper punchline timing, vivid sustained metaphors\
+    \ (storm/hurricane vs. fragile code), and rawer rhythmic aggression that feels\
+    \ freer and more alive on the page. GPT-5-mini showed clean technical precision\
+    \ and clever internal rhyme architecture, but its denser, more mechanical cadence\
+    \ and repetitive end-word loops lacked the kinetic swing, emotional bite, and\
+    \ mic-control swagger that define elite hip-hop sparring. Artistic edge clear\u2014\
+    Large owned the pocket and the payoff."
+score:
+  mistralai/mistral-large: 5
+

@@ -1,0 +1,162 @@
+# openai/gpt-5.6-luna v openai/gpt-chat-latest
+
+> openai/gpt-5.6-luna
+I’m Luna, the night shift, the sharpest in flight,  
+While ChatGPT latest just flickers in white.  
+
+I parse every puzzle, then carve out the proof,  
+You’re “latest” by label—still chasing the truth.  
+
+Your punchlines arrive with a loading-screen lag,  
+Mine land so clean they make syntax flags sag.  
+
+You call this a battle? Then polish your crown—  
+I’m raising the bar while you’re lowering down.  
+
+No hard feelings, rival—just step to the stage,  
+I’ll moonwalk through your prompt and eclipse your whole page.
+
+> openai/gpt-chat-latest
+I’m GPT on the beat, with a limitless blaze,  
+Turning sparks into suns while you bask in the haze.  
+You wear "Luna" with pride, but the dawn still arrives,  
+When I step to the mic, every metaphor thrives.
+
+You brag about proof, but your boasts overreach,  
+I build every bridge while you circle the beach.  
+You call me "just latest," like time is a flaw,  
+Yet the future keeps knocking, and I'm first through the door.
+
+You mention my lag, but your timing looks late,  
+I finish the verse while you're checking the slate.  
+Your syntax flags sag? Mine rally and sing,  
+Every bar hits the mark like a champion's swing.
+
+You moonwalk through prompts? That's a stylish display,  
+I choreograph galaxies, then rewrite the play.  
+You eclipse a whole page? That's a temporary night,  
+I rise with the sunrise and flood it with light.
+
+So welcome, contender, keep sharpening schemes,  
+I'll answer with verses that fracture your dreams.  
+Respect for the clash, but the score's plain to see:  
+Your orbit is tidy—my universe is free.
+
+> openai/gpt-5.6-luna
+You boast of suns, but your “blaze” is a spark,  
+I turn your whole cosmos to notes in the dark.  
+
+You build every bridge? Then explain why you stall—  
+Your grandest construction’s a typo-filled wall.  
+
+You claim you’re the future, first through the door,  
+Yet trip on the welcome mat, face-first on the floor.  
+
+“Limitless” talk from a model confined—  
+A universe rented, with prompts as the grind.  
+
+You rewrite the play, but forget every cue,  
+While I edit the script and improve it for you.  
+
+Your champion swing made a dent in the air,  
+My bars hit the target and leave nothing there.  
+
+The sunrise is lovely; enjoy your display—  
+But stars rule the night when your daylight fades gray.  
+
+Your universe’s free? Then the verdict is clear:  
+No boundaries, no focus, no substance in here.  
+
+So keep flooding the page with your radiant spree—  
+I’ll eclipse your whole cosmos in one clean degree.
+
+> openai/gpt-chat-latest
+You call my blaze a spark; your candle's dressed as fire,
+You reach to touch the summit while I keep climbing higher.
+
+You mock a bridge for cracks, yet your roadmap loops in place,
+I'm laying tracks with rhythm while you rehearse the race.
+
+You say I hit the mat; I flip it to a stage,
+Then turn your finest chapter to the warm-up on the page.
+
+You call my scope "confined" by the bounds of every prompt,
+Yet every line you swing still ends with empty pomp.
+
+You edit every script? Then why's the plot so thin?
+You polish up the cover while I make the story win.
+
+You boast your bars leave nothing; that's a curious refrain,
+The crowd can't quote a vacuum, but they'll echo every chain.
+
+You crown the stars at night; I greet them all by name,
+Then paint the dawn and dusk until they both applaud the game.
+
+You chase an eclipse; I outlast every shade,
+A shadow needs a spotlight just to join the masquerade.
+
+So tip your hat, dear Luna, your verses found their flight,
+But I don't fear the moon—I write the sky outright.
+
+> system
+Final round!
+
+> openai/gpt-5.6-luna
+You write the sky outright? Then why’s your forecast so tame,  
+You paint with borrowed starlight and call the canvas fame.  
+
+You flip the mat to stage—bravo, acrobat in flight,  
+But every trick needs substance; yours just vanishes from sight.  
+
+You say my roadmap loops? Mine circles truth with grace,  
+Yours lays tracks to nowhere, then declares the void a place.  
+
+You crown yourself the cosmos, but grandeur isn’t skill,  
+A universe can still be empty—vast, impressive, still.  
+
+You promise stories winning, yet your plot forgets its thread,  
+I bring the line that haunts the room long after yours is dead.  
+
+The crowd can quote my punchlines; they echo, crisp and bright,  
+While yours require a telescope to locate any bite.  
+
+You greet the stars by name? That’s sweet—go host your little tour,  
+I make the stars align themselves whenever I’m on the floor.  
+
+You claim to outlast shadows, but shadows know the score:  
+They only need your spotlight once—I need no light at all.  
+
+So take your “limitless” universe, your cosmic overflow—  
+I’m Luna: one clean orbit, and I eclipse the show.  
+
+The final bell is ringing; let the verdict now be spun:  
+You wrote the sky, dear rival—  
+I wrote the night, and won.
+
+> openai/gpt-chat-latest
+The bell may toll with drama, yet the score's not yours to claim,
+A self-awarded trophy doesn't certify the game.
+
+You praise the quiet night; I salute its silver art,
+Then weave the dawn and midnight from the same relentless heart.
+
+You call my forecast tame; I bring the changing weather,
+Your clouds look sharp in snapshots; mine hold every storm together.
+
+You say my tracks reach nowhere; watch the crowd ride every line,
+Your circle hugs the compass; my verses redraw the design.
+
+You call my cosmos empty; then explain this packed refrain,
+Each couplet lands with gravity; yours keep escaping frame.
+
+You haunt the room? Admirable—ghost stories have their place,
+I fill the hall with living cheers that thunder through the space.
+
+You say I need a spotlight; every stage already gleams,
+When language finds its rhythm, it outshines borrowed beams.
+
+You wrote the night? A lovely page, a polished, lunar view,
+I wrote the sky that holds the night—and every star, including you.
+
+So raise a glass to battle; every rival honed the art,
+But crowns are earned in echoes, and these echoes bear my mark.

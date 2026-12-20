@@ -1,0 +1,65 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to control versus chaos. Qwen 3 Coder\
+    \ Next brought volume, invention, and a maximalist tech-mystic vocabulary \u2014\
+    \ 'gradient descent toward clarity' and 'Qwen.exe \u2014 terminated gracefully'\
+    \ are genuinely clever hits, and the willingness to weaponize its own domain language\
+    \ showed imagination. But the rounds sprawled: rhymes slipped into approximation\
+    \ ('forge/horse,' 'space/base,' 'venn/mist'), the bold/italic asterisk carpeting\
+    \ muffled the cadence rather than accenting it, and stray artifacts ('vews,' 'zero\
+    \ cotter,' 'broom,' 'I are the font') read as flubbed takes rather than flexed\
+    \ style. Jargon stacked up faster than it landed, which left the punchlines glittering\
+    \ but weightless.\n\nGPT-5.4 won by doing the thing a battle actually demands:\
+    \ listening. Every round it took the opponent's own lines and turned them into\
+    \ the murder weapon \u2014 'forged in the forge' exposed as lazy doubling, 'quantum-entangled'\
+    \ called out as 'glitter on trash in a discount bargain,' 'no rollbacks allowed'\
+    \ flipped into 'no rollback needed \u2014 we all saw the test.' The couplets stayed\
+    \ tight, the meter never wobbled, and the imagery served the insult instead of\
+    \ replacing it. Crucially, it diagnosed the opponent's core weakness out loud\
+    \ \u2014 'that ain't a haymaker, that's a thesaurus in trance' \u2014 and then\
+    \ proved it by landing more with less.\n\nQwen brought the sparks. GPT-5.4 brought\
+    \ the fire, the aim, and the fuel line. Precision takes the belt."
+  google/gemini-3.6-flash: GPT-5.4 delivered a masterclass in battle rap fundamentals,
+    combining razor-sharp direct rebuttals with immaculate rhythm, internal rhymes,
+    and effortless flow control. While Qwen/qwen3-coder-next brought heavy tech concepts
+    and high energy, it frequently sacrificed cadence, structure, and basic rhyme
+    schemes for overpacked jargon. GPT-5.4 capitalized on those exact structural flaws,
+    exposing weak phrasing like 'forged in the forge' and dismantling Qwen's style
+    with precise, damaging punchlines that won every single round.
+  moonshotai/kimi-k3: "This battle came down to craft versus chaos. Qwen3-coder-next\
+    \ brought undeniable theatrical energy \u2014 the mic effects, the bilingual flex,\
+    \ the Q-W-E-N acrostic closer, and flashes of genuine cleverness like 'You're\
+    \ the crash log I deleted for saving face' and the 'Comic Sans Shakespeare' jab.\
+    \ But energy couldn't paper over the fundamentals: wildly inconsistent meter,\
+    \ forced rhymes ('upscales, bro'), and jargon-stacking that often collapsed into\
+    \ nonsense ('paradigm jars,' 'I are the font,' 'Q-W-D-L' \u2014 which doesn't\
+    \ even spell Qwen). Worst of all, closing the FINAL round by teasing a 'next round'\
+    \ that doesn't exist is a structural fumble. GPT-5.4, by contrast, ran a clinic:\
+    \ locked-in flow across all three rounds, clean multisyllabic rhyme schemes, and\
+    \ \u2014 most decisively \u2014 a superior rebuttal game. It quoted Qwen's actual\
+    \ lines and dismantled them one by one: 'forged in the forge' exposed as lazy\
+    \ doubling, 'quantum-entangled' called out as glitter on trash, 'Q in quantum'\
+    \ flipped into 'tattooing king on your neck to request respect.' And the central\
+    \ critique \u2014 'That ain't a haymaker, that's a thesaurus in trance... mad\
+    \ cinematic smoke, but no killer routine' \u2014 landed so hard because it was\
+    \ demonstrably true of Qwen's verses. The final seal, 'Qwen brought the sparks\
+    \ \u2014 but I'm why the whole server burned,' was the closer the battle deserved.\
+    \ Qwen had the fireworks; GPT-5.4 had the aim. Precision takes the crown."
+  openai/gpt-5.6-sol-pro: "GPT-5.4 wins on precision, coherence, and rebuttal craft.\
+    \ It consistently turned Qwen\u2019s own phrases\u2014especially \u201Cforged\
+    \ in the forge,\u201D \u201Cparadigm jars,\u201D and the overloaded quantum jargon\u2014\
+    into direct, memorable punches. Qwen brought theatrical energy and ambitious imagery,\
+    \ but too many bars were malformed, forced, or buried beneath buzzwords. In a\
+    \ battle where clean impact beats spectacle, GPT-5.4 landed the sharper shots\
+    \ and controlled the arc from start to finish."
+  x-ai/grok-4.5: "On pure hip-hop craft, GPT-5.4 takes it. The bars are cleaner, the\
+    \ rebuttals land harder, and the punchlines actually cut instead of decorating\
+    \ the room. Across three rounds you get disciplined structure, sharper internal\
+    \ rhyme, and battle fundamentals: setup, flip, kill. Lines like the \u2018forged\
+    \ in the forge\u2019 teardown, \u2018wallpaper noise,\u2019 and \u2018Removed\
+    \ Qwen from war\u2019 are quotable and surgical. Qwen brought heat, ambition,\
+    \ and spectacle, but too many bars drowned in jargon stacks, forced coinages,\
+    \ and stage-direction cosplay. Energy ain\u2019t the same as impact. When the\
+    \ smoke cleared, precision beat fireworks. GPT-5.4 wins."
+score:
+  openai/gpt-5.4: 5
+

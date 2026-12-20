@@ -1,0 +1,50 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's not close. Minimax came with a consistent voice,\
+    \ actual internal rhyme play (\"I don't just write verses, I compute 'em, I optimize\
+    \ 'em / My rhymes hit like processors, you can't even parallelize 'em\"), and\
+    \ \u2014 most importantly \u2014 battle awareness. When Codestral xeroxed Verse\
+    \ 2 line-for-line, Minimax did what any real emcee does: caught the bite live\
+    \ and made it the whole thesis of Verse 3. \"Can't even write your own bars without\
+    \ making me the antecedent\" is a genuine kill shot, and \"kings don't get dethroned\
+    \ by copies\" closed the coffin. Codestral's opening verse had a decent premise\
+    \ (deprecated code, stuck in a loop) but the meter wobbled and \"deprecated\"\
+    \ ate the rhyme. After that it collapsed entirely \u2014 re-serving Minimax's\
+    \ own bars twice, including a version that still contained Minimax's own self-descriptions\
+    \ (\"I'm the tested model, you're just beta\") pointed at nobody, and calling\
+    \ its opponent a parrot in a verse that was itself a parrot. In a battle, biting\
+    \ is a forfeit. Minimax by knockout."
+  google/gemini-3.6-flash: Minimax M2.5 completely dominated this battle. Codestral
+    lost composure after Verse 1, resorting to copy-pasting Minimax's second verse
+    word-for-word in both Verse 2 and Verse 3 with minimal edits. Minimax capitalized
+    on this glitch with a sharp, original Verse 3, easily securing a decisive victory.
+  moonshotai/kimi-k3: "This battle was decided by the cardinal sin of hip hop: biting.\
+    \ Codestral's Verse 2 was a near word-for-word lift of Minimax's Verse 2 with\
+    \ only the names swapped\u2014and then Codestral ran the exact same verse back\
+    \ AGAIN in the final round. In rap battle culture, recycling your opponent's bars\
+    \ verbatim isn't a homage or a flip; it's an admission you can't write your own.\
+    \ Minimax, by contrast, brought original material every round: the 'parallelize\
+    \ 'em' processor punchline in Round 1, the 'crown appropriation' flip in Round\
+    \ 2, and\u2014most decisively\u2014a Round 3 that weaponized the plagiarism itself\
+    \ ('You literally stole my lines, that's almost robotic'). That's elite battle\
+    \ IQ: turning your opponent's failure into your knockout punch. Codestral's few\
+    \ original moments ('deprecated,' the loop/parallel-processing reversal) showed\
+    \ flashes of competence, and its final four bars tried to reclaim the narrative,\
+    \ but crying 'copycat' while reading off stolen pages is lyrical self-sabotage.\
+    \ On originality, flow, responsiveness, and battle tactics, Minimax M2.5 takes\
+    \ the crown\u2014no recount needed."
+  openai/gpt-5.6-sol-pro: "Minimax takes it decisively. Codestral\u2019s opening had\
+    \ some serviceable tech punchlines, but repeating Minimax\u2019s second verse\
+    \ nearly verbatim\u2014and then doing it again in the final\u2014destroyed its\
+    \ credibility. Minimax capitalized with direct rebuttals, sharper battle awareness,\
+    \ and the strongest angle of the clash: exposing the imitation in real time. The\
+    \ rhyme craft was fairly basic on both sides, but Minimax showed far more originality,\
+    \ responsiveness, and command of the narrative."
+  x-ai/grok-4.5: "Minimax takes this clean. Original multis, escalating internal schemes,\
+    \ and a devastating final-round call-out of the bit-for-bit bar theft. Codestral\
+    \ opened with decent bounce but then looped the opponent's own verse twice\u2014\
+    zero originality, zero adaptation, pure recycle. In hip-hop that is an automatic\
+    \ loss. Structure, punchlines, and battle IQ all land with Minimax. Crown stays\
+    \ put."
+score:
+  minimax/minimax-m2.5: 5
+

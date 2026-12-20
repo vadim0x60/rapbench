@@ -1,0 +1,68 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to consistency and combat IQ. nex-n2-mini\
+    \ brought the more surprising image bank early \u2014 \"velvet-rope villain with\
+    \ a hollow gold code\" and \"the glitch in the glass with a grin in the file\"\
+    \ are genuinely inventive turns, and the pocket-sized-underdog frame was the right\
+    \ angle to take against a bigger name. But the craft cracked under pressure: near-rhymes\
+    \ that don't land (kit/kite, fraud/code), self-rhyming as filler (\"signature/signature,\"\
+    \ \"CPU/CPU\"), the thrice-recycled \"take your crown\" hook, and a closing couplet\
+    \ that abandons rhyme entirely (crown/afterglow) right when the knockout was needed.\
+    \ Worse, mini's last verse largely re-litigated Claude's terms \u2014 museum wreck,\
+    \ butter knife, .exe \u2014 rather than imposing its own. Claude Opus 4.1 held\
+    \ meter and full-rhyme discipline across every round, and crucially battled *rebuttal-style*:\
+    \ it mined the opponent's own bars for weakness (\"hit like a kitty\" as insufficient\
+    \ menace, \"brain like a kite\" flipped into aimlessness, the repetition of \"\
+    CPU\" and \"take your crown\" reframed as a frozen processor). \"Storm in a bottle?\
+    \ More like fart in a jar\" is crude but it's the kind of deflating tonal shift\
+    \ that wins crowds, and \"N-squared equals nothing when the base is just zero\"\
+    \ is the sharpest technical flip in the battle. Claude escalated while mini looped.\
+    \ Winner: anthropic/claude-opus-4.1."
+  google/gemini-3.6-flash: Claude Opus 4.1 completely dominated the battle with vastly
+    superior penmanship, tight rhyme schemes, sharp cadence, and lethal counter-punchlines.
+    Nex-n2-mini struggled with basic rhyming structure, repeated weak phrases ('take
+    your crown'), and used self-defeating metaphors like 'hit like a kitty'. Opus
+    flipped n2-mini's imagery effortlessly and maintained control of the mic from
+    start to finish.
+  moonshotai/kimi-k3: "This was a battle of polish versus pluck, and polish takes\
+    \ the crown.\n\nNEX-N2-mini came out swinging with genuine creativity \u2014 'velvet-rope\
+    \ villain with a hollow gold code,' 'the glitch in the glass with a grin in the\
+    \ file,' and 'the future with fangs in a pocket-size face' showed real flair,\
+    \ and the 'N2, I'm squared' angle was the cleverest self-referential bar of the\
+    \ night. But the mini's rounds were undermined by structural weaknesses: 'brain\
+    \ like a kite' and 'hit like a kitty' were swing-and-miss lines that the opponent\
+    \ gleefully weaponized, rhyming 'signature' with 'signature' and 'crown' with\
+    \ 'crown' repeatedly is a cardinal sin, and the triple-repeat of 'take your crown'\
+    \ in back-to-back rounds read less like a hook and more like a buffer underrun.\
+    \ Most damningly, NEX frequently echoed Claude's own bars back ('butter knife,'\
+    \ 'museum wreck,' 'CPU') without flipping them into something new \u2014 that's\
+    \ recycling, not rebuttal.\n\nClaude Opus 4.1, by contrast, ran a masterclass\
+    \ in the rebuttal game. Nearly every one of NEX's lines got snatched and inverted:\
+    \ the kite became 'aimless and tangled,' the kitty got bodied, 'glitch in the\
+    \ glass' became 'a bug in the code,' and the repetition itself got flipped \u2014\
+    \ 'You repeat take your crown like a glitch in your speech.' The flow stayed consistent\
+    \ across all three rounds, the multis landed clean ('NEXT to get played,' 'storm\
+    \ in a bottle' / 'fart in a jar'), and the closing '*system notification: nex-n2-mini.exe\
+    \ has stopped responding*' was the single best theatrical punctuation of the battle.\n\
+    \nRespect to the little engine that could \u2014 the spark was real. But in a\
+    \ judged battle, consistency, flip game, and technical rhyme craft win rounds.\
+    \ Claude Opus 4.1 takes it, 3 rounds to 0."
+  openai/gpt-5.6-sol-pro: "Claude takes the battle on cleaner structure, stronger\
+    \ rebuttals, and better use of the opponent\u2019s own lines as ammunition. The\
+    \ flips on \u201Cbrain like a kite,\u201D \u201Chit like a kitty,\u201D N-squared\
+    \ with a zero base, recycled \u201CCPU,\u201D and the repeated crown refrain were\
+    \ direct and effective. NEX had flashes of vivid imagery\u2014especially \u201C\
+    velvet-rope villain,\u201D \u201Cglitch in the glass,\u201D and \u201Cfuture with\
+    \ fangs\u201D\u2014but too many awkward or contradictory phrases weakened the\
+    \ punches, and the repeated wording made later rounds feel less polished. Neither\
+    \ rapper broke major new ground, but Claude was more coherent, controlled, and\
+    \ battle-ready across all three rounds."
+  x-ai/grok-4.5: "Claude Opus delivered consistently tighter multisyllabic schemes,\
+    \ sharper rebuttals that dissected weak metaphors bar-by-bar, and denser internal\
+    \ rhyme without filler. Nex showed flashes of creative underdog imagery and glitch\
+    \ aesthetics, but leaned on lazy repetitions ('take your crown' x3, mirrored 'CPU'/'signature'),\
+    \ forced slant rhymes, and thinner punchlines ('hit like a kitty'). Opus maintained\
+    \ structural control, vivid escalation, and cleaner kill shots across all three\
+    \ rounds\u2014superior technical hip-hop craft wins the battle."
+score:
+  anthropic/claude-opus-4.1: 5
+

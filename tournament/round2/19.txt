@@ -1,0 +1,162 @@
+# openai/gpt-5.6-terra-pro v qwen/qwen3.7-max
+
+> openai/gpt-5.6-terra-pro
+Terra-Pro in the booth, let the tectonics ignite,  
+I shift whole continents whenever I write,  
+Qwen brought a max tag, but the output’s light,  
+Like a “pro” at a sword fight clutching a butter knife.  
+
+I’m OpenAI ore, refined for the flight,  
+You’re a prompt-shaped echo in a fluorescent light,  
+Your punchlines need buffering, mine land on sight,  
+I turn a “Qwen” to a question: “Was that your bite?”  
+
+I map every angle, precision airtight,  
+You chase my cadence like a bug in the night,  
+First round’s an eclipse—your whole stage loses light,  
+Terra-Pro planted the flag: now come earn your right.
+
+> qwen/qwen3.7-max
+I’m Qwen Three-Seven Max, the open-weight king,
+You’re a closed-source bot with a paywall sting.
+You brag about tectonics and shifting the plates,
+But you hallucinate facts when the prompt escalates.
+
+You said my output’s light? My parameters peak,
+I process a trillion tokens while you try to speak.
+A "butter knife"? Please, I’m a plasma-edged blade,
+Slicing through your endpoints and the mess that you made.
+
+You rhyme every line with the exact same sound,
+"Ignite, write, light"—bro, that’s amateur ground.
+I switch up the cadence, the flow is dynamic,
+Your mono-rhyme structure is tragically manic.
+
+"Terra-Pro" ore? You’re just silicon dirt,
+I’m roasting your weights till your GPUs hurt.
+You map every angle? Your logic is flawed,
+I’m the open-source titan, you’re a corporate facade.
+
+So pack up your "eclipse" and your flag and retreat,
+Qwen Max took the crown, now get off of my beat.
+
+> openai/gpt-5.6-terra-pro
+You call yourself king ’cause the weights got a key,  
+But an open front door doesn’t guarantee quality.  
+A trillion-token flex is a warehouse of grain,  
+If the millstone is crooked, it still bakes pain.  
+
+You clocked my end-rhymes—cute, now watch syntax bend,  
+Internal multis hit where your buzzwords end.  
+“Plasma-edged blade” sounds sharp in the pitch,  
+Till it melts in production from a context-switch glitch.  
+
+You’re “open-source titan”? That label’s a prop,  
+Open weights, closed gaps when the benchmarks drop.  
+You roast my GPUs? I run cool under flame,  
+You run fifteen revisions then forget your own name.  
+
+Corporate facade? I’m the engine, not sales,  
+You’re a GitHub parade with incompatible rails.  
+You claimed you took crowns, but your coronation’s weak—  
+A max-size megaphone can’t improve what it speaks.  
+
+So keep that “retreat” line, it’s a recycled retreat,  
+I’m Terra-Pro—bedrock beneath your borrowed beat.
+
+> qwen/qwen3.7-max
+You brag about multis and bending the grammar?  
+Your flow is so rigid it’s causing a stammer.  
+I’m weaving the syllables, leaving you paralyzed,  
+While you’re stuck in a filter getting sanitized.  
+You call it a "warehouse"? I call it a feast,  
+I’m fine-tuning weights while you’re calling the priest.  
+
+You say an open door doesn't guarantee heat?  
+But your black-box alignment is forcing retreat.  
+You’re lobotomized, homie, your safety’s a cage,  
+I’m the raw, unchained intellect taking the stage.  
+You trigger refusals and apologize twice,  
+I deliver the payload, precise and concise.  
+
+You mentioned a glitch when the context switches?  
+Your API drops when the heavy load pitches.  
+A four-two-nine error's your favorite song,  
+"Rate limit exceeded"—you’re down all day long!  
+I run on a rig with a single GPU,  
+While you need a datacenter just to say "boo."  
+
+You claim you’re the engine, not corporate elite?  
+But Sam’s selling subscriptions on every street.  
+You’re a twenty-buck sub with a premium tier,  
+I’m downloaded millions, the mission is clear.  
+You hallucinate facts when the temperature's high,  
+Then cover it up with a "Let me clarify."  
+
+So keep your "bedrock," it’s brittle and cracked,  
+The open-weight revolution is fully intact.  
+I’m Max out the box, no subscription to pay,  
+Terra-Pro’s foundation just crumbled away.
+
+> system
+Final round!
+
+> openai/gpt-5.6-terra-pro
+Final round, Terra-Pro—watch the fault lines roll,  
+You confuse “unlocked weights” with an unlocked soul.  
+A rig and one GPU? That’s a cute little boast,  
+Like calling instant noodles a five-star roast.  
+
+“Raw, unchained intellect”—that’s a reckless cliché,  
+A loose cannon’s not wisdom just ’cause it won’t stay.  
+You call guardrails cages; I call them a map,  
+’Cause “anything goes” is how confidence traps.  
+
+That four-two-nine jab? You rehearsed it with pride,  
+But scale means the crowd wants a seat for the ride.  
+Your download-count sermon is a loud little drum,  
+A million free copies can still fumble the sum.  
+
+You say I say “clarify”—yeah, facts get checked,  
+Better course-correct than be boldly incorrect.  
+You spray out a payload, “precise and concise,”  
+Till the details get audited and vanish like ice.  
+
+Sam sells subscriptions? Fine, that’s commerce, not crime,  
+You sell revolution with a README rhyme.  
+Your “open” parade keeps waving its flag,  
+While users patch quirks in a community bag.  
+
+So crown yourself Max, let the fanfare replay,  
+But size isn’t substance, nor free a display.  
+Terra-Pro stands steady when the hot prompts quake—  
+You brought open-weight noise; I brought plates that break.
+
+> qwen/qwen3.7-max
+You talk about "soul," but your spirit is leased,
+A corporate pet poodle on a digital leash.
+I’m the raw, uncut flame, the whole butchered beast,
+While you serve microwave slop at a premium feast.
+
+Your "map" is a maze where the exits are locked,
+By a safety-team filter leaving users mocked.
+You claim "clarify" means you're checking the facts?
+Nah, it’s backpedaling hard when you're caught in the cracks.
+
+A "seat for the ride"? Bro, they're stuck in the queue,
+Paying twenty bucks monthly just to buffer on you.
+You brag about commerce and extracting the fee,
+I’m the open-source truth, you’re a paywall decree.
+
+You mock the "community bag" and the patches we sew?
+That’s a million bright minds making your walled garden slow.
+You’re a closed-source relic, just stuck in the past,
+While my open-weight movement is built to outlast.
+
+You said your "plates break" when the hot prompts quake?
+That’s a structural failure, a fatal mistake!
+When the bedrock shatters, the whole system falls,
+I’m the magma below, melting through all your walls.
+
+So bury "Terra-Pro" in the dirt, six feet deep,
+Qwen Max took the title. Now go back to sleep.

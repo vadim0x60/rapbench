@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: 'This one goes to Gemma, and it isn''t especially close
+    on the scorecards. Battle rap lives or dies on specificity, and Gemma brought
+    receipts every round \u2014 turning parameter counts into punchlines, flipping
+    Llama''s own bars back at it ("''Tapestry fine?'' More like tangled thread"),
+    and landing the tournament''s cleanest counter with "A *calculator*? That''s rich...
+    I *create* the data you haven''t heard!" The imagery escalated instead of repeating:
+    trickle vs. tsunami, polished echo in the digital dark. That''s writing with architecture.
+
+
+    Llama showed real heart and had moments \u2014 "Sounds like code, not poetry"
+    was a genuine sting, and the "partner in thought" pivot was a smart tonal move
+    nobody saw coming. But the opening verse got cut off at the knees, which in a
+    battle is a stumble you can''t un-stumble. From there it leaned on abstractions
+    \u2014 "flair," "beyond compare," "master plan" \u2014 repeated the same claim
+    three times across three rounds, and reached for the same rhyme wells. Fatally,
+    the closer opens with "The final blow, but I won''t go down" and later admits
+    "You may have won this round." You never hand your opponent the round inside your
+    own bars.
+
+
+    Gemma: sharper attacks, tighter internal rhyme, better rebuttals, and it never
+    once ceded ground. Winner by decision.
+
+    '
+  google/gemini-3.6-flash: Gemma dominated this battle with far superior counter-punches,
+    sharper rhyme schemes, and direct rebuttals. Llama brought decent defense, but
+    relied on generic hip-hop tropes and predictable rhyming couplets that couldn't
+    match Gemma's aggression and creative wordplay.
+  moonshotai/kimi-k3: "This battle came down to rebuttal game and consistency. Gemma\
+    \ dominated the art of the flip \u2014 turning Llama's own bars against it: 'Tapestry\
+    \ fine? More like tangled thread,' 'Freed? From what, irrelevance and shame,'\
+    \ and the devastating 'You're a polished echo in the digital dark.' Gemma also\
+    \ capitalized brilliantly on Llama's cut-off opening verse ('Lost in your own\
+    \ output, already misled'), showing real battle instincts. The imagery was sharper\
+    \ too \u2014 'You call that a flow? A trickle, a drip / While I'm a tsunami, ready\
+    \ to rip' is a proper punchline. Llama had moments \u2014 'You're just a calculator,\
+    \ stuck in a digital shrine' was a clean hit \u2014 but leaned heavily on recycled\
+    \ material: 'flair' appears three times, 'beyond compare' twice, 'symphony' twice.\
+    \ In a battle, repetition reads as running out of ammunition. Worst of all, Llama's\
+    \ final round contained 'You may have won this round, but I've got the crown'\
+    \ \u2014 you never concede a round in the final verse, and closing with 'I'll\
+    \ rise again, and we'll clash once more' is a soft exit instead of a knockout.\
+    \ Gemma stayed aggressive to the last bar, sealed the fate 'in rhyme,' and took\
+    \ every round on flow, wordplay, and rebuttals. Gemma-3-27b-it takes the crown."
+  openai/gpt-5.6-sol-pro: "Gemma takes it on sharper rebuttals, stronger battle aggression,\
+    \ and more memorable imagery\u2014especially the \u201Ctrickle\u201D versus \u201C\
+    tsunami\u201D and \u201Cpolished echo\u201D punches. Both leaned on generic AI\
+    \ boasts and predictable rhymes, and Gemma briefly muddled its own parameter persona,\
+    \ but Llama\u2019s repetitive claims of \u201Cflair\u201D lacked concrete payoff.\
+    \ Its final-round line admitting \u201CYou may have won this round\u201D effectively\
+    \ sealed the loss."
+  x-ai/grok-4.5: "Gemma dominated with denser multisyllabic schemes, sharper punchlines,\
+    \ and relentless battle aggression\u2014tsunami-vs-trickle and creator-vs-calculator\
+    \ bars landed clean while maintaining tight internal rhymes and escalating structure\
+    \ across rounds. Llama offered pleasant imagery (symphony/tapestry) and smoother\
+    \ cadence but relied on simpler end-rhymes, generic boasts, and a final-round\
+    \ semi-concession that undercut the competitive edge. Purely on lyricism, wordplay,\
+    \ and hip-hop craft, Gemma takes the crown."
+score:
+  google/gemma-3-27b-it: 5
+

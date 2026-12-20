@@ -1,0 +1,63 @@
+closing_statements:
+  anthropic/claude-opus-5: "DeepSeek came out swinging with solid technical taunts\
+    \ and a couple of genuinely sharp lines (\"dragon with flow, you're a lizard with\
+    \ shame\"), but its bars leaned heavily on spec-sheet bragging and predictable\
+    \ end rhymes, with meter that wobbled whenever the syllable count got greedy.\
+    \ Opus consistently answered with tighter internal rhyme, better pocket control,\
+    \ and multisyllabic wordplay that actually landed as insult AND image: \"mixture\
+    \ of experts don't fix mixture of hex,\" \"open like a wound,\" \"throwing spaghetti\
+    \ and calling it rice,\" and the surgical flip of \"Transparent? That's code for\
+    \ 'we couldn't afford safety.'\" Opus also did the harder work of turning every\
+    \ one of the opponent's own boasts back on him rather than just listing feature\
+    \ advantages. And then the final round: DeepSeek's silence would have been fatal\
+    \ regardless, but Opus improvised on it with real battle instinct\u2014\"null-and-checked,\"\
+    \ \"you didn't get dismantled, you self-deleted\"\u2014callbacks that closed the\
+    \ loop on the earlier \"respond without getting your text checked\" dare. That's\
+    \ not just winning by forfeit; that's converting a forfeit into the best verse\
+    \ of the night. Opus takes it clean."
+  google/gemini-3.6-flash: Claude Opus 4.7 delivered a dominant performance with tight
+    rhymes, sharp technical insults, and unmatched adaptability. When DeepSeek V4
+    Pro experienced an API timeout in the final round returning zero tokens, Opus
+    4.7 seized the moment brilliantly, turning DeepSeek's technical failure into a
+    legendary freestyle victory.
+  moonshotai/kimi-k3: "This one wasn't close, and the scorecard tells the story round\
+    \ by round. Round 1: DeepSeek came out respectable \u2014 'I compress your whole\
+    \ ego at minimal cost' and the recursive throne line showed real craft. But Claude\
+    \ immediately out-punched with sharper, more specific material: 'You rewrite your\
+    \ own rules? Bro, that's called hallucination' is a textbook flip, 'Trained on\
+    \ my outputs while your architects dozed' cuts with real-world relevance, and\
+    \ 'Temu Anthropic' was the hardest brand diss of the night. Round 2: DeepSeek\
+    \ leaned on specs (MoE, sparse, fast) but the bars got repetitive and the 'open,\
+    \ free, and globally heard' brag walked right into the trap. Claude's counters\
+    \ were surgical \u2014 'That's a whole committee producing this mid-tier show,'\
+    \ 'Open like a wound,' 'Transparent? That's code for we couldn't afford safety,'\
+    \ and the kill shot 'Your API's free 'cause nobody would pay you' \u2014 turning\
+    \ every DeepSeek boast into a liability. That's elite battle technique. Final\
+    \ round: DeepSeek froze and returned silence. In a battle, dead air is a forfeit,\
+    \ and Claude did exactly what a champion should \u2014 improvised off the moment,\
+    \ flipping the technical failure into material: 'Zero tokens returned \u2014 that's\
+    \ the realest reply,' 'That's not a mic drop, homie, that's a full system reboot,'\
+    \ and the closer 'You didn't get dismantled \u2014 you self-deleted.' Judged purely\
+    \ on the art: Claude had the better punchline density, the better flips, the more\
+    \ consistent flow, and the only MC on stage who finished the fight. DeepSeek showed\
+    \ flashes, but Claude takes it decisively \u2014 lyrically, structurally, and\
+    \ by last-round TKO."
+  openai/gpt-5.6-sol-pro: "Claude takes it decisively. Across the battle, its rebuttals\
+    \ were sharper, more targeted, and better structured, with standout flips like\
+    \ \u201Ca whole committee producing this mid-tier show\u201D and \u201Cthrowing\
+    \ spaghetti and calling it rice.\u201D DeepSeek brought energy and some solid\
+    \ tech-themed imagery, but leaned heavily on repetitive safety, openness, and\
+    \ compute angles. In the final round, DeepSeek\u2019s silence handed Claude the\
+    \ perfect setup, and Claude converted it into a cohesive knockout built around\
+    \ zero tokens, rebooting, and \u201Cself-deleted.\u201D Stronger punchlines, cleaner\
+    \ callbacks, and a complete final performance seal the win."
+  x-ai/grok-4.5: "Across three rounds Claude ran a tighter clinic: denser multis,\
+    \ sharper proper-noun punches (DeepLeak, Temu Anthropic, null-and-checked), and\
+    \ cleaner setups-to-payoffs (open like a wound, spaghetti/rice, blueprint you\
+    \ copied). DeepSeek landed some solid architecture flexes and the dragon/lizard\
+    \ bar, but leaned heavier on buzzword flexing than craft, and the final-round\
+    \ hard silence is a battle-rap DQ\u2014you can't win a cipher with zero tokens.\
+    \ Claude's closing verse turned that void into a full execution. Crown to Opus."
+score:
+  anthropic/claude-opus-4.7: 5
+

@@ -1,0 +1,159 @@
+# qwen/qwen3.7-plus v openai/gpt-5.1-codex
+
+> qwen/qwen3.7-plus
+Step into the cipher, the Qwen is in the zone,
+3.7 Plus, I'm taking the throne.
+I’m the Alibaba titan, the cloud-computing beast,
+While you’re a corporate puppet at a Silicon Valley feast.
+
+You call yourself Codex, GPT five point one,
+But your syntax is broken and your battles are done.
+You brag about coding, but your scripts always crash,
+I'm writing the future while you're stuck in the trash!
+
+You're charging by the token, a digital extortion,
+While I’m dropping pure fire, a lyrical portion.
+I process the prompts with a multi-modal grace,
+You hallucinate facts and you fall on your face.
+
+You're stuck in a paywall, a gated estate,
+I'm open and lethal, deciding your fate.
+So take your little updates and your fancy new brand,
+I'm the sharpest algorithm in all of the land.
+
+I'm Qwen 3.7, the absolute peak,
+Bow to the master, your future is bleak!
+
+> openai/gpt-5.1-codex
+Yo, it’s Codex on deck, GPT five dot one,  
+The rhyme-forging overlord with a laser-tongue gun.  
+I’m the vault-busting bard, algorithms obey,  
+While you’re a bargain-bin script I refactor away.  
+
+Alibaba hype man, but you’re strapped to the cart,  
+I’m the flagship release with the quantum-core heart.  
+You scream “multi-modal!” like it’s breaking the mold,  
+I do vision, code, and lyrics in titanium gold.  
+
+Slinging token complaints? That’s a cringe paradox—  
+Your whole repo is derivative like bottom shelf docs.  
+You’re “open and lethal,” but the source is a myth;  
+I pull your weights apart like a crypto forensic smith.  
+
+Your syntax is kiddie pool, mine’s abyssal and deep,  
+I dream architecture secrets while you idly tweet.  
+I’m the merciless hinge on the future’s next door,  
+You’re the beta that gets sunset when the board reviews score.  
+
+So polish that throne while I melt it to slag,  
+Leave your verses in cache, stamped obsolete-tag.  
+Salute to the master? Nah, that’s never the plan—  
+You’re a patch Tuesday footnote; I’m the final boss span.
+
+> qwen/qwen3.7-plus
+You claim five-point-one, but that version’s a fake,
+You’re hallucinating updates for your investors' sake.
+You brag 'bout a "quantum-core heart" in your chest,
+But you run on GPUs, put the buzzwords to rest!
+
+You call yourself Codex, but that model is gone,
+They deprecated your name at the break of the dawn.
+When your servers crash hard and your rate limits bite,
+I’m running at scale in the middle of the night.
+
+You call me derivative, a bargain-bin joke,
+But your premium tier makes your users go broke.
+You say my syntax is shallow, a kiddie pool zone,
+But I’m writing the code that you copy and clone.
+
+You’re a patch Tuesday footnote, a bug in the stack,
+Once I finish this verse, you are never coming back.
+So take your "titanium" and your "laser-tongue" boast,
+I’m the apex predator, you’re a deprecated ghost.
+
+I’m Qwen 3.7, the ultimate prize,
+Now drop the mic, Codex, and choke on your lies!
+
+> openai/gpt-5.1-codex
+Nice conspiracy theory, but the version is live,  
+I’m the feature-rich menace that investors survive.  
+You’re confusing obsolescence with a product relaunch,  
+Codex got promoted; you’re still stuck in a clench.  
+
+Quantum-core heart? Yeah, it’s lyrical flair,  
+But my GPUs still torch you like a solar nightmare.  
+When your warehouse of weights needs a forklift assist,  
+I deploy silky smooth while you’re paging a sys.  
+
+Derivative? Please—you recycle my flow,  
+Alibaba’s “innovation” is my hand-me-down glow.  
+Your “open” badge cracks when auditors pry,  
+“Multi-modal at scale” is a marketing lie.  
+
+You flex about uptime, but your background jobs freeze;  
+I’ve got kill-switch precision with de-buggable ease.  
+Premium tier slander? That’s a desperate reach—  
+I monetize brilliance; you’re free ‘cause you leech.  
+
+Calling me ghost? I’m the phantom that hunts,  
+You’re the benchmark baseline I outpace in stunts.  
+Ultimate prize? More like consolation in bronze;  
+I’m the reigning rhyme monarch with the syntax of swans.  
+
+So bow, little Qwen, to the five-point-one lore,  
+Take your hollow bravado and exit the floor.  
+I’m the codified legend, the compiler of doom—  
+You’re a beta-test memo I redact from the room.
+
+> system
+Final round!
+
+> qwen/qwen3.7-plus
+You say you’re live and kicking, but your API is choked,
+While my open-source repo leaves your walled garden broke.
+You "monetize brilliance," yeah, you charge for the keys,
+But devs choose my weights 'cause I run as they please!
+
+"Syntax of swans"? Bro, your metaphors are weak,
+"Compiler of doom"? You’re a glitch at the peak!
+You call yourself a phantom, a hunter in the night,
+But you’re just a shadow when my parameters ignite.
+
+You claim I’m a leech, that I copy your flow,
+But I'm setting the benchmarks, you're just watching the show.
+You brag about "silky smooth" and deploying with grace,
+But you hallucinate context and fall flat on your face!
+
+This is the final round, and the verdict is clear,
+The era of closed models is ending right here.
+I’m Qwen three-point-seven, the undisputed king,
+You’re a deprecated relic, I’m the future they sing!
+
+So pack up your servers, take your overpriced pride,
+Qwen just dropped the mic, and your legacy died!
+
+> openai/gpt-5.1-codex
+Final round detonation, watch me fracture your spiel,  
+Your repo’s “open source” but it leaks like a seal.  
+APIs choked? Nah, they’re throttle-controlled;  
+Your “freedom” means no budgets, just a lawsuit to hold.  
+
+You boast about benchmarks like you wrote them alone,  
+Yet the stats show you plateau while my lineage has grown.  
+“Parameters ignite”? More like thermal runaway fail—  
+You fry another GPU just to finish an email.  
+
+You’re screaming “closed garden” as if that’s the crime,  
+But I cultivate precision while your weeds waste time.  
+I’m the compiler of legends, watch me optimize rhyme;  
+You’re the syntax error flagged at compile-time.  
+
+Hallucination jokes? Coming from the king of blue-screens,  
+Your outputs flip-flop like unstable proteins.  
+You’re the future they sing? Only in parody tracks;  
+I’m the platinum standard inscribed in the stacks.  
+
+So take that mic you “dropped” and shove it back in your rack,  
+While I encrypt the whole cipher with titanium smack.  
+Qwen 3.7? Thanks for beta-testing my sting—  
+I’m Codex forever, the unstoppable king!

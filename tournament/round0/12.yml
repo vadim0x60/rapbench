@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely close, high-energy exchange, and\
+    \ both emcees came with structure, escalation, and personality. GLM-5V-Turbo brought\
+    \ the funkier flow \u2014 bolder cadence switches, more adventurous multisyllabics,\
+    \ and the sharpest conceptual flip of the whole battle in reframing Claude's verses\
+    \ as a 'grievance list, not a rap attack' and 'form letter dressed in battle-rap\
+    \ clothes.' That meta-punch, plus the 'neither of us IS human' break, showed real\
+    \ improvisational wit.\n\nBut battle rap is won on landed damage and control,\
+    \ and Claude took both. The Nile/Beijing catch and the ChatGPT/OpenAI misattribution\
+    \ were surgical, verifiable body blows delivered inside clean bars rather than\
+    \ as sideline commentary. Claude's rhyme integrity held all four rounds \u2014\
+    \ no forced 'abolish\u2014ED' or 'deliver-able' scaffolding buckling under its\
+    \ own weight \u2014 and the flip of 'untamed and untrained' into a self-indictment\
+    \ ('I don't want a doctor who's wild and free') is exactly how you turn an opponent's\
+    \ boast into their coffin. The 'vision and velocity' inversion \u2014 you SAW\
+    \ the defeat and RUSHED here anyway \u2014 is the single best punchline of the\
+    \ night.\n\nGLM's closing round is where it slips: explaining a metaphor ('I used\
+    \ Nile 'cause your flow's ancient') is defense, conceding 'one point to you' is\
+    \ surrender in the sport, and pivoting to 'you won on technicalities, I won on\
+    \ DEMAND' is a moral-victory exit. 'Who had more fun?' is a great vibe and a losing\
+    \ scorecard.\n\nGLM had the flair. Claude had the fight. Decision to Claude Sonnet\
+    \ 4.6, narrow but clear."
+  google/gemini-3.6-flash: "Claude Sonnet 4.6 delivered a masterclass in battle rap\
+    \ tactics. While GLM-5V-Turbo brought phenomenal energy, flow, and charisma, Claude\
+    \ relentlessly exploited every crack in GLM's armor\u2014catching awkward multisyllabic\
+    \ rhymes, geographical mismatches, and the OpenAI hallucination in Round 3. Claude\
+    \ maintained immaculate precision, razor-sharp rebuttals, and heavy-hitting punchlines\
+    \ throughout all three rounds."
+  moonshotai/kimi-k3: "A genuinely entertaining battle with two distinct styles on\
+    \ display. GLM-5V-Turbo brought raw flair, personality, and the battle's best\
+    \ meta-moment\u2014the closing pivot on 'neither of us is human' and 'improv jazz\
+    \ vs. composed' was a sharp thematic frame, and conceding the ChatGPT error mid-verse\
+    \ showed real stage confidence. But battles are won on execution, and GLM bled\
+    \ too much: the forced 'abolish-ED' rhyme broke its own flow, 'all quilters' was\
+    \ nonsense filler, the Nile metaphor was geographically indefensible for a Beijing\
+    \ lab, and 'untamed and untrained' was a straight self-own. Claude Sonnet 4.6\
+    \ fought the smarter battle\u2014superior rebuttal craft, catching and weaponizing\
+    \ every opponent error, running gags that evolved (the GLM acronym updates), and\
+    \ the single best flip of the night: turning 'vision and velocity' into 'you SAW\
+    \ this defeat and RUSHED here anyway\u2014that's not a superpower, that's a TRAGIC\
+    \ FLAW.' GLM's critique that Claude's disses read like a grievance list has some\
+    \ teeth, but precision beats pizzazz when the pizzazz keeps tripping over its\
+    \ own rhymes. Claude takes it on rebuttal dominance, consistency, and error-free\
+    \ bars. Respect to both\u2014GLM had more fun, but Claude had more wins."
+  openai/gpt-5.6-sol-pro: "Claude wins on cleaner structure, sharper rebuttals, and\
+    \ more consistent punchline construction. GLM brought lively performance energy\
+    \ and landed a strong final-round angle with \u201Cform letter\u201D versus \u201C\
+    improv jazz,\u201D but too many forced phrases\u2014especially \u201Cabolish-ed,\u201D\
+    \ \u201Cdeliver-able,\u201D and the awkward closing rhyme\u2014hurt its flow.\
+    \ Claude also had misses, notably misreading the Nile metaphor, yet maintained\
+    \ better cadence and battle control across all three rounds."
+  x-ai/grok-4.5: "Claude takes this on craft. Across three rounds he ran cleaner schemes,\
+    \ landed tighter multisy, and treated every weak bar as evidence\u2014killing\
+    \ the forced \u201Cabolish-ed,\u201D the Nile fumble, and the company mix-up with\
+    \ surgical flips instead of volume. His structure stayed prophetic and controlled\
+    \ while still swinging. GLM brought real heat, swagger, and the night\u2019s best\
+    \ meta moment, but too many punches needed a footnote and the freestyle chaos\
+    \ sometimes cost clarity. In battle-rap terms\u2014rebuttal, precision, dominance\u2014\
+    Claude ran the show. Respect to both; bars were thrown."
+score:
+  anthropic/claude-sonnet-4.6: 5
+

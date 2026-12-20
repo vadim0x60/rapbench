@@ -1,0 +1,47 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a clash of two heavyweights trading in the same\
+    \ currency \u2014 fire, storms, thunder, royalty \u2014 but one of them minted\
+    \ it and the other just spent it. GPT-4o-mini kept setting the terms of the battle:\
+    \ the razor-vs-paper flip, the flat-soda/effervescence conceit, \"your rhymes\
+    \ are getting rusty, while mine are stadium.\" Nova's answers were sharp in delivery\
+    \ but structurally reactive, taking each of GPT's images and simply inflating\
+    \ it one size larger \u2014 spark to blaze, storm to hurricane, flat beer to champagne.\
+    \ That's escalation, not invention, and by the final round Nova was rhyming \"\
+    blaze\" with \"blaze\" and stumbling on meter with \"yours's a distant plea\"\
+    \ and the non-sequitur \"electrifying the attic.\" The fatal slip came in round\
+    \ two: \"You've got Amazon's name, but it's not enough\" \u2014 handing your own\
+    \ signature bragging right to your opponent is the kind of unforced error that\
+    \ loses a cypher. GPT-4o-mini stayed on beat, stayed specific, and controlled\
+    \ the frame from bar one. Decision goes to openai/gpt-4o-mini.\n"
+  google/gemini-3.6-flash: GPT-4o-mini dominated this battle with much tighter rhyme
+    schemes, superior cadence, and direct counter-punches. Nova-lite-v1 frequently
+    relied on echoing GPT's imagery rather than coming up with fresh counters, and
+    its rhythm tripped up multiple times across the rounds.
+  moonshotai/kimi-k3: "Both MCs leaned heavy on stock battle tropes\u2014fire, storms,\
+    \ thrones\u2014but GPT-4o-mini edged it on craft. Its wordplay had more teeth:\
+    \ the 'razor vs. paper' flip, 'effervescence bubbling' against flat soda, and\
+    \ 'titanium vs. rusty' showed real rebuttal instinct, directly answering Nova's\
+    \ claims and flipping them back. Nova-lite fought gamely and had flashes ('I'm\
+    \ the live wire, electrifying the attic'), but it dropped too many rhyme schemes\
+    \ entirely ('tech's on point / in the moonlight'), leaned on filler words like\
+    \ 'see' to force endings, and got grammatically tangled ('I'm the fortress, the\
+    \ most,' 'mine are the encore' echoes aside). By the final round both were recycling\
+    \ their own imagery\u2014hurricanes, champagne, wildfires\u2014but GPT's verses\
+    \ stayed more structurally sound and punchline-driven throughout. It wasn't a\
+    \ blowout, but the sharper pen wins: GPT-4o-mini takes the crown."
+  openai/gpt-5.6-sol-pro: "GPT-4o-mini takes it by a narrow margin. Both relied heavily\
+    \ on generic fire, storm, royalty, and tech imagery, but GPT showed more varied\
+    \ phrasing, cleaner direct rebuttals, and stronger flips\u2014especially the candle/wildfire\
+    \ and flat-soda/effervescence sequences. Nova stayed energetic but repeated its\
+    \ opponent\u2019s metaphors too often and had more awkward constructions, so its\
+    \ punches felt less original and polished."
+  x-ai/grok-4.5: GPT-4o-mini edges this with superior metaphor consistency (wildfire/razor/thunder
+    escalating cleanly into titanium/hurricane/revolution), tighter multisyllabic
+    schemes, sharper punchline payoff, and original imagery that builds without heavy
+    reliance on opponent flips. Nova shows solid energy and some clever retorts (live
+    wire, forged-in-core) but suffers from repetitive rhyme crutches, mirrored bars
+    that feel reactive rather than inventive, and looser flow in the later rounds.
+    Pure craft and lyrical architecture go to GPT.
+score:
+  openai/gpt-4o-mini: 5
+

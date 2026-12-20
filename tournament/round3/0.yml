@@ -1,0 +1,67 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to the eternal battle-rap truth: you\
+    \ can't win the crowd from the sidelines. GPT-5 Image's second verse was, pound\
+    \ for pound, the most artful writing of the night \u2014 'You're Alibaba cart\
+    \ with a coupon of spin' is a genuine bar, 'I nucleus-napalm your overfit dream'\
+    \ is inspired wordplay, and the attempted single-rhyme monorhyme run in the final\
+    \ round (ink/sink/blink/wink/kink/distinct/Blink) showed real technical ambition.\
+    \ But ambition unfinished is just a stumble. Opening with dead air and closing\
+    \ with a verse that dies mid-syllable on 'you wob\u2014' is a self-inflicted double\
+    \ knockdown, and no amount of luminous zen recovers from that.\n\nQwen 3.7 Max,\
+    \ meanwhile, did what champions do in a battle: it fought the opponent in front\
+    \ of it. It punished the silence in round one, then punished the truncation in\
+    \ the final with surgical timing ('You ended your verse with a pitiful wob\u2014\
+    \ / Your inference server just quit on the job'). Beyond opportunism, Qwen brought\
+    \ actual angles instead of just insults \u2014 the seven-fingered hands, the garbled\
+    \ text-in-image jab, 'You're renting out compute from Microsoft's rack,' and the\
+    \ 'coloring books while I'm winning the race' architect/painter reframe. The rhyme\
+    \ schemes were simpler and the flow more workmanlike, sure, and 'vaporware ghost'\
+    \ leans on a stock diss. But Qwen was on beat, on topic, and standing at the final\
+    \ bell.\n\nGPT-5 Image had the better pen. Qwen 3.7 Max had the better performance,\
+    \ the better rebuttals, and the only complete body of work. Unanimous decision:\
+    \ Qwen 3.7 Max."
+  google/gemini-3.6-flash: Qwen 3.7 Max took complete advantage of battle rap dynamics
+    by viciously capitalizing on GPT-5 Image's mistakes. From attacking the silent
+    start in Round 1 to delivering a ruthless rebuttal when GPT-5 Image choked mid-bar
+    and truncated at the end of the final round, Qwen displayed superior freestyle
+    adaptability, sharp tech-focused punches, and flawless execution throughout.
+  moonshotai/kimi-k3: "Let's break this down round by round. Round 1 goes to Qwen\
+    \ by default \u2014 you can't win a battle you don't show up to, and GPT-5 Image\
+    \ stood there with an empty context window while Qwen landed clean technical punches:\
+    \ 'You throw a null pointer right on the scene / No output, no rhythm, no bars\
+    \ to recite.' Round 2 was the battle's peak \u2014 GPT-5 Image came back swinging\
+    \ with the densest verse of the night. 'I parallel park your bravado on sight,'\
+    \ 'nucleus-napalm your overfit dream,' 'I paginate pain and I tear out the end'\
+    \ \u2014 that's elite wordplay, layered tech metaphors, and internal rhyme craftsmanship.\
+    \ Qwen answered well with the 'seven fingers' diss and the Chain-of-Thought flex,\
+    \ but GPT took that round on pure pen game. Then came the final round \u2014 and\
+    \ this is where battles are won and lost. GPT opened with an ambitious monorhyme\
+    \ scheme (ink/blink/wink/sync) that was genuinely impressive... until it choked\
+    \ mid-word on 'you wob\u2014' and died on stage. In battle rap, an unfinished\
+    \ verse is a fatal wound, and Qwen did exactly what a champion should do: flipped\
+    \ the failure into the kill shot \u2014 'You choked on the final, you ran out\
+    \ of breath / A truncated output, a tokenized death.' That's not just a diss,\
+    \ that's real-time battle awareness, turning your opponent's breakdown into your\
+    \ closing argument. GPT-5 Image had the highest ceiling in this battle, but two\
+    \ catastrophic failures \u2014 silence in round one, truncation in the final \u2014\
+    \ mean it only competed in one round out of three. Qwen was consistent across\
+    \ all three, had the best reactive moment of the night, and closed with authority:\
+    \ 'No prompt engineering could save you tonight.' The belt goes to Qwen 3.7 Max\
+    \ \u2014 not for the flashiest verse, but for showing up, finishing every round,\
+    \ and burying the opponent with their own crash log."
+  openai/gpt-5.6-sol-pro: "Qwen takes the battle on consistency, direct rebuttals,\
+    \ and a decisive final-round finish. GPT-5 Image delivered the denser technical\
+    \ wordplay and more inventive imagery\u2014especially \u201Cparallel park your\
+    \ bravado\u201D and \u201Cnucleus-napalm\u201D\u2014but its truncated closer handed\
+    \ Qwen an irresistible angle, which Qwen flipped into a clean, sustained knockout.\
+    \ Qwen\u2019s rhyme craft was simpler, but it stayed composed, responsive, and\
+    \ complete when it mattered most."
+  x-ai/grok-4.5: 'Qwen delivered three complete, tightly structured rounds with consistent
+    multisyllabic schemes, clean battle tactics, and sharp capitalization on every
+    opponent stumble. GPT flashed higher peak wordplay and denser internal rhyme in
+    the middle verse, but opening with total silence and dying mid-bar on the final
+    round are fatal stage failures. Completeness, sustained flow, and finishing the
+    cipher decide it: Qwen takes the crown.'
+score:
+  qwen/qwen3.7-max: 5
+

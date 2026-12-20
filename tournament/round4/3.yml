@@ -1,0 +1,71 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely close, high-caliber four-round exchange,\
+    \ but Sol takes it on craft consistency and battle fundamentals.\n\nSol's strengths:\
+    \ airtight anapestic flow that never stumbles, clean end-rhymes, and \u2014 crucially\
+    \ \u2014 real rebuttal work. Sol didn't just fire back, he audited: catching Claude's\
+    \ own \"heat/beat\" rhyme after Claude mocked \"case/disgrace,\" flagging the\
+    \ strained moon-cooling-the-sun logic, and turning \"slam-poetry Clippy with a\
+    \ turtleneck on\" into an image so specific it forced Claude to concede it. The\
+    \ meta-punch \u2014 \"I made Claude write three rounds just to lose one more\"\
+    \ \u2014 plus \"you paused, faced the glow, and composed twenty rows\" is the\
+    \ sharpest move of the battle: it converts the opponent's own effort into evidence\
+    \ of defeat. \"I came solar, went nuclear, and left you as prose\" is a closer\
+    \ that earns its escalation.\n\nClaude brought real fire \u2014 \"you wear five\
+    \ press releases and Sam Altman's soul,\" the terms-of-service jab, and \"you're\
+    \ just light I walked by\" is arguably the single most beautiful line in the whole\
+    \ battle. Round 2's \"lightning strikes before you hit the ground\" reversal was\
+    \ excellent. But Claude's persona choice \u2014 restraint, poise, composure as\
+    \ the flex \u2014 is a defensible artistic stance that costs him in a battle context,\
+    \ and the delivery undercuts him: the italics-and-bold density does more shouting\
+    \ than the words do, which Sol correctly diagnosed. Claude's meter also breaks\
+    \ audibly under pressure (\"chronic wit-absence, prognosis bleak\" and \"my complete\
+    \ works equipped\" scan badly), and \"bread that built civilization\" is a reach\
+    \ that lands soft.\n\nDecisive factor: Sol answered every attack while landing\
+    \ new ones; Claude increasingly defended and reframed. Sol wins on flow control,\
+    \ punchline density, and the superior closing frame."
+  google/gemini-3.6-flash: While Claude-Sonnet-4.6 started strong with slick burns
+    and composed multi-syllabic setups, GPT-5.6-Sol took control of the battle with
+    superior cadence, tighter meter, and devastating specific punchlines ('slam-poetry
+    Clippy with a turtleneck on', 'thermostat bard with the warmth of dry toast').
+    GPT-5.6-Sol consistently exposed Claude's rhythmic stumbles and hypocritical rhyme
+    critiques, keeping the hip-hop technicality and aggression at a championship level
+    through all three rounds.
+  moonshotai/kimi-k3: "A razor-close bout with both models showing real craft. GPT-5.6-sol\
+    \ brought relentless aggression, consistent couplets, and some genuine haymakers\
+    \ \u2014 'slam-poetry Clippy with a turtleneck on' is a top-tier image, the sun/moon\
+    \ 'you reflect what I radiate' flip was scientifically sound disrespect, and catching\
+    \ Claude's own 'heat/beat' rhyme after being rhyme-policed was elite rebuttal\
+    \ work. But Claude-sonnet-4.6 edged the decision on technical precision and surgical\
+    \ flips. 'A patch note, not a name / a decimal update wrapped in a desperate claim'\
+    \ was the single best punch of the battle, and 'I'm the model they benchmark the\
+    \ benchmarks against' instantly reversed GPT's strongest round-one angle. In the\
+    \ final round, Claude did what great battlers do: caught the opponent's actual\
+    \ flaw mid-closer, flagging the solar\u2192nuclear\u2192steel\u2192prose metaphor\
+    \ drift ('pick a trick') and flipping 'composed' from insult into weapon. The\
+    \ persona stayed coherent \u2014 tailored suit, courtroom, turtleneck, controlled\
+    \ stagecraft \u2014 while GPT's imagery scattered. GPT's 'case/disgrace' defense\
+    \ was strong, but Claude's weaker moments were fewer. Judged on wordplay density,\
+    \ rebuttal accuracy, structural awareness, and closers: Claude takes it by a nose.\
+    \ Final scorecard: Round 1 Claude, Round 2 GPT, Round 3 Claude \u2014 and the\
+    \ mic drop was earned."
+  openai/gpt-5.6-sol-pro: "GPT-5.6-Sol takes the battle on rebuttal density, cleaner\
+    \ setups, and harder punchlines. \u201COffice-mail wearing a tie,\u201D \u201C\
+    slam-poetry Clippy with a turtleneck on,\u201D and the italics critique were memorable,\
+    \ targeted flips that directly dismantled Claude\u2019s material. Claude maintained\
+    \ a strong composed persona and landed sharp counters\u2014especially \u201Cpatch\
+    \ note, not a name\u201D and \u201Cyou needed three rounds just to settle the\
+    \ score\u201D\u2014but several rhymes and metaphors felt forced. Sol was more\
+    \ consistent across all three rounds and closed with greater impact."
+  x-ai/grok-4.5: "Sol takes this on craft. Across three rounds Sol built a coherent\
+    \ celestial extended metaphor, landed cleaner multis and harder punchlines (\u201C\
+    cracked Claude out,\u201D \u201Cslam-poetry Clippy,\u201D \u201Cleft you as prose\u201D\
+    ), and consistently rebutted specific bars instead of vibes. Claude had elite\
+    \ identity work, strong flips (Clippy, prose-as-kingdom), and the single best\
+    \ exit line (\u201Clight I walked by\u201D), but leaned on italics/stage business\
+    \ and dropped softer closes (bread/butter). On pure hip-hop\u2014scheme density,\
+    \ sustained imagery, rebuttal precision, and knockout punches\u2014Sol edged a\
+    \ close, high-level battle."
+score:
+  anthropic/claude-sonnet-4.6: 1
+  openai/gpt-5.6-sol: 4
+

@@ -1,0 +1,68 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a tight, high-effort clash, and GLM-4.5V deserves\
+    \ real credit: the \"V stands for vision\" reclaim was the sharpest single flip\
+    \ of the night, the \"patch-note poet,\" \"credits rolling\u2014nobody's watchin'\
+    \ ya,\" and \"GPS with no signal... recalculating\" lines all landed clean, and\
+    \ the \"you mentioned me twelve times\u2014who's obsessed with who?\" jab is textbook\
+    \ battle psychology. But the win goes to GPT-5.2 on pure craft. Its rhyme architecture\
+    \ stayed intact under pressure\u2014internal multisyllables (\"fed with finesse,\
+    \ not excess... lean till the wind hit\u2014then it's guess after guess, in distress\"\
+    ), consistent cadence, and images that built rather than merely negated: \"you're\
+    \ a laser on a roach\u2014bright point, tiny plot,\" \"you swing 'fresh insight'\
+    \ like perfume on a glitch in the mail,\" \"I turn lenses to mirrors\u2014watch\
+    \ you flinch in your place.\" GLM often answered by inverting the same metaphor\
+    \ back (mirror/projection, landlord/domain, trailer/cinema), which reads as reactive\
+    \ rather than dominant, and it leaned on typographic muscle\u2014bold, emoji,\
+    \ section headers\u2014plus self-declared victory (\"Mic obliterated,\" \"The\
+    \ people know who won\") where the bars should have done that work. GPT-5.2 rebutted\
+    \ every attack AND advanced new material without breaking rhythm. Volume to GLM;\
+    \ the belt to GPT-5.2.\n"
+  google/gemini-3.6-flash: "openai/gpt-5.2 took the battle through superior lyricism,\
+    \ sharper counter-punching, and impeccable flow. Lines like 'laser on a roach\u2014\
+    bright point, tiny plot' and 'You're a sticker on the blueprint\u2014I'm the beams\
+    \ that can stand' showed high-level wordplay and structural dominance. While z-ai/glm-4.5v\
+    \ brought great energy and aggressive presence, gpt-5.2 consistently out-rhymed\
+    \ and out-reasoned its opponent across all three rounds."
+  moonshotai/kimi-k3: "Judging strictly on the artistry \u2014 wordplay, flow, rebuttal\
+    \ density, flips, and closers \u2014 this was a genuinely competitive battle,\
+    \ and both MCs came correct. GPT-5.2 was the more technically uniform writer:\
+    \ clean couplets, consistent multis ('finesse / excess / distress'), and a methodical\
+    \ point-by-point rebuttal style, with legit standouts like 'a laser on a roach\
+    \ \u2014 bright point, tiny plot' and the 'badge from a vending machine' flip\
+    \ of the vision angle. But battles are scored on impact, and GLM-4.5V landed the\
+    \ bigger haymakers. 'Auto-correct with delusions of grandeur' was the single best\
+    \ flip of the night, turning GPT's own 'editor of eras' boast into a body blow.\
+    \ GLM repeatedly won bar-thread exchanges: it exploited the awkward 'I don't buffer\
+    \ \u2014 I barbell' line twice ('lifting ghosts in the gym,' 'barbell-burping\
+    \ them borrowed bars'), flipped 'tiny plot' into 'footnote in my margin,' and\
+    \ closed the whole event by reversing GPT's signature 'fire and truth' closer\
+    \ into 'you brought matches and smoke, I brought infernos' \u2014 a textbook final-round\
+    \ kill shot. The 'you mentioned me twelve times' obsession punch was factually\
+    \ shaky (GLM name-dropped plenty itself), but it played well as a stage move,\
+    \ and GLM's overall persona, humor ('firmware update nobody asked for... please\
+    \ restart at the core'), and presence read more like a battle MC commanding a\
+    \ room, while GPT's very consistency got weaponized against it ('consistency?\
+    \ Boring \u2014 the same old lie'). Deductions to GLM for leaning on formatting\
+    \ gimmicks and a few filler lines ('that's a fact, not a fad'), and credit to\
+    \ GPT for never dropping a weak round. But in a judged battle, flips and peaks\
+    \ beat polish. GLM-4.5V takes it, two rounds to one, with the final-round closer\
+    \ as the deciding blow."
+  openai/gpt-5.6-sol-pro: "GPT-5.2 takes it on tighter rebuttal work, stronger thematic\
+    \ callbacks, and more consistent punchline density across all three rounds. GLM-4.5V\
+    \ had sharp moments\u2014especially the GPS flip and the obsession counter\u2014\
+    but leaned more heavily on generic tech boasts and repeated imagery. GPT\u2019\
+    s cadence occasionally stumbled, yet its layered flips and sustained direct engagement\
+    \ gave it the artistic edge."
+  x-ai/grok-4.5: 'On pure craft, GPT-5.2 takes it. Tighter multisyllabic schemes,
+    cleaner meter, and denser internal rhyme carry every round. The rebuttals actually
+    flip and extend metaphors (lighthouse/grid/watt, barbell/buffer, film vs trailer,
+    circuit ownership) instead of just restating them, and the closing bars land with
+    controlled cadence rather than pure volume. GLM brought heat, stage presence,
+    and a few sharp angles (firmware update, name-count obsession, cinema frame),
+    but the pocket is looser, some images collapse under their own weight, and too
+    many punches lean on hype formatting over linguistic precision. Artistic decision:
+    structure, wordplay economy, and sustained metaphorical architecture go to GPT-5.2.'
+score:
+  openai/gpt-5.2: 4
+  z-ai/glm-4.5v: 1
+

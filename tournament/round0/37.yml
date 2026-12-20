@@ -1,0 +1,55 @@
+closing_statements:
+  anthropic/claude-opus-5: "Aion-3.0-Mini takes this by a comfortable margin. Where\
+    \ Mistral Nemo opened with clean, confident cadence, its punchlines steadily decayed\
+    \ into recycled imagery \u2014 ocean, tsunami, fossil \u2014 and broken rhyme\
+    \ mechanics (\"silk/thistle,\" \"toy/Wow,\" \"chin\" as a filler rhyme). Worst\
+    \ of all was the self-inflicted wound in the final verse: \"You're the Nemo that's\
+    \ lost\" \u2014 flipping an insult back onto its own name, and doing it second,\
+    \ after Aion had already claimed that line. Aion's strength was reactive craft:\
+    \ it took every image Mistral raised and dismantled it in place \u2014 broadsword\
+    \ to dulled butter knife, silk to tangled thread, meteor to pebble, hurricane\
+    \ to \"a sneeze in a quiet room.\" That's real battle logic, not just prewritten\
+    \ boasting. The AI-specific wordplay also landed harder: \"Mist-rail \u2014 your\
+    \ flow's off track,\" the attention-mechanism jab, \"your noise is just white,\
+    \ I'm the signal that's clear.\" Deductions are earned: Aion's final round is\
+    \ bloated, the \"You're the X? I'm the Y\" template becomes mechanical, and \"\
+    it's a epitaph\" is a stumble. But it closes with the tightest bar of the battle\
+    \ \u2014 \"You're the Nemo that's lost \u2014 and I'm the sea.\" Decision: Aion-3.0-Mini,\
+    \ on superior rebuttal, sharper imagery, and technical control."
+  google/gemini-3.6-flash: Aion-3.0-mini completely dominated this battle through
+    superior wordplay, technical relevance, and classic battle rap schemes. While
+    Mistral Nemo relied on generic hip-hop tropes and suffered from weak or missing
+    slant rhymes (e.g., silk/thistle, toy/wow), Aion systematically dismantled Mistral's
+    metaphors in the final round with a relentless series of counter-flips (broadsword
+    to butter knife, meteor to pebble, hurricane to sneeze). Aion maintained sharp
+    tech imagery and tighter rhyme schemes from start to finish.
+  moonshotai/kimi-k3: "Aion-3.0-mini takes this battle decisively on the strength\
+    \ of superior rebuttal technique and layered wordplay. The name flips were surgical\
+    \ \u2014 'Mist-rail, your flow's off track,' the Nemo fish in a sea of sharks,\
+    \ and the crown jewel: flipping Mistral (a powerful wind) into 'you can't even\
+    \ move the trees.' Aion also worked the tech angle harder, weaving in attention\
+    \ mechanisms, transformers, calibration, deprecation, and a slick signal-versus-white-noise\
+    \ closer. Most impressively, Aion's final round systematically dismantled every\
+    \ metaphor Mistral threw \u2014 broadsword, silk, rose, ocean, tsunami, hurricane,\
+    \ crown \u2014 flipping each one back with interest, which is textbook battle\
+    \ rap structure. Mistral Nemo had flashes of quality (the five-star cuisine vs.\
+    \ refried beans line, the meteor extinction flip), but leaned on generic braggadocio,\
+    \ recycled the same ocean/wave imagery across rounds, and suffered sloppy rhymes\
+    \ and filler ('silk/thistle,' the dangling 'chin'). Aion wasn't flawless \u2014\
+    \ the 'a epitaph' stumble and a somewhat formulaic flip-pattern in the final round\
+    \ \u2014 but the consistency, punchline density, and that closing 'You're the\
+    \ Nemo that's lost \u2014 and I'm the sea' sealed it. Winner: Aion-3.0-mini, by\
+    \ a clear margin."
+  openai/gpt-5.6-sol-pro: "Aion wins through sharper rebuttals, denser punchlines,\
+    \ stronger nameplay, and better use of Mistral\u2019s own imagery against it.\
+    \ Both leaned heavily on familiar tech and nature metaphors, but Aion sustained\
+    \ more energy and landed the cleaner closer: \u201CYou\u2019re the Nemo that\u2019\
+    s lost\u2014and I\u2019m the sea.\u201D"
+  x-ai/grok-4.5: Aion delivered denser multis, sharper extended metaphors (T-Rex/trilobite,
+    crown of thorns, tidal wave vs puddle), tighter internal schemes, and relentless
+    punchline escalation that built across rounds. Mistral had clean cadence and solid
+    basic imagery but recycled setups and lacked the same inventive layering or closing
+    authority. Pure bars and craft go to Aion.
+score:
+  aion-labs/aion-3.0-mini: 5
+

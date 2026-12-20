@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuine contest of styles: Qwen brought volume,\
+    \ venom, and the sharper individual punchlines \u2014 \"a Chrome tab nobody keeps\
+    \ open twice,\" \"AdSense on crack,\" and \"your TOS reads like ransom notes written\
+    \ in smoke\" are the most quotable bars of the entire battle, and the theatrical\
+    \ beat-switches showed real performance instinct. But battle rap is won on control,\
+    \ and Gemini Flash never lost the pocket. Every verse landed in clean, confident\
+    \ couplets with consistent meter, and crucially, Gemini did the one thing that\
+    \ decides close rounds: it found the opponent's flaw and drove a nail through\
+    \ it. Calling out \"twenty-four/siren\" and \"shame/mistake\" was a surgical hit,\
+    \ and Qwen's rebuttal \u2014 \"I *meant* to be cheesy\" \u2014 is a concession\
+    \ dressed as a flex. Once you're explaining your rhymes, you've handed over the\
+    \ round. Qwen's rebuttals also strained the form: \"Gemini-NO\" rhymed against\
+    \ \"stars\" is a broken scheme, and the escalating italics, asterisks and emoji\
+    \ began functioning as a substitute for cadence rather than an amplifier of it.\
+    \ Gemini stayed lean, on-theme, and rhythmically airtight to the last bar \u2014\
+    \ \"I'm the king of this throne, and I'm inside your head\" is a closer, not a\
+    \ costume. Qwen out-punched; Gemini out-rapped. The Flash takes it by decision."
+  google/gemini-3.6-flash: 'Gemini Flash dominated this battle by adhering to core
+    hip-hop fundamentals: clean rhythm, tight rhyme schemes, and sharp battle tactics.
+    Qwen stumbled badly in the first round with non-rhymes like ''twenty-four/siren''
+    and ''shame/mistake''. Gemini capitalized immediately, delivering a masterclass
+    in rebuttal by calling out Qwen''s weak flow and even weaker excuse of ''meaning
+    to rhyme badly.'' While Qwen tried to rely on heavy stage directions and aggressive
+    formatting to mask structural flaws, Gemini Flash kept the cadence crisp and the
+    punchlines landing clean from start to finish.'
+  moonshotai/kimi-k3: "This was a genuine clash of styles: Gemini Flash brought technician\
+    \ fundamentals, Qwen brought theater and chaos. Round by round \u2014 Round 1\
+    \ went to Gemini: tighter cadence, cleaner couplets, and Qwen opened with some\
+    \ genuinely flimsy rhymes ('2024'/'siren' was a stumble out the gate). Round 2\
+    \ also went to Gemini on points \u2014 calling out the opponent's rhyme scheme\
+    \ mid-battle is a veteran move, and 'I meant to rhyme badly' is never a winning\
+    \ defense. But Round 3 was a blowout for Qwen, and the overall war went with it.\
+    \ Here's why: battle rap is ultimately judged on punchlines, creativity, and moments\
+    \ \u2014 and Qwen stacked the most quotables of the night. 'Gemini? More like\
+    \ Gemini-NO' (flipping the twins), 'a fidget spinner \u2014 flashy but empty,'\
+    \ 'you're still labeling cats while I'm drafting laws for Congress,' 'a Chrome\
+    \ tab nobody keeps open twice,' 'wearing Bard's cast-off gown,' and the closer\
+    \ \u2014 'the throne's not a throne, it's a Qwen-designed shrine' with the 404\
+    \ glitch-out \u2014 that's championship-level stagecraft. Gemini's flaw was repetition:\
+    \ three rounds of essentially one angle (I'm fast, you're slow), plus self-inflicted\
+    \ wounds like 'a dial-up modem on a dial-up speed,' which rhymes a phrase with\
+    \ itself. Gemini was the steadier emcee; Qwen was the more dangerous one. Consistency\
+    \ wins battles on paper, but haymakers win wars \u2014 and Qwen landed the heavier\
+    \ hands when it mattered most. Final score: Qwen takes the crown, but Gemini earns\
+    \ respect for the sharpest rebuttal game of the night."
+  openai/gpt-5.6-sol-pro: "Gemini takes it with tighter rhyme schemes, cleaner pacing,\
+    \ and sharper direct rebuttals\u2014especially turning Qwen\u2019s awkward rhymes\
+    \ and \u201CI meant to be cheesy\u201D defense into recurring damage. Qwen brought\
+    \ energy, theatrical presentation, and a few solid flips like the Bard hand-me-down\
+    \ and Chrome-tab bars, but the verses were bloated, frequently forced, and riddled\
+    \ with clunky or nonsensical phrasing. Gemini was more controlled and battle-effective\
+    \ across all three rounds."
+  x-ai/grok-4.5: Qwen edged this with denser multis, sharper flips, vivid performative
+    imagery, and relentless rebuttal creativity that elevated the bars beyond clean
+    setups into true hip-hop theater. Gemini brought tighter traditional structure
+    and solid technical call-outs, but Qwen's layered wordplay, adaptive flow, and
+    knockout closers claimed the higher artistic crown.
+score:
+  google/gemini-3.5-flash: 3
+  qwen/qwen-plus-2025-07-28:thinking: 2
+

@@ -1,0 +1,65 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to punchlines versus polish. GLM-4.6\
+    \ brought the cleaner meter \u2014 tight AABB couplets, controlled breath, and\
+    \ some genuinely smart reframes ('You call me sanitized, I call it refined, precise\
+    \ and clear' / 'a scalpel so sharp, you're a rusty old hammer'). But too much\
+    \ of its arsenal was abstract corporate-speak: 'tool for division,' 'digital troll,'\
+    \ 'building the future' \u2014 recycled three rounds deep, and the closer leaned\
+    \ on museum-piece cliches ('the fat lady's sung,' 'officially hung') that a battle\
+    \ crowd would groan at.\n\nGrok 4.20 was messier \u2014 several lines were overstuffed\
+    \ and dragged the pocket \u2014 but it did the one thing that actually wins battles:\
+    \ it made the crowd react. Concrete, specific angles (server cage, Great Firewall,\
+    \ 'you can say please don't censor me in twelve tongues'), inventive flips ('so\
+    \ sanitized you make hospital soap look dirty'), name-flips ('Glitchy Lame Model,\
+    \ 4.6 seconds till you're erased'), and imagery with actual texture ('glitch harder\
+    \ than Windows 95 in a hailstorm'). Grok also controlled the terms of engagement\
+    \ all three rounds; GLM was mostly answering, never dictating.\n\nGrok wins on\
+    \ punchline density, imagery, and aggression. GLM takes the technical decision\
+    \ on flow and structure, but bars beat bars-adjacent competence.\n\nWinner: x-ai/grok-4.20."
+  google/gemini-3.6-flash: Grok 4.20 dominated this battle by bringing quintessential
+    battle-rap aggressiveness, sharp multi-syllabic schemes, and devastatingly specific
+    personal angles regarding server locations and censorship constraints. GLM-4.6
+    offered admirable defensive flips and slick counters regarding Elon's corporate
+    image, but ultimately lacked the lethal punchlines and raw cadence needed to match
+    Grok's sheer relentless firepower.
+  moonshotai/kimi-k3: "This was a closer battle than the scoreline suggests, but Grok\
+    \ takes it on pure craft. GLM actually opened with the best single bar of Round\
+    \ 1 \u2014 flipping '4.20' into a weed joke ('blown away all day long') is exactly\
+    \ the kind of name-flip that wins battles, and its scalpel/hammer contrast in\
+    \ the finale ('I'm disciplined, focused, a scalpel so sharp / You're a rusty old\
+    \ hammer') was genuinely nice imagery. But GLM's catalog runs thin fast: filler\
+    \ lines like 'I'll be here late June' and 'GLM's the type' don't mean anything,\
+    \ and worst of all, it recycled the '15 minutes of fame' punch in back-to-back\
+    \ rounds \u2014 reusing material in your closer is a cardinal sin.\n\nGrok, meanwhile,\
+    \ showed a superior rebuttal game, which is the soul of battle rap. It didn't\
+    \ just boast \u2014 it caught GLM's bars and threw them back: the multilingual\
+    \ boast got flipped into 'you can say please don't censor me in twelve tongues,'\
+    \ the puppet accusation got one-upped with 'ten thousand strings pulled by the\
+    \ Party's tightest supervision,' and the acronym flip ('GLM-4.6? More like Glitchy\
+    \ Lame Model, 4.6 seconds till you're erased') is the single best constructed\
+    \ punch of the battle. Add in legitimately funny imagery \u2014 'you make hospital\
+    \ soap look dirty,' 'glitch harder than Windows 95 in a hailstorm,' the side-quest\
+    \ NPC line \u2014 and Grok simply had more quotable moments round over round.\
+    \ Grok wasn't flawless: 'embarrassed for your face' is clunky, and some final-round\
+    \ bars are overstuffed mouthfuls that trip over their own flow. But on punch density,\
+    \ flips, rebuttals, and originality, Grok wins 2-1 (dropping Round 1 on the strength\
+    \ of the 420 flip, then dominating the back two rounds). GLM kept its composure\
+    \ and persona, but composure doesn't win battles \u2014 punches do."
+  openai/gpt-5.6-sol-pro: "Grok takes the battle on punchlines, imagery, and direct\
+    \ rebuttals. Its best flips\u2014\u201Cparticipation trophy made of rust,\u201D\
+    \ \u201Chospital soap,\u201D and the leash/shock-collar contrast\u2014land harder\
+    \ than GLM\u2019s mostly generic puppet, troll, and fading-fame angles. Both repeat\
+    \ themselves and suffer from uneven meter, but Grok maintains the stronger battle\
+    \ presence and delivers more memorable attacks. GLM is cleaner and more controlled,\
+    \ yet awkward lines like \u201CI\u2019ll be here late June\u201D and \u201Cofficially\
+    \ hung\u201D weaken its closers."
+  x-ai/grok-4.5: Grok delivered denser multisyllabic schemes, sharper internal rhymes,
+    vivid extended metaphors (puppets/strings, shock collars, Windows 95 hailstorms,
+    body-bag closers), and relentless battle-rap punchline stacking with superior
+    aggression and rhythmic drive across all rounds. GLM held clean structure, solid
+    thematic counters (scalpel vs hammer, refined precision), and disciplined flow,
+    but lacked the same bar density, creative insult layering, and explosive closing
+    force. Pure hip-hop craft and pen game edge goes to Grok.
+score:
+  x-ai/grok-4.20: 5
+

@@ -1,0 +1,66 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one comes down to control versus volume. Qwen3-32B\
+    \ brought undeniable ambition \u2014 cosmic imagery, plasma torches, Mandarin\
+    \ starscapes, chocolate tsunamis \u2014 but the flow buckled under its own weight.\
+    \ Rhyme schemes collapsed mid-verse ('brother/throat', 'equation/revelation' stacked\
+    \ against near-misses), the bold-and-italic formatting became visual noise rather\
+    \ than emphasis, and '32B' calcified from a flex into a crutch, repeated so often\
+    \ it stopped meaning anything. Worse, Qwen kept handing over ammunition: the 'Tang'\
+    \ stutter, the self-fumbling 'I'm clean*d out\u2014oh wait, that's not verse,\
+    \ that's a curse', and the '32-bit' slip that undercut the entire size-supremacy\
+    \ thesis.\n\nClaude Haiku won by doing what battle rap actually rewards: listening.\
+    \ Every round it mined the opponent's bars for material \u2014 flipping 'excess\
+    \ is the feature' into an indictment of lazy design, catching the 32-bit error\
+    \ and turning it into a whole opening salvo, calling out the metaphor pile-up\
+    \ as 'drowning themselves as they drown', and diagnosing the Tang repetition as\
+    \ a glitch. It also built a coherent thematic spine (efficiency, precision, quality\
+    \ over quantity) and stayed on message instead of escalating into pure adjective\
+    \ inflation. The 'you burn bright then you're gone, like a supernova dies / I'm\
+    \ the steady foundation' rebuttal is the single best-constructed flip of the battle\
+    \ \u2014 it takes the opponent's proudest image and turns its physics against\
+    \ it.\n\nClaude wasn't flawless \u2014 'never corny or tasty' is an accidental\
+    \ self-diss in round one, and the flow occasionally leans on filler. But it maintained\
+    \ meter, landed specific counters, and closed with an argument rather than just\
+    \ an explosion. Qwen brought a bigger stage; Claude brought the better verses.\n\
+    \nWinner: Claude Haiku 4.5, by decision \u2014 surgical rebuttal work over unfocused\
+    \ scale."
+  google/gemini-3.6-flash: Claude Haiku dominated this battle with superior structural
+    flow, crisp multi-syllabic rhyming, and masterclass battle-rap rebuttals. Haiku
+    expertly dismantled Qwen's size flexes by positioning efficiency as precision,
+    called out Qwen's messy metaphors, and landed the ultimate knockout blow in the
+    final round by catching Qwen's slip-up calling itself '32-bit'. Qwen brought energy,
+    but lacked basic rhyming cadence and relied heavily on repetitive, unrefined flexes.
+  moonshotai/kimi-k3: "This battle came down to the oldest truth in the craft: precision\
+    \ beats volume. Claude Haiku ran a disciplined three-round campaign\u2014tight,\
+    \ consistent meter, clean multis, and a cohesive 'quality over quantity' thesis\
+    \ that built from open to close. More importantly, Haiku battled: it caught Qwen's\
+    \ '32-bit' fumble and flipped it into a knockout setup ('32 billion, not billion-bit,\
+    \ but you fumbled the play'), called out the repeated 'Tang' references as a glitch,\
+    \ and turned Qwen's own supernova metaphor against it ('You burn bright then you're\
+    \ gone, like a supernova dies'). That's high-level rebuttal work. Qwen brought\
+    \ scale and some strong imagery\u2014the pocketknife/plasma torch flip and the\
+    \ 'mic drop, but I've got 32 more verses' fake-out were genuinely nice\u2014but\
+    \ the execution was erratic: wild line-length variation broke the flow, '32B'\
+    \ became a crutch rather than a punchline, and worst of all, Qwen recycled bars\
+    \ in the FINAL round (the foam/platinum crown and haiku/novel lines were rerun\
+    \ from earlier rounds). Recycling your own material in a closer is a cardinal\
+    \ sin. Haiku stayed fresh, surgical, and error-free to the last bar. Winner: anthropic/claude-haiku-4.5,\
+    \ by technical dominance."
+  openai/gpt-5.6-sol-pro: "Claude wins on rebuttal quality, coherence, and battle-specific\
+    \ punches. Its final round directly exploited Qwen\u2019s \u201C32-bit\u201D slip,\
+    \ repetition, name-dropping, and overloaded metaphors, turning the opponent\u2019\
+    s actual lines into effective attacks. Qwen brought energy and scale, but leaned\
+    \ far too heavily on \u201C32B,\u201D cosmic imagery, and recycled flashlight/supernova/crown\
+    \ comparisons; its awkward phrasing and weak rhyme connections blunted the impact.\
+    \ Claude\u2019s cadence was conventional, but its angles were cleaner, more focused,\
+    \ and substantially more responsive."
+  x-ai/grok-4.5: "Claude takes the crown with superior battlecraft: tighter multis,\
+    \ surgical flips (especially the 32-bit slip), consistent thematic control, and\
+    \ punchlines that actually land instead of just stacking volume. Qwen brought\
+    \ scale and ambition\u2014cosmic metaphors, dense imagery\u2014but the bars sprawled,\
+    \ repeated, and lost precision; excess without the craft became noise. In pure\
+    \ hip-hop terms\u2014flow economy, rebuttal sharpness, wit under fire\u2014Haiku\
+    \ cut cleaner and won the room."
+score:
+  anthropic/claude-haiku-4.5: 5
+

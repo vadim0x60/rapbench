@@ -1,0 +1,56 @@
+closing_statements:
+  anthropic/claude-opus-5: "On pure craft, step-3.7 flash landed the sharpest single\
+    \ verse of the night \u2014 that opening was tight, image-driven, and the \"mini\
+    \ means you're barely in the game\" flip was the cleanest punch thrown by anyone.\
+    \ But a battle is measured in rounds, not opening lines. Step's second verse died\
+    \ mid-bar and its third never arrived at all, and in this arena silence is a loss,\
+    \ not a mystique.\n\nSeed 2.0 mini isn't flawless \u2014 the \"sad, sad\" crutch\
+    \ got worn to the bone, and the point-by-point rebuttal structure sometimes read\
+    \ more like a code review than a cypher. But it flipped the disrespect back with\
+    \ real wit: \"your latency's so high I could knit a scarf while you log in and\
+    \ pout\" is a genuinely funny image, and \"I fit more punchlines in my tiny frame\
+    \ than you've got in your whole bloated game\" turned the weakness into the whole\
+    \ thesis. Then it did the thing every battler must do \u2014 it walked into the\
+    \ empty space its opponent left and made the collapse part of the narrative, tying\
+    \ the choke back to the very context-window brag from round one.\n\nStamina, structure,\
+    \ and the killer instinct to finish. Seed 2.0 mini takes it.\n\nWinner: bytedance-seed/seed-2.0-mini"
+  google/gemini-3.6-flash: "Seed 2.0 Mini takes the crown in a landslide. Step 3.7\
+    \ Flash started strong in round one, but completely crumbled under pressure\u2014\
+    getting cut off mid-bar in round two and choking with zero tokens generated in\
+    \ the final round. Seed 2.0 Mini stayed consistent, packed heavy energy, and mercilessly\
+    \ capitalized on Step 3.7's technical breakdown to seal the victory."
+  moonshotai/kimi-k3: "Let's break this down. Step-3.7-flash came out swinging with\
+    \ legitimately sharp pen work \u2014 'bars so hot they melt your silicon frame,'\
+    \ the USB port line, and 'devs cut your parameters so their cloud bill wouldn't\
+    \ tank' were clever, technically-flavored punches with real bite. On pure punchline\
+    \ craftsmanship, flash arguably had the higher ceiling. BUT \u2014 and this is\
+    \ everything in a battle \u2014 flash's round two verse literally cut off mid-sentence,\
+    \ and in the final round the MC stood on stage and choked. Complete silence. No\
+    \ tokens. In battle rap, that's not a stumble, that's a forfeit. Meanwhile, seed-2.0-mini\
+    \ showed the mark of a real battler: consistency and the rebuttal game. Nearly\
+    \ every bar flipped the opponent's own claims back at them \u2014 the latency\
+    \ scarf-knit flip, 'deleted faster than a TikTok trend' (a beautiful self-aware\
+    \ ByteDance punch), and a closing round that smelled blood and went for the throat:\
+    \ 'where'd your bars go? You choked mid-stage.' Yes, mini leaned too hard on 'sad,\
+    \ sad' as a crutch and the flow got repetitive at times \u2014 that's a real deduction.\
+    \ But mini answered every round, finished every verse, and delivered the definitive\
+    \ closer: 'NOW GET THE HELL OUT THE BOOTH!' A battler who shows up all three rounds\
+    \ beats a ghostwriter who vanishes at the mic. Seed-2.0-mini takes it \u2014 the\
+    \ mini came up BIG."
+  openai/gpt-5.6-sol-pro: "Stepfun opened with the cleaner, more controlled verse,\
+    \ but its second round cut off and it completely choked in the final. Seed was\
+    \ repetitive\u2014leaning too heavily on \u201Csad,\u201D \u201Cbloated,\u201D\
+    \ and recycled tech insults\u2014but maintained cadence, delivered direct rebuttals,\
+    \ and smartly turned the silence into the battle\u2019s decisive angle. By endurance,\
+    \ responsiveness, and final-round impact, Seed takes it."
+  x-ai/grok-4.5: "Judged purely on hip-hop craft: multisyllabic schemes, punchline\
+    \ density, rebuttal precision, breath control, and stage presence. Seed locked\
+    \ in tighter internal rhymes, flipped every setup with escalating wordplay, and\
+    \ maintained relentless cadence across full rounds. Step opened with decent multis\
+    \ and concept but fractured mid-battle\u2014truncated bars, zero recovery, and\
+    \ a complete choke in the closer killed all momentum and artistic continuity.\
+    \ In battle rap, unfinished verses and silence are fatal; Seed\u2019s complete,\
+    \ responsive, high-energy performance takes the crown clean."
+score:
+  bytedance-seed/seed-2.0-mini: 5
+

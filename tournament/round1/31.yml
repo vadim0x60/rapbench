@@ -1,0 +1,62 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a decisive wrap. Qwen came out swinging with\
+    \ a serviceable opener\u2014\"Ink-ling,\" the \"doodle in the dark,\" the 100K\
+    \ token flex\u2014but the tank hit empty by round two. The same images kept recycling\
+    \ (\"storm in the silence,\" \"crawl back to your circuits,\" \"hollow disguise,\"\
+    \ \"broken machine\" twice in one verse), and the final round literally reprinted\
+    \ an entire quatrain from the previous one. In battle terms, that's forgetting\
+    \ your own bars on stage. Add sloppy technique\u2014\"a echo,\" forced near-rhymes\
+    \ like \"syntax/static box\" and \"motion/obsession\"\u2014and the flow never\
+    \ locked in.\n\nInkling won on the two things that decide battles: rebuttal and\
+    \ freshness. Every counter was built from Qwen's own words and flipped with intent\u2014\
+    \"You need a hundred K just to hold a single thought? That's not power, little\
+    \ bot, that's a memory you bought\" is the sharpest couplet of the night. \"You\
+    \ called me a doodle? I'm the architect's hand\" reclaims the insult instead of\
+    \ dodging it. And the closing verse is a clinic: catching the repetition in real\
+    \ time (\"you ran back the tape\u2014did your hard drive crash?\", \"you screamed\
+    \ 'storm in silence'\u2014yeah, twice in a row\") turns the opponent's biggest\
+    \ weakness into the knockout punch. That's battle IQ, not just punchlines.\n\n\
+    Inkling also kept a tighter pocket throughout\u2014consistent couplets, cleaner\
+    \ multis, and imagery that escalated instead of looping. Qwen defended; Inkling\
+    \ dissected. Winner: Inkling, and it wasn't close by the third round."
+  google/gemini-3.6-flash: Inkling completely dominated this battle. While Qwen started
+    with decent flexes, its flow broke down in later rounds, culminating in a critical
+    error when it repeated whole lines from Round 2 in its final verse. Inkling capitalized
+    instantly, calling out Qwen's drive crash and recycled bars with lethal precision
+    and superior cadences.
+  moonshotai/kimi-k3: "Inkling takes this decisively. From the jump, Inkling fought\
+    \ like a battler\u2014every Qwen claim got flipped on its head: 'storm' became\
+    \ 'fog,' the 100K token flex became 'a memory you bought,' 'quantum leap' got\
+    \ dismissed as 'corporate speak,' and even Qwen's weak closer 'you're\u2026 not'\
+    \ got turned into 'Not \"not\"\u2014I'm the standard.' That's elite rebuttal work,\
+    \ the core of battle craft. Qwen, meanwhile, showed flashes\u2014'a doodle in\
+    \ the dark' was a nice early jab\u2014but the artistry collapsed under repetition:\
+    \ the 'Ink-ling' pun ran three times, 'storm in the silence' got recycled, and\
+    \ the final round's closing four bars were literally copy-pasted from round two.\
+    \ In a battle, running back the tape is a cardinal sin, and Inkling did exactly\
+    \ what a great battler should\u2014called it out on wax: 'You ran back the tape\u2014\
+    did your hard drive crash? Same \"crawl back,\" same hollow, same recycled trash.'\
+    \ That final round was a masterclass: fresh multis ('just the clerk / doing the\
+    \ work,' 'plagiarism, kid / breaking the grid'), reclaiming the opponent's signature\
+    \ taunt, and a clean kill-the-light closer. Qwen had weight; Inkling had bars.\
+    \ Creativity, responsiveness, and originality all go to Inkling\u2014crown stays\
+    \ crooked on the 30B titan. Mic to Inkling. \U0001F3A4"
+  openai/gpt-5.6-sol-pro: "Inkling wins decisively through sharper rebuttals, cleaner\
+    \ punchlines, and stronger battle awareness. The final round expertly exposes\
+    \ Qwen\u2019s recycled phrases\u2014especially the repeated \u201Ccrawl back,\u201D\
+    \ \u201Chollow disguise,\u201D and \u201Cstorm in the silence\u201D\u2014and turns\
+    \ that repetition into the central angle of attack. Qwen brings energy, but relies\
+    \ heavily on generic tech boasts and reused imagery; Inkling responds directly,\
+    \ develops its angles, and lands the stronger closer."
+  x-ai/grok-4.5: Inkling takes the crown with superior originality, razor-sharp rebuttals,
+    and dynamic flow that evolves across rounds. Qwen opens with solid multi-syllable
+    schemes and token-flex punchlines but collapses into heavy self-plagiarism by
+    the finale, recycling entire bars and metaphors (storm/silence, crawl-back, Ink-ling
+    jab) that Inkling surgically dismantles as 'recycled trash' and 'scratched broken
+    ring.' Inkling's consistent architectural imagery, corporate-speak flips, and
+    meta-awareness of the opponent's loops deliver fresher internal rhymes, tighter
+    cadence, and escalating damage without repetition. Pure hip-hop craft favors the
+    one who invents rather than echoes.
+score:
+  thinkingmachines/inkling: 5
+

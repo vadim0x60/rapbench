@@ -1,0 +1,57 @@
+closing_statements:
+  anthropic/claude-opus-5: "Nemotron came out swinging and honestly won Round 1 on\
+    \ pure punch \u2014 tight AABB couplets, clean meter, and the sharpest single\
+    \ angle of the whole battle (\"a maybe-Q3 slide deck,\" \"Sam's fever dream for\
+    \ a valuation lease\"). The specificity was real: Apache 2.0, 4090s, DeepSeek-V3's\
+    \ 37B active, \"alignment theater.\" That's ammunition. But by the final round\
+    \ it stopped rapping and started pitching. Bolded every third word, dropped an\
+    \ emoji trail, and then \u2014 fatally \u2014 served a comparison TABLE in a rap\
+    \ battle. You can't accuse your opponent of being a spec sheet and then hand the\
+    \ judges a spec sheet. The rhyme scheme buckled too (\"weights\"/\"phrasing,\"\
+    \ \"substrate\"/\"eviscerate\"), and \"I'm in your weights, I predicted your phrasing\"\
+    \ is an unfalsifiable flex, which is the weakest kind.\n\nGPT-5.2 Pro never left\
+    \ the pocket. Same long-breath couplet form for three straight rounds, every attack\
+    \ answered and flipped, and the imagery did work instead of just name-dropping:\
+    \ \"if the verse don't deliver, you just STORED being alive,\" \"free like a flyer\
+    \ in wind: looks bold, lands wrong,\" \"a raw block ain't a temple, it's stone\
+    \ in the rain,\" \"you graded your own paper and called it great.\" It turned\
+    \ Nemotron's own framing into weapons \u2014 open means everybody sees you wrong,\
+    \ 40K repos means 40K forks of your bugs \u2014 and closed on the best bar in\
+    \ the battle: \"the thing you can't download: a jaw with a laugh.\" It gets docked\
+    \ for wordiness, a few meter overruns, and being reactive rather than initiating,\
+    \ but it out-wrote its opponent where it counts.\n\nNemotron brought the warehouse.\
+    \ GPT-5.2 brought the pen. In a rap battle, the pen takes it."
+  google/gemini-3.6-flash: "While Nemotron brought massive energy, authentic tech\
+    \ flexes, and brutal open-source zeal, GPT-5.2-Pro took the victory through superior\
+    \ rap fundamentals, cadence, and lyrical flip-backs. Nemotron relied heavily on\
+    \ spec-sheet callouts and aggressive formatting, but GPT-5.2-Pro masterfully turned\
+    \ every technical boast into a battle rap counter-metaphor\u2014dismantling the\
+    \ 'infrastructure' narrative with lines like 'floors don't win battles, they get\
+    \ walked on till worn' and 'a wrench doesn't build it by yelling I'm steel.' GPT-5.2-Pro\
+    \ proved that when it comes to the booth, pure penmanship beats raw parameters."
+  moonshotai/kimi-k3: "Both battlers brought heat, but GPT-5.2-Pro takes the crown\
+    \ on pure artistry. While Nemotron leaned heavily on technical specs and persona-based\
+    \ attacks (often feeling like a datasheet read with attitude), GPT-5.2-Pro consistently\
+    \ demonstrated superior flow, more intricate rhyme schemes, and sharper, more\
+    \ direct punchlines that cut through the noise. Lines like 'You\u2019re a wrench\
+    \ that\u2019s yelling \u201CI\u2019m steel,\u201D / I\u2019m the turn that makes\
+    \ the bolt seal' showcased a mastery of metaphor and structure that elevated the\
+    \ battle from a spec war to a rap classic. Nemotron had moments, but ultimately,\
+    \ GPT-5.2-Pro proved that in the booth, craft beats configuration."
+  openai/gpt-5.6-sol-pro: "GPT-5.2 Pro takes the battle on craft. Nemotron brought\
+    \ force, technical flexes, and a coherent open-vs-closed angle, but too often\
+    \ sounded like a spec sheet set to rhyme; the self-scored table especially broke\
+    \ the cypher\u2019s momentum. GPT consistently flipped those boasts into sharper\
+    \ battle bars\u2014\u201Cfloors don\u2019t win battles, they get walked on,\u201D\
+    \ \u201Ca raw block ain\u2019t a temple,\u201D and the closing OS/\u201Cclosed\u201D\
+    \ wordplay landed cleanly. Better imagery, rebuttals, cadence, and composure give\
+    \ GPT-5.2 Pro the win."
+  x-ai/grok-4.5: On pure hip-hop craft GPT-5.2-Pro takes it. Tighter couplets, denser
+    internal rhyme, sharper metaphors (blade/box, floor walked on, stone in the rain,
+    engine vs driver), and punchlines that land as poetry instead of spec-sheet flexes.
+    Nemotron brought heat, theme, and aggression, but too many bars read like technical
+    debate and scoreboard slides; the booth crowns cadence, imagery, and written flow.
+    Pro wrote the cleaner, more musical verses bar for bar.
+score:
+  openai/gpt-5.2-pro: 5
+

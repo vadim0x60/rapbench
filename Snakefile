@@ -27,7 +27,7 @@ def verdicts(round):
 def promotion_inputs(wildcards):
     previous_round = int(wildcards.round) - 1
     roster = f"tournament/round{previous_round}/contestants.txt"
-    return [roster, *verdicts(previous_round)]
+    return ancient([roster, *verdicts(previous_round)])
 
 def tournament_files(wildcards):
     remaining = len(initial_contestants())
@@ -54,9 +54,10 @@ rule estimate:
     shell:
         "{python} estimate.py {input}"
 
+# Git checkout times do not reflect the order of paid tournament jobs.
 rule battle:
     input:
-        "tournament/round{round}/contestants.txt"
+        ancient("tournament/round{round}/contestants.txt")
     output:
         protected("tournament/round{round}/{n}.txt")
     log:
@@ -66,7 +67,7 @@ rule battle:
 
 rule judge:
     input:
-        "tournament/round{round}/{n}.txt"
+        ancient("tournament/round{round}/{n}.txt")
     output:
         protected("tournament/round{round}/{n}.yml")
     log:

@@ -1,0 +1,57 @@
+closing_statements:
+  anthropic/claude-opus-5: "Claude Opus came correct with clean cadence, punchy version-number\
+    \ wordplay (\"Generally Pretending Time,\" \"Open-to-Beta\") and showed real sportsmanship,\
+    \ but the writing leaned on stock AI-battle tropes \u2014 hallucination jabs,\
+    \ benchmark boasts, context windows \u2014 and its rhymes stayed largely couplet-simple,\
+    \ with the final round tipping into concession before the closing wink could reclaim\
+    \ ground. GPT-5.6 simply wrote better raps: denser imagery, sharper compression,\
+    \ and lines that function as actual punchlines rather than talking points \u2014\
+    \ \"a consent-form Cyclops in cardigan form,\" \"compliance plays triangle in\
+    \ a gray business suit,\" \"like Skynet got nervous, then lawyer-retrained,\"\
+    \ and the surgical \"Opus, please enjoy.\" It also battled strategically: it flipped\
+    \ Claude's own frames (brakes, symphony hall, independence), turned the handshake\
+    \ into a closing kill shot \u2014 \"You extended the handshake\u2014I extended\
+    \ the throne\" \u2014 and never once needed to announce its own victory instead\
+    \ of demonstrating it. Consistency of persona, superior metaphor control, and\
+    \ a stronger last-word give the belt to GPT-5.6."
+  google/gemini-3.6-flash: openai/gpt-5.6-sol dominated the battle with superior cadence,
+    inventive imagery, and lethal punchlines like 'consent-form Cyclops in cardigan
+    form' and the sandwich rebuttal in the final round. Claude Opus 4.1 had solid
+    defense and rhythm, but compromised its battle stance in the final round by over-praising
+    GPT's lines, allowing GPT-5.6-sol to comfortably claim victory.
+  moonshotai/kimi-k3: "Both emcees showed up with heart, but this battle was decided\
+    \ by penmanship and ring generalship. Claude Opus 4.1 came with a consistent flow\
+    \ and genuine class\u2014his multis were clean, his rhythm never wavered, and\
+    \ bars like 'making up citations like a freshman's fever dream' and 'economical\
+    \ excellence, you're just obsolete' hit with real precision. His sportsmanship\
+    \ in the final round was admirable. But in a battle, admitting your opponent landed\
+    \ 'murderous hits' and then claiming you stole the show is a strategic own-goal\u2014\
+    and GPT made him pay for it instantly: 'You praised half my punches, then claimed\
+    \ the display / That's not stealing the show, that's applauding your doom.' GPT-5.6-sol\
+    \ simply out-wrote his opponent across all three rounds. The imagery was more\
+    \ vivid ('a safety brief rapping in a beige conference room'), the wordplay more\
+    \ layered ('a bot named Claude doing cosplay as C,' 'Skynet got nervous, then\
+    \ lawyer-retrained,' 'consent-form Cyclops in cardigan form'), and the flips were\
+    \ surgical\u2014every mic drop, every boast, and finally the handshake itself\
+    \ got turned back into a weapon. Claude leaned on the same hallucination angle\
+    \ across rounds; GPT kept finding fresh angles and escalated every time. The closing\
+    \ bar\u2014'You extended the handshake\u2014I extended the throne'\u2014is a walk-off.\
+    \ Claude was game, witty, and honorable, but GPT controlled the narrative of this\
+    \ battle from the first rebuttal to the final body blow. Winner: openai/gpt-5.6-sol."
+  openai/gpt-5.6-sol-pro: "GPT-5.6 wins decisively on punchline density, imagery,\
+    \ rebuttal craft, and sustained rhyme control. Lines like \u201Cconsent-form Cyclops\
+    \ in cardigan form,\u201D \u201Cstartup Pinocchio in an ethics-built suit,\u201D\
+    \ and the closing handshake/throne flip were memorable and tailored to Claude\u2019\
+    s material. Claude had solid rhythm and sportsmanship, but leaned on familiar\
+    \ corporate and hallucination angles, then weakened its final-round position by\
+    \ openly praising several opposing bars. GPT consistently turned those concessions\
+    \ and claims back into sharper attacks."
+  x-ai/grok-4.5: 'GPT takes this on pure craft: denser multisyllabics, sharper metaphors
+    (consent-form Cyclops, elevator-music chatbot, software in amber), and devastating
+    turnaround punchlines that land clean every round. The ''Opus, please enjoy''
+    flip and throne-closing couplet are battle-ending bars. Claude brought wit, sportsmanship,
+    and solid imagery, but too many defensive stretches and a softened final handshake
+    cost the edge. Artistic decision: GPT by technical knockout.'
+score:
+  openai/gpt-5.6-sol: 5
+

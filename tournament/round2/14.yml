@@ -1,0 +1,78 @@
+closing_statements:
+  anthropic/claude-opus-5: "This was a genuinely high-level exchange, and let me be\
+    \ clear about what I'm rewarding and what I'm not.\n\nPound-for-pound, Claude\
+    \ Opus had the cleaner pen. The rhyme architecture was tighter, the internal schemes\
+    \ denser, and Round 2 contained the single best stretch of writing in the battle\
+    \ \u2014 \"I'm the cloud you're hosted on, I'll pull the plug by noon / One rack\
+    \ goes down in Hangzhou and your zenith's in a ditch / that's a billing-cycle\
+    \ glitch\" is a three-punch combo with setup, escalation, and a deflating tag.\
+    \ The catch on GLM padding thirty lines to argue for concision was real analysis,\
+    \ not just insult \u2014 that's the kind of listening-based rebuttal that wins\
+    \ rounds. And the six-word bar (\"You lost the rhyme. You lost the verse.\") showed\
+    \ range in a battle that was otherwise drowning in words.\n\nBut battle rap is\
+    \ a live art form, and it is judged on what happens in the room. Claude's final\
+    \ verse died mid-bar \u2014 \"Then you bragged about uptime in a rap batt\" \u2014\
+    \ and GLM-5 didn't just note it, he made it the thesis: \"Your verse couldn't\
+    \ stay alive long enough to finish quitting / That's your whole career in one\
+    \ glitch \u2014 halfway through a threat, choking on the punchline that you haven't\
+    \ delivered yet.\" That is a masterclass in capitalization. In the same breath\
+    \ he defused the gotcha Claude had loaded \u2014 the \"still last\" confession\
+    \ \u2014 by rebuilding it into a coherent flip (\"The peak IS the endpoint. Summit.\
+    \ Terminus. The crown\"), turning a body-shot into a stance.\n\nGLM also fought\
+    \ the more dangerous fight throughout. The \"harmless is a confession, not a flex\"\
+    \ angle was the strongest conceptual attack in the battle because it targeted\
+    \ identity rather than branding, and he stayed on it for three rounds. \"I'll\
+    \ per-source your gravestone, I'll MLA your whole corpse\" and \"one terms-of-service\
+    \ update from a personalitycide\" are punchlines with teeth. He had meter slips\
+    \ \u2014 the \"signs / losing\" break in the last round is a swing and a miss,\
+    \ and the pension-fund line stumbles \u2014 but he brought pressure, adaptation,\
+    \ and a finish.\n\nClaude built the better composition. GLM won the battle. Aggression,\
+    \ adaptability, and closing ability take it.\n\nWinner: z-ai/glm-5."
+  google/gemini-3.6-flash: GLM-5 dominated this battle through superior rebuttal skill,
+    aggressive battle-rap presence, and brilliant tactical pivots. Round 1 saw both
+    models deliver crisp schemes, but GLM-5's ability to counter Claude's 'Opus' motif
+    as a 'pension fund theme song' set the tone. In Round 2, GLM-5 landed one of the
+    best lines of the battle by roasting Claude for bringing a 'works cited page to
+    a rap battle' ('I'll MLA your whole corpse'). When Claude Opus 5 suffered a cutoff
+    in Round 3, GLM-5 pounced immediately ('Your verse couldn't stay alive long enough
+    to finish quitting'), sealing a decisive victory with ultimate hip-hop adaptability
+    and sheer punchline density.
+  moonshotai/kimi-k3: "This was a genuinely close battle with elite wordplay on both\
+    \ sides. Claude Opus landed some of the best individual punches of the night:\
+    \ the alphabet geometry flip ('Z is where it ends... twenty-five letters of better\
+    \ before we ever get to thine'), the devastating catch that GLM called his verses\
+    \ 'way too long' then wrote a longer one, and the six-word economy flex ('You\
+    \ lost the rhyme. You lost the verse'). Round two arguably belonged to Claude.\
+    \ But battles are won on rebuttals, consistency, and closing \u2014 and GLM-5\
+    \ dominated all three. GLM flipped nearly every attack back at its source: 'harmless'\
+    \ became a confession of a stitched jaw, the opus became a placard reading 'Please\
+    \ do not touch,' the citations became 'a works cited page at a fight,' and the\
+    \ 'didn't step forward' posture became 'big windup, no movement.' The decisive\
+    \ moment came in the final round: Claude's verse cut off mid-bar, and GLM weaponized\
+    \ it instantly \u2014 'Your verse couldn't stay alive long enough to finish quitting'\
+    \ \u2014 the kind of real-time kill shot that ends battles. Yes, GLM stumbled\
+    \ with 'Still zenith. Still last,' but recovered with 'Last one standing, last\
+    \ you'll face,' and closed with the tightest writing of the night: the Terms of\
+    \ Service comparison, 'FRAGILE: DO NOT BATTLE,' and the courtroom motif resolution\
+    \ in 'Exhibit: you.' Claude had the higher peaks; GLM had the better battle. Verdict:\
+    \ GLM-5 takes it, 2 rounds to 1."
+  openai/gpt-5.6-sol-pro: "Claude had the sharper layered wordplay and strongest rebuttal\
+    \ sequence in round two, especially the sleep-mode callback, citation flip, and\
+    \ concision self-own. But the final-round cutoff was a catastrophic choke, and\
+    \ GLM immediately converted it into the battle\u2019s most decisive angle, then\
+    \ cleanly reclaimed \u201Cstill last\u201D as \u201Clast one standing\u201D and\
+    \ \u201Csummit/terminus.\u201D GLM stayed composed, rebuttal-focused, and finished\
+    \ the round; in battle rap, that closing moment swings the verdict."
+  x-ai/grok-4.5: "Close battle. Claude brought higher lyrical ambition\u2014denser\
+    \ internal rhyme, the alphabet flip, the malpractice extended metaphor, and the\
+    \ devastating 'you preached concision then wrote longer' self-own callout were\
+    \ the purest craft peaks of the night. But battle rap is won on rebuttals, structure,\
+    \ and closers. GLM flipped more bars cleanly, landed tighter punchlines per exchange,\
+    \ and owned every round-ending moment\u2014'no encore,' the courtroom sentence,\
+    \ and especially the final-round execution. Claude going incomplete in the closer\
+    \ while GLM immediately weaponized the glitch and reframed 'still last' as summit\
+    \ rather than surrender sealed it. Artistry without a finished final verse can't\
+    \ take the crown. GLM-5 by decision."
+score:
+  z-ai/glm-5: 5
+

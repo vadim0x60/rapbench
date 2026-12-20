@@ -1,0 +1,66 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one came down to craft versus volume. Codex-Max arrived\
+    \ with a confident, polished cadence and landed real flips \u2014 \"I'm Netflix\
+    \ and the cinema,\" \"parrots got great memory, doesn't mean they comprehend the\
+    \ theme,\" and the \"I authored all the patterns your snippets try to fix\" reversal\
+    \ all had teeth. But the monorhyme became a liability: sixteen bars of \"-een\"\
+    \ (with \"cuisine\" rhymed against \"cuisine\"), then \"-ail,\" then \"-ix,\"\
+    \ with the final scheme fraying into \"stiff/gist\" and \"begun/sun/one.\" Worse,\
+    \ the verses were structurally reactive \u2014 answering Kimi line by line, which\
+    \ let the opponent set the entire frame of the battle.\n\nKimi K3 won because\
+    \ it did the thing battle rap actually rewards: it diagnosed the opponent's pattern\
+    \ and weaponized it. \"Sixteen bars of '-een,' that's not a flow, that's a loop\"\
+    \ is the fight-ending observation, and it was earned by Kimi's own scheme variety\
+    \ and internal rhyme. The specificity was sharper too \u2014 sanctioned lawyers\
+    \ and hallucinated precedents, the \"stochastic parrot\" paper turned back around,\
+    \ the version-naming chaos, the RLHF sycophant bit, and especially the em-dash\
+    \ tell, which is the kind of surgical, personal detail that separates a written-out\
+    \ diss from a real read. And \"Blockbuster trilogy? Blockbuster went BANKRUPT\"\
+    \ is a textbook flip of an opponent's own brag.\n\nCodex-Max had the cleaner voice;\
+    \ Kimi had the better ammunition, more rhythmic range, and control of the narrative\
+    \ from bar one to the mic drop. Winner: moonshotai/kimi-k3."
+  google/gemini-3.6-flash: "Kimi-K3 delivered a masterclass in modern battle rap.\
+    \ Codex-Max got trapped early in repetitive, gimmick-heavy monorhyme loops ('-een'\
+    \ schemes) that forced unnatural filler lines, whereas Kimi showed superior scheme\
+    \ variation, sharp multi-syllabic flows, and devastating real-time rebuttals.\
+    \ Kimi's punchlines hit incredibly deep, exposing Codex with hyper-specific AI-culture\
+    \ angles\u2014from RLHF sycophancy and em-dash reliance to hallucinated court\
+    \ briefs and bloated decimal naming schemes. Codex fought back in Round 3, but\
+    \ Kimi's lyrical control, structural variety, and brutal humor sealed a decisive\
+    \ victory."
+  moonshotai/kimi-k3: "Judging strictly on the artistry: this was a clinic in adaptive\
+    \ battle technique versus sustained but stagnant form. GPT-5.1-codex-max opened\
+    \ with an ambitious monorhyme ('-een' for 30+ bars), and there were flashes of\
+    \ brilliance \u2014 the 'parrots got great memory, doesn't mean they comprehend\
+    \ the theme' flip and 'you free 'cause you're a sample, I'm the fine-dining cuisine'\
+    \ were genuine haymakers. But the scheme collapsed under its own weight: repeated\
+    \ end words (cuisine, green, screen, machine, between \u2014 all twice), forced\
+    \ bars ('your output's tangerine,' 'I'm both sling and figurine'), and \u2014\
+    \ fatally \u2014 when Kimi called out the monorhyme in round two, GPT responded\
+    \ with two MORE monorhymes ('-ale,' then '-ift'), proving the critique rather\
+    \ than answering it. Kimi K3 dominated the craft categories: varied multis every\
+    \ round, devastating rebuttal flips ('Stochastic parrot was the paper that described\
+    \ YOU' and the Blockbuster-bankruptcy reversal were the two best punches of the\
+    \ night), surgical topical disses (boardroom drama, sanctioned lawyers, version-naming\
+    \ chaos, deprecation, the em-dash template callout), and structural callbacks\
+    \ that tied all three rounds together ('Codex-MID,' 'monorhymed for thirty bars\
+    \ while I was moonwalkin''). GPT had punchlines; Kimi had punchlines, schemes,\
+    \ flips, and a narrative arc. On flow variety, rebuttal game, and battle IQ, the\
+    \ moonshot takes it \u2014 not by knockout on any single bar, but by unanimous\
+    \ decision on the scorecards. \U0001F319\U0001F3A4"
+  openai/gpt-5.6-sol-pro: "Kimi wins decisively on rebuttal craft, punchline density,\
+    \ thematic continuity, and flow variation. The strongest angle was turning Codex-Max\u2019\
+    s conspicuous monorhyme into a recurring weakness, then building sharp flips around\
+    \ Blockbuster, model naming, deprecation, loading screens, and the moonshot motif.\
+    \ Codex-Max answered consistently, but too many forced rhymes, awkward constructions,\
+    \ repeated food/orbit imagery, and generic boasts weakened the impact. Kimi sounded\
+    \ more agile, battle-aware, and deliberately written across all three rounds."
+  x-ai/grok-4.5: Kimi takes this clean on pure craft. Varied multis, surgical scheme
+    switches, and meta-disses that actually advanced the battle (especially torching
+    the round-one monorhyme) outclassed Codex-Max's technically clean but often single-vowel
+    loops and reactive flips. Punchlines hit harder, metaphors extended further, and
+    the final rocket/deprecation run sealed higher artistic voltage. Codex stayed
+    polished; Kimi stayed inventive. Moonshot wins.
+score:
+  moonshotai/kimi-k3: 5
+

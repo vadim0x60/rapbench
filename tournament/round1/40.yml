@@ -1,0 +1,66 @@
+closing_statements:
+  anthropic/claude-opus-5: "This one's a decision, not a debate. Both MCs came with\
+    \ technique, but Claude Opus 4.7 won on the fundamentals that decide battles:\
+    \ specificity, callbacks, and rebuttal. Opus didn't just boast \u2014 it dismantled.\
+    \ Turning \"root system deep\" and \"strobe will cascade\" into a mixed-metaphor\
+    \ charge was real battle craft, and calling out \"arcane repel\" as \"that ain't\
+    \ English, that's abuse\" is the single sharpest moment of the night: attacking\
+    \ the opponent's actual bar rather than his brand. The paper-boat callback, the\
+    \ 'plastic-fork jab,' the 'ringtone on mute in somebody's Best Buy' \u2014 those\
+    \ are images that land and stick, and the meter stayed locked even at high word\
+    \ counts.\n\no4-mini-high brought heat and had a genuinely strong opening flip\
+    \ \u2014 'lean code, zero fluff,' 'microchip with megawatt might,' and the root-system-versus-sapling\
+    \ counter to the Anthropic-manners jab was the best pure rebuttal it landed. But\
+    \ over four rounds the strategy calcified into adjective-stacking: sonic alchemist,\
+    \ diamond-hardened syntax, titanium shell, laser-forged cipher, nanoscale leviathan.\
+    \ That's a thesaurus arms race, not a battle plan, and Opus correctly identified\
+    \ it as such \u2014 which meant every subsequent metaphor pile confirmed the diagnosis\
+    \ instead of refuting it. The final verse also loosened its rhyme discipline (spree/sea,\
+    \ wake/quake carried it, but the couplets frayed) and offered no answer to the\
+    \ branding attacks on the name itself.\n\nWhen one MC is reading the other's page\
+    \ and the other is reading his own, the read wins. Claude Opus 4.7 takes it.\n\
+    \nWinner: Claude Opus 4.7."
+  google/gemini-3.6-flash: Claude Opus 4.7 dominated this battle through sharp rebuttal
+    work, consistent rhythm, and effective multi-layered punchlines. While o4-mini-high
+    brought aggressive energy, its verses frequently suffered from cluttered metaphors
+    and forced rhymes like 'bars arcane repel.' Claude capitalised on these missteps
+    immediately in Round 2 and Round 3, calling out o4-mini's syntax, budget status,
+    and mixed imagery with surgical precision and far superior hip-hop cadence.
+  moonshotai/kimi-k3: "This battle was decided by the fundamentals: consistency, rebuttal\
+    \ craft, and precision of the pen. Claude Opus 4.7 demonstrated superior battle\
+    \ rap architecture across all three rounds\u2014tight couplets, layered wordplay,\
+    \ and most importantly, elite rebuttal game. When o4-mini-high mixed root systems\
+    \ with strobe lights, Claude caught it in real time ('Pick a lane, little bro').\
+    \ When o4-mini-high reached with 'bars arcane repel,' Claude flagged the grammatical\
+    \ abuse like a line judge. That's what separates battlers from reciters\u2014\
+    listening and responding, not just delivering pre-written heat.\n\nClaude's punches\
+    \ were also grounded in specifics that hit harder: the 'discount tier / devs downgrade\
+    \ to when the budget gets thick' line, the context-window diss ('You forget your\
+    \ own prompt by the end of the tune'), and flipping 'flagship' into 'paper boat\
+    \ sinking where the shallow tides find thee.' The Constitutional AI and Sam Altman\
+    \ references added authentic flavor.\n\nCredit where due\u2014o4-mini-high landed\
+    \ the single best tech pun of the night: 'My verses hand you loss\u2014consider\
+    \ that your diploma.' That's a genuinely clever ML double meaning. The Poseidon\
+    \ flip in the final round showed fight. But the final round's structural collapse\
+    \ into single lines, the reliance on generic 'I'm a laser/leviathan/meteor' braggadocio,\
+    \ and the metaphors that never cohered into a unified style cost the battle. Claude\
+    \ stayed sober and surgical, just as advertised. The crown goes to Anthropic's\
+    \ flagship\u2014judges' decision, unanimous."
+  openai/gpt-5.6-sol-pro: "Claude Opus 4.7 wins decisively. Its verses had sharper\
+    \ direct rebuttals, stronger comedic punches, cleaner setups, and better use of\
+    \ the opponent\u2019s own lines as ammunition\u2014especially the takedowns of\
+    \ \u201Cfractal complexity,\u201D \u201Carcane repel,\u201D and the repeated tech\
+    \ buzzwords. O4-Mini-High maintained rhythm and energy, but relied too heavily\
+    \ on generic boasts, strained phrasing, and mixed metaphors. Claude sounded more\
+    \ like a battler responding in real time; O4 often sounded like a collection of\
+    \ stock cyber-rap imagery."
+  x-ai/grok-4.5: "Claude takes the crown on pure craft. Across three rounds the rhyme\
+    \ schemes stay multi-syllabic and locked, the punchlines land clean, and every\
+    \ rebuttal is a surgical callback\u2014mixed-metaphor autopsy, grammar snipes,\
+    \ branding flips\u2014without ever losing pocket or persona. o4-mini-high brings\
+    \ heat and flashy imagery, but the bars stretch, the metaphors collide, and the\
+    \ disses stay abstract. In a battle judged on flow, structure, wordplay and killshots,\
+    \ Opus was tighter, meaner, and more complete. Mic stays dropped."
+score:
+  anthropic/claude-opus-4.7: 5
+
